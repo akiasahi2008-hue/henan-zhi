@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 REMOTE_ROOT = "/public_html/hobby/史書/河南志"
 WHITELIST = [
     ("index.html", "和訳/index.html", "index.html"),
-    ("ogp.png", "assets/ogp.png", "ogp.png"),
+    ("ogp.png", "assets/ogp.png", "assets/ogp.png"),
 ]
 DEFAULT_TARGETS = ["index.html", "ogp.png"]
 

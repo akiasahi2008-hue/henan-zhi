@@ -155,6 +155,7 @@ def main() -> int:
     check("--dry-run" in fsrc and "WHITELIST" in fsrc, "FTPホワイトリスト/dry-runなし")
     check("FTP_PASS" in fsrc and not re.search(r"FTP_PASS\s*=\s*['\"][^'\"]+['\"]", fsrc), "FTP認証情報の直書きあり")
     check(len(re.findall(r'WHITELIST\s*=\s*\[(.*?)\]', fsrc, re.S)) == 1 and fsrc.count('("index.html"') == 1 and fsrc.count('("ogp.png"') == 1, "FTPホワイトリストが2件でない")
+    check('("ogp.png", "assets/ogp.png", "assets/ogp.png")' in fsrc, "OGP画像のFTP宛先がassets/ogp.pngでない")
 
     print(f"checks={checks} errors={len(errors)}")
     for e in errors[:50]:
