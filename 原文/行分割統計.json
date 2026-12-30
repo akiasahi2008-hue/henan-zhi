@@ -1,0 +1,151 @@
+{
+  "total_lines": 2003,
+  "kinds": {
+    "h2": 9,
+    "prose": 1994
+  },
+  "scopes": {
+    "translate": 2003,
+    "exclude": 0
+  },
+  "paragraphs": 1241,
+  "rejoin_verified": true,
+  "rejoin_chars_without_newlines": 46681,
+  "original_chars_without_newlines": 46681,
+  "max_line_chars": 526,
+  "avg_line_chars": 23.3,
+  "policy": {
+    "split_unit": "原則「。」止まりの意味単位。180字超は「，」「；」で追加分割（割り注内部は分割しない）。",
+    "notes": "割り注 〈…〉 は行内保持（行内の存在数を note_markers に記録、入れ子含む）。",
+    "rejoin": "para_no ごとに text を連接し、ブロック間を改行2つで連結すると整形原文と一致。",
+    "heading": "部見出し行は text に '# 部名' を保持したまま1行とする。"
+  },
+  "per_section": [
+    {
+      "section": "京城門坊街隅古跡",
+      "first_line_id": "L0001",
+      "last_line_id": "L0226",
+      "total_lines": 226,
+      "translate_lines": 226,
+      "prose_lines": 225,
+      "paragraphs": 191,
+      "chars_incl_headings": 13145,
+      "chars_prose": 13135,
+      "lines_with_note": 164,
+      "note_markers": 164,
+      "long_split_lines": 12
+    },
+    {
+      "section": "周城古跡",
+      "first_line_id": "L0227",
+      "last_line_id": "L0303",
+      "total_lines": 77,
+      "translate_lines": 77,
+      "prose_lines": 76,
+      "paragraphs": 16,
+      "chars_incl_headings": 1771,
+      "chars_prose": 1765,
+      "lines_with_note": 9,
+      "note_markers": 9,
+      "long_split_lines": 1
+    },
+    {
+      "section": "後漢城闕古跡",
+      "first_line_id": "L0304",
+      "last_line_id": "L0630",
+      "total_lines": 327,
+      "translate_lines": 327,
+      "prose_lines": 326,
+      "paragraphs": 157,
+      "chars_incl_headings": 5631,
+      "chars_prose": 5623,
+      "lines_with_note": 117,
+      "note_markers": 118,
+      "long_split_lines": 4
+    },
+    {
+      "section": "魏城闕古跡",
+      "first_line_id": "L0631",
+      "last_line_id": "L0730",
+      "total_lines": 100,
+      "translate_lines": 100,
+      "prose_lines": 99,
+      "paragraphs": 86,
+      "chars_incl_headings": 2129,
+      "chars_prose": 2122,
+      "lines_with_note": 45,
+      "note_markers": 45,
+      "long_split_lines": 1
+    },
+    {
+      "section": "晉城闕古跡",
+      "first_line_id": "L0731",
+      "last_line_id": "L0990",
+      "total_lines": 260,
+      "translate_lines": 260,
+      "prose_lines": 259,
+      "paragraphs": 113,
+      "chars_incl_headings": 3689,
+      "chars_prose": 3682,
+      "lines_with_note": 75,
+      "note_markers": 75,
+      "long_split_lines": 3
+    },
+    {
+      "section": "後魏城闕古跡",
+      "first_line_id": "L0991",
+      "last_line_id": "L1228",
+      "total_lines": 238,
+      "translate_lines": 238,
+      "prose_lines": 237,
+      "paragraphs": 150,
+      "chars_incl_headings": 5336,
+      "chars_prose": 5328,
+      "lines_with_note": 102,
+      "note_markers": 102,
+      "long_split_lines": 3
+    },
+    {
+      "section": "隋城闕古跡",
+      "first_line_id": "L1229",
+      "last_line_id": "L1477",
+      "total_lines": 249,
+      "translate_lines": 249,
+      "prose_lines": 248,
+      "paragraphs": 170,
+      "chars_incl_headings": 4195,
+      "chars_prose": 4188,
+      "lines_with_note": 115,
+      "note_markers": 115,
+      "long_split_lines": 0
+    },
+    {
+      "section": "唐城闕古跡",
+      "first_line_id": "L1478",
+      "last_line_id": "L1794",
+      "total_lines": 317,
+      "translate_lines": 317,
+      "prose_lines": 316,
+      "paragraphs": 225,
+      "chars_incl_headings": 6876,
+      "chars_prose": 6869,
+      "lines_with_note": 154,
+      "note_markers": 155,
+      "long_split_lines": 2
+    },
+    {
+      "section": "宋城闕古跡",
+      "first_line_id": "L1795",
+      "last_line_id": "L2003",
+      "total_lines": 209,
+      "translate_lines": 209,
+      "prose_lines": 208,
+      "paragraphs": 124,
+      "chars_incl_headings": 3909,
+      "chars_prose": 3902,
+      "lines_with_note": 84,
+      "note_markers": 84,
+      "long_split_lines": 2
+    }
+  ]
+}

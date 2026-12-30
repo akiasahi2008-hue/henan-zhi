@@ -1,0 +1,227 @@
+{
+  "title": "河南志 校注候補（Phase 1）",
+  "note": "原文は書き換えない。表記異同・OCR疑い・字形疑い・欠字・マークアップ破損等の校注候補。全件の校勘ではなく、Phase 0・Phase 1で確認した代表例。",
+  "count": 20,
+  "notes": [
+    {
+      "id": "N001",
+      "line_id": "L0058",
+      "section": "京城門坊街隅古跡",
+      "original": "正乎坊",
+      "reading": "正平坊",
+      "type": "表記異同（字形・OCR疑い）",
+      "basis": "冒頭120坊名リストと唐兩京城坊考本文・唐108条目は「正平坊」。本文注にも「改平」を非とする。",
+      "confidence": "高",
+      "translation_note": "訳文は見出し表記「正乎坊」を保持し、校注で正平坊の可能性を注記。"
+    },
+    {
+      "id": "N002",
+      "line_id": "L0072",
+      "section": "京城門坊街隅古跡",
+      "original": "惠調坊",
+      "reading": "惠訓坊",
+      "type": "OCR疑い",
+      "basis": "冒頭リスト・唐兩京城坊考本文・唐108条目は「惠訓坊」。「調」「訓」の字形類似による誤認とみられる。",
+      "confidence": "高",
+      "translation_note": "訳文は見出し表記「惠調坊」を保持。"
+    },
+    {
+      "id": "N003",
+      "line_id": "L0121",
+      "section": "京城門坊街隅古跡",
+      "original": "臨闐坊",
+      "reading": "臨闐坊（冒頭リストは臨閣坊）",
+      "type": "異同（冒頭リスト側OCR疑い）",
+      "basis": "各条見出し・唐兩京城坊考本文・唐108条目は「臨闐坊」。冒頭リストは「臨閣坊」。",
+      "confidence": "高",
+      "translation_note": "訳文は見出し表記「臨闐坊」を保持。"
+    },
+    {
+      "id": "N004",
+      "line_id": "L0122",
+      "section": "京城門坊街隅古跡",
+      "original": "延福坊",
+      "reading": "廷福坊",
+      "type": "表記異同",
+      "basis": "冒頭リスト・唐兩京城坊考本文・唐108条目は「廷福坊」、見出しは「延福坊」。",
+      "confidence": "中",
+      "translation_note": "訳文は見出し表記「延福坊」を保持。要確認。"
+    },
+    {
+      "id": "N005",
+      "line_id": "L0187",
+      "section": "京城門坊街隅古跡",
+      "original": "道政坊",
+      "reading": "道政坊（冒頭リストは道改坊）",
+      "type": "異同（冒頭リスト側OCR疑い）",
+      "basis": "各条見出し・唐兩京城坊考本文・唐108条目は「道政坊」。冒頭リストは「道改坊」。",
+      "confidence": "高",
+      "translation_note": "訳文は見出し表記「道政坊」を保持。"
+    },
+    {
+      "id": "N006",
+      "line_id": "L0073",
+      "section": "京城門坊街隅古跡",
+      "original": "半已西道術坊。",
+      "reading": "道術坊（見出し）",
+      "type": "CBox欠落",
+      "basis": "他の坊見出しは【…坊】のCBox付きだが、道術坊のみ本文プレーン。坊見出し27坊の一つ。",
+      "confidence": "高",
+      "translation_note": "訳文は道術坊として訳出。"
+    },
+    {
+      "id": "N007",
+      "line_id": "L0188",
+      "section": "京城門坊街隅古跡",
+      "original": "本曰【元吉坊】",
+      "reading": "元吉坊は道政坊の旧名",
+      "type": "割り注内CBox",
+      "basis": "行内割り注内のCBox。坊見出し（120坊）には数えない。",
+      "confidence": "高",
+      "translation_note": "訳文でも割り注内に保持。"
+    },
+    {
+      "id": "N008",
+      "line_id": "L0219",
+      "section": "京城門坊街隅古跡",
+      "original": "隋曰【遊藝坊】",
+      "reading": "遊藝坊は積德坊の隋名",
+      "type": "割り注内CBox",
+      "basis": "行内割り注内のCBox。坊見出し（120坊）には数えない。",
+      "confidence": "高",
+      "translation_note": "訳文でも割り注内に保持。"
+    },
+    {
+      "id": "N009",
+      "line_id": "L0032",
+      "section": "京城門坊街隅古跡",
+      "original": "明教、宜人、…永通利仁…",
+      "reading": "冒頭リストは120坊中5坊を欠き、永通・利仁が連結",
+      "type": "冒頭リストの乱れ",
+      "basis": "冒頭リストは115名分（永通利仁を分割後）。北市・鄰德・敦厚・修義・時泰の5坊を欠く。",
+      "confidence": "高",
+      "translation_note": "訳文は原文の連結・句読点をそのまま保持。"
+    },
+    {
+      "id": "N010",
+      "line_id": "L1523",
+      "section": "唐城闕古跡",
+      "original": "{{*|本名顯福…東曰光範門。（閉じ }} 欠落）",
+      "reading": "整形済み本文",
+      "type": "マークアップ破損（割り注の閉じ欠落）",
+      "basis": "生wikitext 1873行目。整形時は行末で割り注を閉じた。文字は保持。",
+      "confidence": "高",
+      "translation_note": "訳文は整形後の本文に従った。"
+    },
+    {
+      "id": "N011",
+      "line_id": "L1535",
+      "section": "唐城闕古跡",
+      "original": "文思殿。在舊東華門之東北。}}",
+      "reading": "整形済み本文",
+      "type": "マークアップ破損（余分な }}）",
+      "basis": "生wikitext 1891行目。対応する {{ が無い }} を除去。文字は保持。",
+      "confidence": "高",
+      "translation_note": "訳文は整形後の本文に従った。"
+    },
+    {
+      "id": "N012",
+      "line_id": "L1539",
+      "section": "唐城闕古跡",
+      "original": "飛香院。在莊敬殿之北。}}",
+      "reading": "整形済み本文",
+      "type": "マークアップ破損（余分な }}）",
+      "basis": "生wikitext 1897行目。対応する {{ が無い }} を除去。文字は保持。",
+      "confidence": "高",
+      "translation_note": "訳文は整形後の本文に従った。"
+    },
+    {
+      "id": "N013",
+      "line_id": "L1686",
+      "section": "唐城闕古跡",
+      "original": "西朝堂之南，第三橫街之北，後}}",
+      "reading": "整形済み本文",
+      "type": "マークアップ破損（余分な }}）",
+      "basis": "生wikitext 2089行目。対応する {{ が無い }} を除去。文字は保持。",
+      "confidence": "高",
+      "translation_note": "訳文は整形後の本文に従った。"
+    },
+    {
+      "id": "N014",
+      "line_id": "L1735",
+      "section": "唐城闕古跡",
+      "original": "苑內有合璧宮，{{*|（外側の閉じ }} 欠落）",
+      "reading": "整形済み本文",
+      "type": "マークアップ破損（入れ子外側の閉じ欠落）",
+      "basis": "生wikitext 2161行目。整形時は行末で外側の割り注を閉じた。文字は保持。",
+      "confidence": "高",
+      "translation_note": "訳文は整形後の本文に従った。"
+    },
+    {
+      "id": "N015",
+      "line_id": "L1524",
+      "section": "唐城闕古跡",
+      "original": "宣改殿之南",
+      "reading": "宣政殿之南",
+      "type": "字形疑い",
+      "basis": "唐兩京城坊考本文・文脈では「宣政殿」。",
+      "confidence": "中",
+      "translation_note": "訳文は原文表記「宣改殿」を保持（要確認）。"
+    },
+    {
+      "id": "N016",
+      "line_id": "L1745",
+      "section": "唐城闕古跡",
+      "original": "三面臨洛冰",
+      "reading": "三面臨洛水",
+      "type": "字形疑い",
+      "basis": "「冰」は「水」の誤りとみられる。",
+      "confidence": "高",
+      "translation_note": "訳文では文脈により「洛水」と訳した。"
+    },
+    {
+      "id": "N017",
+      "line_id": "L1997",
+      "section": "宋城闕古跡",
+      "original": "祟聖坊、進賢訪",
+      "reading": "崇聖坊、進賢坊",
+      "type": "字形・OCR疑い",
+      "basis": "「祟」は「崇」、「訪」は「坊」の誤りとみられる。",
+      "confidence": "中",
+      "translation_note": "訳文は原文表記のまま保持。"
+    },
+    {
+      "id": "N018",
+      "line_id": "L1985",
+      "section": "宋城闕古跡",
+      "original": "今不復口門構，但城牆缺口口在□。",
+      "reading": "（欠字混在）",
+      "type": "欠字",
+      "basis": "「口」は欠字、「缺口」の口は通常語。□は欠字。訳文でもそのまま保持。",
+      "confidence": "高",
+      "translation_note": "訳文は「今は再び口門の構造はなく、ただ城牆の缺口口が□にある」と欠字を保持。"
+    },
+    {
+      "id": "N019",
+      "line_id": "L1994",
+      "section": "宋城闕古跡",
+      "original": "元朝皆如舊制。",
+      "reading": "元朝もみな旧制の如し",
+      "type": "時代記述（元）",
+      "basis": "元代重編本系統とみられる根拠。時代タグは「元」として分離。",
+      "confidence": "高",
+      "translation_note": "訳文もそのまま。"
+    },
+    {
+      "id": "N020",
+      "line_id": "L1987",
+      "section": "宋城闕古跡",
+      "original": "金初仍宋制。",
+      "reading": "金の初めはなお宋制に仍る",
+      "type": "時代記述（金）",
+      "basis": "金の記述。時代タグは「金」として分離。",
+      "confidence": "高",
+      "translation_note": "訳文もそのまま。"
+    }
+  ]
+}

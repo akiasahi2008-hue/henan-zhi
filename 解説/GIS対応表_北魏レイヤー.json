@@ -1,0 +1,2115 @@
+{
+  "title": "河南志（後魏城闕古跡） → 洛陽伽藍記GIS 北魏レイヤー対応表（Phase 1）",
+  "target_gis": "../洛陽伽藍記/map/data/fang.json（里坊45）・places.json（施設180）",
+  "note": "後魏城闕古跡の抽出項目（里・坊・寺観・宮殿・門・池園・橋渠・邸宅官署）と既存北魏レイヤーを突合。対応＝正規化完全一致、推定同定（要確認）＝類似度0.72以上、未収録＝既存GISに該当なし。既存GISは読み取りのみ。",
+  "fang_summary": {
+    "total": 32,
+    "対応": 21,
+    "未収録": 9,
+    "推定同定（要確認）": 2
+  },
+  "place_summary": {
+    "total": 98,
+    "対応": 34,
+    "未収録": 61,
+    "推定同定（要確認）": 3
+  },
+  "existing_support": {
+    "fang_total": 45,
+    "fang_name_in_henanzhi_beiwei_section": 27,
+    "place_total": 180,
+    "place_name_in_henanzhi_beiwei_section": 59
+  },
+  "fang_matches": [
+    {
+      "henanzhi_name": "衣冠里",
+      "category": "坊",
+      "line_ids": [
+        "L1076"
+      ],
+      "item_ids": [
+        "H06-0051"
+      ],
+      "gis_id": "fang-002",
+      "gis_name": "衣冠里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-002「衣冠里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "淩陰里",
+      "category": "坊",
+      "line_ids": [
+        "L1088"
+      ],
+      "item_ids": [
+        "H06-0054"
+      ],
+      "gis_id": "fang-003",
+      "gis_name": "凌陰里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-003「凌陰里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "延年里",
+      "category": "坊",
+      "line_ids": [
+        "L1091"
+      ],
+      "item_ids": [
+        "H06-0056"
+      ],
+      "gis_id": "fang-004",
+      "gis_name": "延年里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-004「延年里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "永康里",
+      "category": "坊",
+      "line_ids": [
+        "L1100"
+      ],
+      "item_ids": [
+        "H06-0062"
+      ],
+      "gis_id": "fang-001",
+      "gis_name": "永康里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-001「永康里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "義井里",
+      "category": "坊",
+      "line_ids": [
+        "L1104"
+      ],
+      "item_ids": [
+        "H06-0064"
+      ],
+      "gis_id": "fang-005",
+      "gis_name": "義井里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-005「義井里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "冶粟里",
+      "category": "坊",
+      "line_ids": [
+        "L1112"
+      ],
+      "item_ids": [
+        "H06-0068"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "宜壽里",
+      "category": "坊",
+      "line_ids": [
+        "L1114"
+      ],
+      "item_ids": [
+        "H06-0069"
+      ],
+      "gis_id": "fang-007",
+      "gis_name": "宜壽里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-007「宜壽里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "永和里",
+      "category": "坊",
+      "line_ids": [
+        "L1118"
+      ],
+      "item_ids": [
+        "H06-0074"
+      ],
+      "gis_id": "fang-008",
+      "gis_name": "永和里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-008「永和里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "貴里",
+      "category": "坊",
+      "line_ids": [
+        "L1121"
+      ],
+      "item_ids": [
+        "H06-0075"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "步廣里",
+      "category": "坊",
+      "line_ids": [
+        "L1128"
+      ],
+      "item_ids": [
+        "H06-0077"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "永安里",
+      "category": "坊",
+      "line_ids": [
+        "L1133"
+      ],
+      "item_ids": [
+        "H06-0078"
+      ],
+      "gis_id": "fang-027",
+      "gis_name": "永安里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-027「永安里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "利民里",
+      "category": "坊",
+      "line_ids": [
+        "L1137"
+      ],
+      "item_ids": [
+        "H06-0080"
+      ],
+      "gis_id": "fang-021",
+      "gis_name": "利民里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-021「利民里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "勸學里",
+      "category": "坊",
+      "line_ids": [
+        "L1141"
+      ],
+      "item_ids": [
+        "H06-0083"
+      ],
+      "gis_id": "fang-022",
+      "gis_name": "勸學里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-022「勸學里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "廷賢里",
+      "category": "坊",
+      "line_ids": [
+        "L1144"
+      ],
+      "item_ids": [
+        "H06-0087"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "四夷里",
+      "category": "坊",
+      "line_ids": [
+        "L1150"
+      ],
+      "item_ids": [
+        "H06-0090"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "築宅歸正里",
+      "category": "坊",
+      "line_ids": [
+        "L1152"
+      ],
+      "item_ids": [
+        "H06-0091"
+      ],
+      "gis_id": "fang-019",
+      "gis_name": "歸正里",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.75,
+      "note": "既存fang-019「歸正里」と推定同定（要確認）（類似度=0.75）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "宅北中甘里",
+      "category": "坊",
+      "line_ids": [
+        "L1164"
+      ],
+      "item_ids": [
+        "H06-0092"
+      ],
+      "gis_id": "fang-030",
+      "gis_name": "中甘里",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.75,
+      "note": "既存fang-030「中甘里」と推定同定（要確認）（類似度=0.75）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "建陽里",
+      "category": "坊",
+      "line_ids": [
+        "L1170"
+      ],
+      "item_ids": [
+        "H06-0095"
+      ],
+      "gis_id": "fang-009",
+      "gis_name": "建陽里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-009「建陽里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "綏民里",
+      "category": "坊",
+      "line_ids": [
+        "L1174"
+      ],
+      "item_ids": [
+        "H06-0098"
+      ],
+      "gis_id": "fang-010",
+      "gis_name": "綏民里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-010「綏民里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "崇義里",
+      "category": "坊",
+      "line_ids": [
+        "L1176"
+      ],
+      "item_ids": [
+        "H06-0100"
+      ],
+      "gis_id": "fang-011",
+      "gis_name": "崇義里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-011「崇義里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "東安里",
+      "category": "坊",
+      "line_ids": [
+        "L1180"
+      ],
+      "item_ids": [
+        "H06-0101"
+      ],
+      "gis_id": "fang-012",
+      "gis_name": "東安里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-012「東安里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "暉文里",
+      "category": "坊",
+      "line_ids": [
+        "L1181"
+      ],
+      "item_ids": [
+        "H06-0102"
+      ],
+      "gis_id": "fang-013",
+      "gis_name": "暉文里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-013「暉文里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "敬義里",
+      "category": "坊",
+      "line_ids": [
+        "L1188"
+      ],
+      "item_ids": [
+        "H06-0107"
+      ],
+      "gis_id": "fang-014",
+      "gis_name": "敬義里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-014「敬義里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "昭德里",
+      "category": "坊",
+      "line_ids": [
+        "L1189"
+      ],
+      "item_ids": [
+        "H06-0108"
+      ],
+      "gis_id": "fang-015",
+      "gis_name": "昭德里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-015「昭德里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "孝敬里",
+      "category": "坊",
+      "line_ids": [
+        "L1192"
+      ],
+      "item_ids": [
+        "H06-0110"
+      ],
+      "gis_id": "fang-016",
+      "gis_name": "孝敬里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-016「孝敬里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "孝義里",
+      "category": "坊",
+      "line_ids": [
+        "L1193"
+      ],
+      "item_ids": [
+        "H06-0111"
+      ],
+      "gis_id": "fang-018",
+      "gis_name": "孝義里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-018「孝義里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "景寧里",
+      "category": "坊",
+      "line_ids": [
+        "L1193"
+      ],
+      "item_ids": [
+        "H06-0112"
+      ],
+      "gis_id": "fang-017",
+      "gis_name": "景寧里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-017「景寧里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "照義里",
+      "category": "坊",
+      "line_ids": [
+        "L1199"
+      ],
+      "item_ids": [
+        "H06-0114"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "準財、金肆二里",
+      "category": "坊",
+      "line_ids": [
+        "L1220"
+      ],
+      "item_ids": [
+        "H06-0123"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "齊諧里",
+      "category": "坊",
+      "line_ids": [
+        "L1221"
+      ],
+      "item_ids": [
+        "H06-0124"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "壽邱里",
+      "category": "坊",
+      "line_ids": [
+        "L1222"
+      ],
+      "item_ids": [
+        "H06-0125"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "宜年里",
+      "category": "坊",
+      "line_ids": [
+        "L1224"
+      ],
+      "item_ids": [
+        "H06-0128"
+      ],
+      "gis_id": "fang-041",
+      "gis_name": "宜年里",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存fang-041「宜年里」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    }
+  ],
+  "place_matches": [
+    {
+      "henanzhi_name": "開陽門",
+      "category": "門",
+      "line_ids": [
+        "L0994"
+      ],
+      "item_ids": [
+        "H06-0001"
+      ],
+      "gis_id": "place-0-04",
+      "gis_name": "開陽門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-04「開陽門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "清陽門",
+      "category": "門",
+      "line_ids": [
+        "L0995"
+      ],
+      "item_ids": [
+        "H06-0002"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "稅門",
+      "category": "門",
+      "line_ids": [
+        "L0995"
+      ],
+      "item_ids": [
+        "H06-0003"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "芒門",
+      "category": "門",
+      "line_ids": [
+        "L0995"
+      ],
+      "item_ids": [
+        "H06-0004"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "建春門",
+      "category": "門",
+      "line_ids": [
+        "L0996"
+      ],
+      "item_ids": [
+        "H06-0005"
+      ],
+      "gis_id": "place-0-01",
+      "gis_name": "建春門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-01「建春門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "東陽門",
+      "category": "門",
+      "line_ids": [
+        "L0996"
+      ],
+      "item_ids": [
+        "H06-0006"
+      ],
+      "gis_id": "place-0-02",
+      "gis_name": "東陽門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-02「東陽門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "西明門",
+      "category": "門",
+      "line_ids": [
+        "L0997"
+      ],
+      "item_ids": [
+        "H06-0007"
+      ],
+      "gis_id": "place-0-08",
+      "gis_name": "西明門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-08「西明門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "承明門",
+      "category": "門",
+      "line_ids": [
+        "L1002"
+      ],
+      "item_ids": [
+        "H06-0008"
+      ],
+      "gis_id": "place-0-11",
+      "gis_name": "承明門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-11「承明門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "王南寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1003"
+      ],
+      "item_ids": [
+        "H06-0009"
+      ],
+      "gis_id": "place-T001",
+      "gis_name": "王南寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-T001「王南寺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "廣莫門",
+      "category": "門",
+      "line_ids": [
+        "L1004"
+      ],
+      "item_ids": [
+        "H06-0010"
+      ],
+      "gis_id": "place-0-13",
+      "gis_name": "廣莫門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-13「廣莫門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "大夏門",
+      "category": "門",
+      "line_ids": [
+        "L1005"
+      ],
+      "item_ids": [
+        "H06-0011"
+      ],
+      "gis_id": "place-0-12",
+      "gis_name": "大夏門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-0-12「大夏門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "大司馬門",
+      "category": "門",
+      "line_ids": [
+        "L1011"
+      ],
+      "item_ids": [
+        "H06-0012"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "端門",
+      "category": "門",
+      "line_ids": [
+        "L1012"
+      ],
+      "item_ids": [
+        "H06-0013"
+      ],
+      "gis_id": "place-1-05",
+      "gis_name": "端門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-05「端門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "止車門",
+      "category": "門",
+      "line_ids": [
+        "L1013"
+      ],
+      "item_ids": [
+        "H06-0014"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "朱華門",
+      "category": "門",
+      "line_ids": [
+        "L1014"
+      ],
+      "item_ids": [
+        "H06-0015"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "乾明門",
+      "category": "門",
+      "line_ids": [
+        "L1015"
+      ],
+      "item_ids": [
+        "H06-0016"
+      ],
+      "gis_id": "place-1-06",
+      "gis_name": "乾明門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-06「乾明門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "雲龍門",
+      "category": "門",
+      "line_ids": [
+        "L1016"
+      ],
+      "item_ids": [
+        "H06-0017"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "神虎門",
+      "category": "門",
+      "line_ids": [
+        "L1018"
+      ],
+      "item_ids": [
+        "H06-0018"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "千秋門",
+      "category": "門",
+      "line_ids": [
+        "L1020"
+      ],
+      "item_ids": [
+        "H06-0019"
+      ],
+      "gis_id": "place-1-01",
+      "gis_name": "千秋門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-01「千秋門」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "東掖門",
+      "category": "門",
+      "line_ids": [
+        "L1022"
+      ],
+      "item_ids": [
+        "H06-0020"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "西掖門",
+      "category": "門",
+      "line_ids": [
+        "L1023"
+      ],
+      "item_ids": [
+        "H06-0021"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "太極殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1024"
+      ],
+      "item_ids": [
+        "H06-0022"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "式乾殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1026"
+      ],
+      "item_ids": [
+        "H06-0023"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "徽音殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1027"
+      ],
+      "item_ids": [
+        "H06-0024"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "顯陽殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1028"
+      ],
+      "item_ids": [
+        "H06-0025"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "宣光殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1030"
+      ],
+      "item_ids": [
+        "H06-0026"
+      ],
+      "gis_id": "place-1-35",
+      "gis_name": "宣光殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-35「宣光殿」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "明光殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1032"
+      ],
+      "item_ids": [
+        "H06-0027"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "理訴殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1034"
+      ],
+      "item_ids": [
+        "H06-0028"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "清暑殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1036"
+      ],
+      "item_ids": [
+        "H06-0029"
+      ],
+      "gis_id": "place-1-47",
+      "gis_name": "清暑殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-47「清暑殿」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "觀德殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1037"
+      ],
+      "item_ids": [
+        "H06-0030"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "光極堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1039"
+      ],
+      "item_ids": [
+        "H06-0031"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "宣極堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1040"
+      ],
+      "item_ids": [
+        "H06-0032"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "清徽堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1041"
+      ],
+      "item_ids": [
+        "H06-0033"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "西柏堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1042"
+      ],
+      "item_ids": [
+        "H06-0034"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "凝閑堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1043"
+      ],
+      "item_ids": [
+        "H06-0035"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "茅茨堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1045"
+      ],
+      "item_ids": [
+        "H06-0036"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "東堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1047"
+      ],
+      "item_ids": [
+        "H06-0037"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "含溫堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1048"
+      ],
+      "item_ids": [
+        "H06-0038"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "聽訟觀",
+      "category": "寺観",
+      "line_ids": [
+        "L1049"
+      ],
+      "item_ids": [
+        "H06-0039"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "流化池",
+      "category": "池園",
+      "line_ids": [
+        "L1051"
+      ],
+      "item_ids": [
+        "H06-0040"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "洗煩池",
+      "category": "池園",
+      "line_ids": [
+        "L1053"
+      ],
+      "item_ids": [
+        "H06-0041"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "太尉府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1056"
+      ],
+      "item_ids": [
+        "H06-0042"
+      ],
+      "gis_id": "place-1-14",
+      "gis_name": "太尉府",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-14「太尉府」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "御史臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1060"
+      ],
+      "item_ids": [
+        "H06-0043"
+      ],
+      "gis_id": "place-1-18",
+      "gis_name": "御史臺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-18「御史臺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "左衛府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1062"
+      ],
+      "item_ids": [
+        "H06-0044"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "司徒府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1064"
+      ],
+      "item_ids": [
+        "H06-0045"
+      ],
+      "gis_id": "place-1-08",
+      "gis_name": "司徒府",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-08「司徒府」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "大將軍高肇宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1066"
+      ],
+      "item_ids": [
+        "H06-0046"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "國子學",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1068"
+      ],
+      "item_ids": [
+        "H06-0047"
+      ],
+      "gis_id": "place-1-09",
+      "gis_name": "國子學",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-09「國子學」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "宗正寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1070"
+      ],
+      "item_ids": [
+        "H06-0048"
+      ],
+      "gis_id": "place-1-10",
+      "gis_name": "宗正寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-10「宗正寺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "太廟",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1072",
+        "L1191"
+      ],
+      "item_ids": [
+        "H06-0049",
+        "H06-0109"
+      ],
+      "gis_id": "place-1-11",
+      "gis_name": "太廟",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-11「太廟」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "護軍府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1074"
+      ],
+      "item_ids": [
+        "H06-0050"
+      ],
+      "gis_id": "place-1-12",
+      "gis_name": "護軍府",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-12「護軍府」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "右衛府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1078"
+      ],
+      "item_ids": [
+        "H06-0052"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "太府寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1080"
+      ],
+      "item_ids": [
+        "H06-0053"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "尚書省",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1090"
+      ],
+      "item_ids": [
+        "H06-0055"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "蒙氾池",
+      "category": "池園",
+      "line_ids": [
+        "L1092"
+      ],
+      "item_ids": [
+        "H06-0057"
+      ],
+      "gis_id": "place-1-56",
+      "gis_name": "濛氾池",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-56「濛氾池」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "司空劉騰宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1093"
+      ],
+      "item_ids": [
+        "H06-0058"
+      ],
+      "gis_id": "place-1-57",
+      "gis_name": "劉騰宅",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.75,
+      "note": "既存place-1-57「劉騰宅」と推定同定（要確認）（類似度=0.75）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "太僕寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1094"
+      ],
+      "item_ids": [
+        "H06-0059"
+      ],
+      "gis_id": "place-1-20",
+      "gis_name": "太僕寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-20「太僕寺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "乘黃署",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1096"
+      ],
+      "item_ids": [
+        "H06-0060"
+      ],
+      "gis_id": "place-1-21",
+      "gis_name": "乘黃署",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-21「乘黃署」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "武庫署",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1098"
+      ],
+      "item_ids": [
+        "H06-0061"
+      ],
+      "gis_id": "place-1-22",
+      "gis_name": "武庫署",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-22「武庫署」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "領軍將軍元乂宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1102"
+      ],
+      "item_ids": [
+        "H06-0063"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "司空府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1106"
+      ],
+      "item_ids": [
+        "H06-0065"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "太倉署",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1108"
+      ],
+      "item_ids": [
+        "H06-0066"
+      ],
+      "gis_id": "place-1-23",
+      "gis_name": "太倉",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.8,
+      "note": "既存place-1-23「太倉」と推定同定（要確認）（類似度=0.8）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "導官署",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1110"
+      ],
+      "item_ids": [
+        "H06-0067"
+      ],
+      "gis_id": "place-1-24",
+      "gis_name": "導官署",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-24「導官署」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "中書侍即王翊宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1116"
+      ],
+      "item_ids": [
+        "H06-0070"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "中書監苟勖宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1117"
+      ],
+      "item_ids": [
+        "H06-0071"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "侍中石崇宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1117"
+      ],
+      "item_ids": [
+        "H06-0072"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "園池",
+      "category": "池園",
+      "line_ids": [
+        "L1117",
+        "L1207"
+      ],
+      "item_ids": [
+        "H06-0073",
+        "H06-0118"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "司農寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1124"
+      ],
+      "item_ids": [
+        "H06-0076"
+      ],
+      "gis_id": "place-1-28",
+      "gis_name": "司農寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-1-28「司農寺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "齊王蕭寶寅宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1135"
+      ],
+      "item_ids": [
+        "H06-0079"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "靈臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1138"
+      ],
+      "item_ids": [
+        "H06-0081"
+      ],
+      "gis_id": "place-3-01",
+      "gis_name": "靈臺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-3-01「靈臺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "明堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1139"
+      ],
+      "item_ids": [
+        "H06-0082"
+      ],
+      "gis_id": "place-3-03",
+      "gis_name": "明堂",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-3-03「明堂」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "太學",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1142"
+      ],
+      "item_ids": [
+        "H06-0084"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "勸學里太學",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1143"
+      ],
+      "item_ids": [
+        "H06-0085"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "漢太學",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1143"
+      ],
+      "item_ids": [
+        "H06-0086"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "尚書令王肅宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1145"
+      ],
+      "item_ids": [
+        "H06-0088"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "四夷館",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1149"
+      ],
+      "item_ids": [
+        "H06-0089"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "租場",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1166",
+        "L1167"
+      ],
+      "item_ids": [
+        "H06-0093",
+        "H06-0094"
+      ],
+      "gis_id": "place-2-04",
+      "gis_name": "租場",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-2-04「租場」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "二層樓",
+      "category": "宮殿",
+      "line_ids": [
+        "L1171"
+      ],
+      "item_ids": [
+        "H06-0096"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "土臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1171"
+      ],
+      "item_ids": [
+        "H06-0097"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "七里橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1176"
+      ],
+      "item_ids": [
+        "H06-0099"
+      ],
+      "gis_id": "place-2-07",
+      "gis_name": "七里橋",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-2-07「七里橋」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "太保崔光宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1183"
+      ],
+      "item_ids": [
+        "H06-0103"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "吳主孫浩宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1184"
+      ],
+      "item_ids": [
+        "H06-0104"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "冀州刺史李韶宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1185"
+      ],
+      "item_ids": [
+        "H06-0105"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "秘書監鄭道昭宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1187"
+      ],
+      "item_ids": [
+        "H06-0106"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "車騎將軍張景仁宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1197"
+      ],
+      "item_ids": [
+        "H06-0113"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "儒林館",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1203"
+      ],
+      "item_ids": [
+        "H06-0115"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "高樓",
+      "category": "宮殿",
+      "line_ids": [
+        "L1203"
+      ],
+      "item_ids": [
+        "H06-0116"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "宣忠寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1205"
+      ],
+      "item_ids": [
+        "H06-0117"
+      ],
+      "gis_id": "place-T058",
+      "gis_name": "宣忠寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-T058「宣忠寺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "河陽縣臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1209"
+      ],
+      "item_ids": [
+        "H06-0119"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "漢梁冀宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1209"
+      ],
+      "item_ids": [
+        "H06-0120"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "皇女臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1209"
+      ],
+      "item_ids": [
+        "H06-0121"
+      ],
+      "gis_id": "place-4-01",
+      "gis_name": "皇女臺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-4-01「皇女臺」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "侍中侯剛宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1210"
+      ],
+      "item_ids": [
+        "H06-0122"
+      ],
+      "gis_id": "place-4-03",
+      "gis_name": "侯剛宅",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.75,
+      "note": "既存place-4-03「侯剛宅」と推定同定（要確認）（類似度=0.75）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "河間王琛宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1223"
+      ],
+      "item_ids": [
+        "H06-0126"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "追先寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1223"
+      ],
+      "item_ids": [
+        "H06-0127"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "陳留王景皓宅",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1224"
+      ],
+      "item_ids": [
+        "H06-0129"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "長分橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1225",
+        "L1226"
+      ],
+      "item_ids": [
+        "H06-0130",
+        "H06-0133"
+      ],
+      "gis_id": "place-4-04",
+      "gis_name": "長分橋（張方橋）",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-4-04「長分橋（張方橋）」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    },
+    {
+      "henanzhi_name": "張夫人橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1226"
+      ],
+      "item_ids": [
+        "H06-0131"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "張方橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1226"
+      ],
+      "item_ids": [
+        "H06-0132"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存北魏レイヤー（洛陽伽藍記GIS）に該当なし。要確認。"
+    },
+    {
+      "henanzhi_name": "千金堰",
+      "category": "橋渠",
+      "line_ids": [
+        "L1227"
+      ],
+      "item_ids": [
+        "H06-0134"
+      ],
+      "gis_id": "place-4-05",
+      "gis_name": "千金堰",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存place-4-05「千金堰」と対応（類似度=1.0）。時代は北魏で共通するが、記載・位置の同定は要確認。"
+    }
+  ]
+}

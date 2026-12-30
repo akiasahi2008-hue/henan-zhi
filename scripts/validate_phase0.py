@@ -153,11 +153,12 @@ def main():
     rc, log, _ = git("log", "--reverse", "--format=%H")
     commits = [x for x in log.split("\n") if x]
     check("git_has_commit", len(commits) >= 1, str(commits))
-    check("git_commits_at_most_2", len(commits) <= 2, f"commits={len(commits)}")
+    check("git_commits_at_most_3", len(commits) <= 3, f"commits={len(commits)}")
     if commits:
         rc, files, _ = git("show", "--pretty=", "--name-only", commits[0])
         fset = sorted(x for x in files.split("\n") if x)
         check("git_initial_files_3", fset == ["AGENTS.md", "DESIGN.md", "TASKS.md"], str(fset))
+        check("git_phase0_commit", len(commits) >= 2 and commits[1] == "cfc35df48aecf666e1042230b4c90a66f9502eb8", commits[1] if len(commits) > 1 else "")
     rc, status, _ = git("status", "--porcelain")
     tracked_changed = [l for l in status.split("\n") if l and not l.startswith("??")]
     check("git_tracked_clean_after_initial_commit", not tracked_changed, str(tracked_changed))

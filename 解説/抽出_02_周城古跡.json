@@ -1,0 +1,213 @@
+{
+  "title": "河南志 抽出（周城古跡）",
+  "section": "周城古跡",
+  "count": 11,
+  "by_category": {
+    "邸宅官署": 1,
+    "宮殿": 4,
+    "門": 3,
+    "橋渠": 1,
+    "人物": 1,
+    "用語": 1
+  },
+  "by_era": {
+    "金": 1,
+    "周": 10
+  },
+  "items": [
+    {
+      "id": "H02-0001",
+      "category": "邸宅官署",
+      "name": "中京金昌府",
+      "era": "金",
+      "era_tags": [
+        "金"
+      ],
+      "era_basis": "金の明記",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0244"
+      ],
+      "description": "金於正大築築城，東臨水，南仍承福門迤東，西據東城之西故皇城，北縮於東城之郛僅一里，為中京金昌府，置留守司。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0002",
+      "category": "宮殿",
+      "name": "南北宮",
+      "era": "周",
+      "era_tags": [
+        "周",
+        "漢"
+      ],
+      "era_basis": "部「周城古跡」の主時代／明記: 漢",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0248"
+      ],
+      "description": "有南北宮，漢高祖欲都此。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0003",
+      "category": "門",
+      "name": "圉門",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0261"
+      ],
+      "description": "面有三門，凡十二門：南城門曰圉門，東城門曰鼎門，〈《帝王世紀》曰：東南門名鼎門，蓋九鼎所從入。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0004",
+      "category": "門",
+      "name": "鼎門",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0261"
+      ],
+      "description": "面有三門，凡十二門：南城門曰圉門，東城門曰鼎門，〈《帝王世紀》曰：東南門名鼎門，蓋九鼎所從入。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0005",
+      "category": "門",
+      "name": "路門",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0270"
+      ],
+      "description": "王宮有五門：曰路門、應門、雉門、庫門、皋門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0006",
+      "category": "宮殿",
+      "name": "明堂",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0274"
+      ],
+      "description": "近郊三十里之地為明堂，以祀文王、享上帝。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0007",
+      "category": "宮殿",
+      "name": "一樓",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0290"
+      ],
+      "description": "城上百步有一樓櫓，外有溝渠。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0008",
+      "category": "橋渠",
+      "name": "溝渠",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0290"
+      ],
+      "description": "城上百步有一樓櫓，外有溝渠。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H02-0009",
+      "category": "宮殿",
+      "name": "襄宮",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0301"
+      ],
+      "description": "襄宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "HP-0185",
+      "category": "人物",
+      "name": "平王東遷",
+      "era": "周",
+      "era_tags": [
+        "周"
+      ],
+      "era_basis": "部「周城古跡」の主時代／明記: 王城",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0233"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 而王城西近澗水，南臨洛水，平王東遷宅是。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HT-0004",
+      "category": "用語",
+      "name": "紫微城",
+      "era": "周",
+      "era_tags": [
+        "周",
+        "隋",
+        "唐",
+        "宋"
+      ],
+      "era_basis": "主な出現部「周城古跡」／部「周城古跡」の主時代",
+      "section": "周城古跡",
+      "line_ids": [
+        "L0241",
+        "L1253",
+        "L1479",
+        "L1798"
+      ],
+      "description": "用語「紫微城」の出現（全4行、代表行IDを列挙）。",
+      "confidence": "中",
+      "note": "要確認: 用語の抽出は代表例のみ。全出現は行対応表で確認。"
+    }
+  ]
+}

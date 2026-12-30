@@ -1,0 +1,4870 @@
+{
+  "title": "河南志 → 洛陽ミクロGIS 唐レイヤー対応表（Phase 1）",
+  "target_gis": "../洛陽伽藍記/map/data/tang.json（坊108）・tang_facilities.json（施設541）",
+  "note": "対応＝表記正規化後の完全一致、推定同定（要確認）＝異表記・OCR等で類似度0.72以上、未収録＝既存GISに該当なし。既存GISは読み取りのみで変更しない。逸脱・確定値変更は行っていない。",
+  "fang_summary": {
+    "total": 120,
+    "対応": 99,
+    "推定同定（要確認）": 5,
+    "未収録": 16
+  },
+  "facility_summary": {
+    "total": 226,
+    "未収録": 106,
+    "対応": 110,
+    "推定同定（要確認）": 10
+  },
+  "tang_only_in_gis": [
+    "嘉慶坊",
+    "洛濱坊",
+    "本固本坊",
+    "玉雞坊"
+  ],
+  "existing_support": {
+    "total": 541,
+    "name_in_henanzhi_tang_section": 210,
+    "unplaced": 125,
+    "unplaced_name_in_henanzhi_tang_section": 94,
+    "placed": 416,
+    "name_in_henanzhi_all_sections": 330,
+    "unplaced_name_in_henanzhi_all_sections": 100
+  },
+  "fang_matches": [
+    {
+      "henanzhi_no": 1,
+      "henanzhi_name": "明教坊",
+      "line_id": "L0042",
+      "gis_id": "tang-fang-001",
+      "gis_name": "明教坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 2,
+      "henanzhi_name": "宜人坊",
+      "line_id": "L0044",
+      "gis_id": "tang-fang-002",
+      "gis_name": "宜人坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 3,
+      "henanzhi_name": "淳化坊",
+      "line_id": "L0047",
+      "gis_id": "tang-fang-003",
+      "gis_name": "淳化坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 4,
+      "henanzhi_name": "安業坊",
+      "line_id": "L0048",
+      "gis_id": "tang-fang-004",
+      "gis_name": "安業坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 5,
+      "henanzhi_name": "修文坊",
+      "line_id": "L0049",
+      "gis_id": "tang-fang-005",
+      "gis_name": "修文坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 6,
+      "henanzhi_name": "尚善坊",
+      "line_id": "L0050",
+      "gis_id": "tang-fang-006",
+      "gis_name": "尚善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 7,
+      "henanzhi_name": "樂和坊",
+      "line_id": "L0057",
+      "gis_id": "tang-fang-007",
+      "gis_name": "樂和坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 8,
+      "henanzhi_name": "正乎坊",
+      "line_id": "L0058",
+      "gis_id": "tang-fang-008",
+      "gis_name": "正平坊",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "note": "見出し「正乎坊」／唐108条目「正平坊」（表記異同・要確認）。"
+    },
+    {
+      "henanzhi_no": 9,
+      "henanzhi_name": "修行坊",
+      "line_id": "L0059",
+      "gis_id": "tang-fang-009",
+      "gis_name": "修行坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 10,
+      "henanzhi_name": "崇業坊",
+      "line_id": "L0060",
+      "gis_id": "tang-fang-010",
+      "gis_name": "崇業坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 11,
+      "henanzhi_name": "修業坊",
+      "line_id": "L0061",
+      "gis_id": "tang-fang-011",
+      "gis_name": "修業坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 12,
+      "henanzhi_name": "旌善坊",
+      "line_id": "L0062",
+      "gis_id": "tang-fang-012",
+      "gis_name": "旌善口坊",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "note": "見出し「旌善坊」／唐108条目「旌善口坊」（表記異同・要確認）。"
+    },
+    {
+      "henanzhi_no": 13,
+      "henanzhi_name": "尚賢坊",
+      "line_id": "L0066",
+      "gis_id": "tang-fang-013",
+      "gis_name": "尚賢坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 14,
+      "henanzhi_name": "敦行坊",
+      "line_id": "L0067",
+      "gis_id": "tang-fang-014",
+      "gis_name": "敦行坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 15,
+      "henanzhi_name": "崇政坊",
+      "line_id": "L0068",
+      "gis_id": "tang-fang-015",
+      "gis_name": "崇改坊",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "note": "見出し「崇政坊」／唐108条目「崇改坊」（表記異同・要確認）。"
+    },
+    {
+      "henanzhi_no": 16,
+      "henanzhi_name": "宣範坊",
+      "line_id": "L0069",
+      "gis_id": "tang-fang-016",
+      "gis_name": "宣範坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 17,
+      "henanzhi_name": "恭安坊",
+      "line_id": "L0070",
+      "gis_id": "tang-fang-017",
+      "gis_name": "恭安坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 18,
+      "henanzhi_name": "勸善坊",
+      "line_id": "L0071",
+      "gis_id": "tang-fang-018",
+      "gis_name": "勸善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 19,
+      "henanzhi_name": "惠調坊",
+      "line_id": "L0072",
+      "gis_id": "tang-fang-019",
+      "gis_name": "惠訓坊",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "note": "見出し「惠調坊」／唐108条目「惠訓坊」（表記異同・要確認）。"
+    },
+    {
+      "henanzhi_no": 20,
+      "henanzhi_name": "道術坊",
+      "line_id": "L0073",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 21,
+      "henanzhi_name": "歸德坊",
+      "line_id": "L0077",
+      "gis_id": "tang-fang-020",
+      "gis_name": "歸德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 22,
+      "henanzhi_name": "康俗坊",
+      "line_id": "L0079",
+      "gis_id": "tang-fang-021",
+      "gis_name": "康俗坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 23,
+      "henanzhi_name": "敦化坊",
+      "line_id": "L0080",
+      "gis_id": "tang-fang-022",
+      "gis_name": "敦化坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 24,
+      "henanzhi_name": "道化坊",
+      "line_id": "L0081",
+      "gis_id": "tang-fang-023",
+      "gis_name": "道化坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 25,
+      "henanzhi_name": "溫柔坊",
+      "line_id": "L0082",
+      "gis_id": "tang-fang-024",
+      "gis_name": "溫柔坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 26,
+      "henanzhi_name": "擇善坊",
+      "line_id": "L0083",
+      "gis_id": "tang-fang-025",
+      "gis_name": "擇善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 27,
+      "henanzhi_name": "道德坊",
+      "line_id": "L0084",
+      "gis_id": "tang-fang-026",
+      "gis_name": "道德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 28,
+      "henanzhi_name": "仁和坊",
+      "line_id": "L0089",
+      "gis_id": "tang-fang-027",
+      "gis_name": "仁和坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 29,
+      "henanzhi_name": "正俗坊",
+      "line_id": "L0090",
+      "gis_id": "tang-fang-028",
+      "gis_name": "正俗坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 30,
+      "henanzhi_name": "永豐坊",
+      "line_id": "L0091",
+      "gis_id": "tang-fang-029",
+      "gis_name": "永豐坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 31,
+      "henanzhi_name": "修善坊",
+      "line_id": "L0092",
+      "gis_id": "tang-fang-030",
+      "gis_name": "修善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 32,
+      "henanzhi_name": "思順坊",
+      "line_id": "L0093",
+      "gis_id": "tang-fang-031",
+      "gis_name": "思順坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 33,
+      "henanzhi_name": "福善坊",
+      "line_id": "L0095",
+      "gis_id": "tang-fang-032",
+      "gis_name": "福善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 34,
+      "henanzhi_name": "惠和坊",
+      "line_id": "L0096",
+      "gis_id": "tang-fang-033",
+      "gis_name": "惠和坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 35,
+      "henanzhi_name": "安眾坊",
+      "line_id": "L0097",
+      "gis_id": "tang-fang-034",
+      "gis_name": "安眾坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 36,
+      "henanzhi_name": "興教坊",
+      "line_id": "L0100",
+      "gis_id": "tang-fang-035",
+      "gis_name": "興教坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 37,
+      "henanzhi_name": "宣教坊",
+      "line_id": "L0101",
+      "gis_id": "tang-fang-036",
+      "gis_name": "宣教坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 38,
+      "henanzhi_name": "陶化坊",
+      "line_id": "L0102",
+      "gis_id": "tang-fang-037",
+      "gis_name": "陶化坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 39,
+      "henanzhi_name": "嘉善坊",
+      "line_id": "L0103",
+      "gis_id": "tang-fang-038",
+      "gis_name": "嘉善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 40,
+      "henanzhi_name": "通利坊",
+      "line_id": "L0105",
+      "gis_id": "tang-fang-039",
+      "gis_name": "通利坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 41,
+      "henanzhi_name": "樂成坊",
+      "line_id": "L0106",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 42,
+      "henanzhi_name": "安遠坊",
+      "line_id": "L0107",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 43,
+      "henanzhi_name": "慈惠坊",
+      "line_id": "L0108",
+      "gis_id": "tang-fang-040",
+      "gis_name": "慈惠坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 44,
+      "henanzhi_name": "上林坊",
+      "line_id": "L0109",
+      "gis_id": "tang-fang-084",
+      "gis_name": "上林坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 45,
+      "henanzhi_name": "遊奕坊",
+      "line_id": "L0113",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 46,
+      "henanzhi_name": "集賢坊",
+      "line_id": "L0114",
+      "gis_id": "tang-fang-042",
+      "gis_name": "集賢坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 47,
+      "henanzhi_name": "尊賢坊",
+      "line_id": "L0115",
+      "gis_id": "tang-fang-043",
+      "gis_name": "尊賢坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 48,
+      "henanzhi_name": "章善坊",
+      "line_id": "L0118",
+      "gis_id": "tang-fang-044",
+      "gis_name": "章善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 49,
+      "henanzhi_name": "賢相坊",
+      "line_id": "L0119",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 50,
+      "henanzhi_name": "永泰坊",
+      "line_id": "L0120",
+      "gis_id": "tang-fang-045",
+      "gis_name": "永泰坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 51,
+      "henanzhi_name": "臨闐坊",
+      "line_id": "L0121",
+      "gis_id": "tang-fang-046",
+      "gis_name": "臨闐坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 52,
+      "henanzhi_name": "延福坊",
+      "line_id": "L0122",
+      "gis_id": "tang-fang-047",
+      "gis_name": "廷福坊",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "note": "見出し「延福坊」／唐108条目「廷福坊」（表記異同・要確認）。"
+    },
+    {
+      "henanzhi_no": 53,
+      "henanzhi_name": "富教坊",
+      "line_id": "L0124",
+      "gis_id": "tang-fang-048",
+      "gis_name": "富教坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 54,
+      "henanzhi_name": "詢善坊",
+      "line_id": "L0125",
+      "gis_id": "tang-fang-049",
+      "gis_name": "詢善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 55,
+      "henanzhi_name": "銅駝坊",
+      "line_id": "L0126",
+      "gis_id": "tang-fang-083",
+      "gis_name": "銅駝坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 56,
+      "henanzhi_name": "崇讓坊",
+      "line_id": "L0130",
+      "gis_id": "tang-fang-050",
+      "gis_name": "崇讓坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 57,
+      "henanzhi_name": "履道坊",
+      "line_id": "L0131",
+      "gis_id": "tang-fang-051",
+      "gis_name": "履道坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 58,
+      "henanzhi_name": "履信坊",
+      "line_id": "L0132",
+      "gis_id": "tang-fang-052",
+      "gis_name": "履信坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 59,
+      "henanzhi_name": "會節坊",
+      "line_id": "L0133",
+      "gis_id": "tang-fang-053",
+      "gis_name": "會節坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 60,
+      "henanzhi_name": "綏福坊",
+      "line_id": "L0135",
+      "gis_id": "tang-fang-054",
+      "gis_name": "綏福坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 61,
+      "henanzhi_name": "從善坊",
+      "line_id": "L0137",
+      "gis_id": "tang-fang-055",
+      "gis_name": "從善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 62,
+      "henanzhi_name": "睦仁坊",
+      "line_id": "L0138",
+      "gis_id": "tang-fang-056",
+      "gis_name": "睦仁坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 63,
+      "henanzhi_name": "嘉猷坊",
+      "line_id": "L0139",
+      "gis_id": "tang-fang-057",
+      "gis_name": "嘉猷坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 64,
+      "henanzhi_name": "里仁坊",
+      "line_id": "L0142",
+      "gis_id": "tang-fang-058",
+      "gis_name": "里仁坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 65,
+      "henanzhi_name": "永通坊",
+      "line_id": "L0143",
+      "gis_id": "tang-fang-059",
+      "gis_name": "永通坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 66,
+      "henanzhi_name": "利仁坊",
+      "line_id": "L0144",
+      "gis_id": "tang-fang-060",
+      "gis_name": "利仁坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 67,
+      "henanzhi_name": "歸仁坊",
+      "line_id": "L0145",
+      "gis_id": "tang-fang-061",
+      "gis_name": "歸仁坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 68,
+      "henanzhi_name": "懷仁坊",
+      "line_id": "L0146",
+      "gis_id": "tang-fang-062",
+      "gis_name": "懷仁坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 69,
+      "henanzhi_name": "仁風坊",
+      "line_id": "L0147",
+      "gis_id": "tang-fang-063",
+      "gis_name": "仁風坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 70,
+      "henanzhi_name": "靜仁坊",
+      "line_id": "L0148",
+      "gis_id": "tang-fang-064",
+      "gis_name": "靜仁坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 71,
+      "henanzhi_name": "廷慶坊",
+      "line_id": "L0149",
+      "gis_id": "tang-fang-065",
+      "gis_name": "廷慶坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 72,
+      "henanzhi_name": "寧人坊",
+      "line_id": "L0153",
+      "gis_id": "tang-fang-066",
+      "gis_name": "寧人坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 73,
+      "henanzhi_name": "寬政坊",
+      "line_id": "L0154",
+      "gis_id": "tang-fang-067",
+      "gis_name": "寬政坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 74,
+      "henanzhi_name": "淳風坊",
+      "line_id": "L0155",
+      "gis_id": "tang-fang-068",
+      "gis_name": "淳風坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 75,
+      "henanzhi_name": "宣風坊",
+      "line_id": "L0156",
+      "gis_id": "tang-fang-069",
+      "gis_name": "宣風坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 76,
+      "henanzhi_name": "觀德坊",
+      "line_id": "L0157",
+      "gis_id": "tang-fang-070",
+      "gis_name": "觀德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 77,
+      "henanzhi_name": "積善坊",
+      "line_id": "L0158",
+      "gis_id": "tang-fang-071",
+      "gis_name": "積善坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 78,
+      "henanzhi_name": "從政坊",
+      "line_id": "L0163",
+      "gis_id": "tang-fang-072",
+      "gis_name": "從政坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 79,
+      "henanzhi_name": "大同坊",
+      "line_id": "L0164",
+      "gis_id": "tang-fang-073",
+      "gis_name": "大同坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 80,
+      "henanzhi_name": "承義坊",
+      "line_id": "L0165",
+      "gis_id": "tang-fang-074",
+      "gis_name": "承義坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 81,
+      "henanzhi_name": "明義坊",
+      "line_id": "L0166",
+      "gis_id": "tang-fang-075",
+      "gis_name": "明義坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 82,
+      "henanzhi_name": "教義坊",
+      "line_id": "L0167",
+      "gis_id": "tang-fang-076",
+      "gis_name": "教義坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 83,
+      "henanzhi_name": "廣利坊",
+      "line_id": "L0168",
+      "gis_id": "tang-fang-079",
+      "gis_name": "廣利坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 84,
+      "henanzhi_name": "通濟坊",
+      "line_id": "L0171",
+      "gis_id": "tang-fang-080",
+      "gis_name": "通濟坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 85,
+      "henanzhi_name": "懷義坊",
+      "line_id": "L0172",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 86,
+      "henanzhi_name": "淳和坊",
+      "line_id": "L0173",
+      "gis_id": "tang-fang-081",
+      "gis_name": "淳和坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 87,
+      "henanzhi_name": "南里坊",
+      "line_id": "L0174",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 88,
+      "henanzhi_name": "北里坊",
+      "line_id": "L0175",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 89,
+      "henanzhi_name": "承福坊",
+      "line_id": "L0178",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 90,
+      "henanzhi_name": "立德坊",
+      "line_id": "L0179",
+      "gis_id": "tang-fang-086",
+      "gis_name": "立德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 91,
+      "henanzhi_name": "清化坊",
+      "line_id": "L0180",
+      "gis_id": "tang-fang-087",
+      "gis_name": "清化坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 92,
+      "henanzhi_name": "道光坊",
+      "line_id": "L0185",
+      "gis_id": "tang-fang-088",
+      "gis_name": "道光坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 93,
+      "henanzhi_name": "道義坊",
+      "line_id": "L0186",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 94,
+      "henanzhi_name": "道政坊",
+      "line_id": "L0187",
+      "gis_id": "tang-fang-089",
+      "gis_name": "道政坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 95,
+      "henanzhi_name": "永福坊",
+      "line_id": "L0190",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 96,
+      "henanzhi_name": "思恭坊",
+      "line_id": "L0191",
+      "gis_id": "tang-fang-091",
+      "gis_name": "思恭坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 97,
+      "henanzhi_name": "歸義坊",
+      "line_id": "L0192",
+      "gis_id": "tang-fang-090",
+      "gis_name": "歸義坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 98,
+      "henanzhi_name": "履順坊",
+      "line_id": "L0193",
+      "gis_id": "tang-fang-092",
+      "gis_name": "履順坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 99,
+      "henanzhi_name": "進德坊",
+      "line_id": "L0194",
+      "gis_id": "tang-fang-093",
+      "gis_name": "進德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 100,
+      "henanzhi_name": "溫洛坊",
+      "line_id": "L0197",
+      "gis_id": "tang-fang-085",
+      "gis_name": "溫雒坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "見出し「溫洛坊」／唐108条目「溫雒坊」。字体差（洛/雒）のみ。"
+    },
+    {
+      "henanzhi_no": 101,
+      "henanzhi_name": "景行坊",
+      "line_id": "L0198",
+      "gis_id": "tang-fang-094",
+      "gis_name": "景行坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 102,
+      "henanzhi_name": "北市坊",
+      "line_id": "L0199",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 103,
+      "henanzhi_name": "鄰德坊",
+      "line_id": "L0200",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 104,
+      "henanzhi_name": "敦厚坊",
+      "line_id": "L0201",
+      "gis_id": "tang-fang-095",
+      "gis_name": "敦厚坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 105,
+      "henanzhi_name": "修義坊",
+      "line_id": "L0202",
+      "gis_id": "tang-fang-096",
+      "gis_name": "修義坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 106,
+      "henanzhi_name": "時泰坊",
+      "line_id": "L0205",
+      "gis_id": "tang-fang-097",
+      "gis_name": "時泰坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 107,
+      "henanzhi_name": "時邕坊",
+      "line_id": "L0206",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 108,
+      "henanzhi_name": "立行坊",
+      "line_id": "L0207",
+      "gis_id": "tang-fang-098",
+      "gis_name": "立行坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 109,
+      "henanzhi_name": "殖業坊",
+      "line_id": "L0208",
+      "gis_id": "tang-fang-099",
+      "gis_name": "殖業坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 110,
+      "henanzhi_name": "豐財坊",
+      "line_id": "L0209",
+      "gis_id": "tang-fang-100",
+      "gis_name": "豐財坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 111,
+      "henanzhi_name": "教業坊",
+      "line_id": "L0212",
+      "gis_id": "tang-fang-106",
+      "gis_name": "教業坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 112,
+      "henanzhi_name": "毓材坊",
+      "line_id": "L0213",
+      "gis_id": "tang-fang-101",
+      "gis_name": "毓材坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 113,
+      "henanzhi_name": "德懋坊",
+      "line_id": "L0214",
+      "gis_id": "tang-fang-102",
+      "gis_name": "德懋坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 114,
+      "henanzhi_name": "毓德坊",
+      "line_id": "L0215",
+      "gis_id": "tang-fang-103",
+      "gis_name": "毓德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 115,
+      "henanzhi_name": "審教坊",
+      "line_id": "L0216",
+      "gis_id": "tang-fang-104",
+      "gis_name": "審教坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 116,
+      "henanzhi_name": "積德坊",
+      "line_id": "L0219",
+      "gis_id": "tang-fang-105",
+      "gis_name": "積德坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 117,
+      "henanzhi_name": "賜福坊",
+      "line_id": "L0220",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 118,
+      "henanzhi_name": "教善坊",
+      "line_id": "L0221",
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "note": "唐レイヤー108条目に対応する坊名なし（唐側の欠落・抽出漏れ、または宋代の増設・改称の可能性。要確認）。"
+    },
+    {
+      "henanzhi_no": 119,
+      "henanzhi_name": "興藝坊",
+      "line_id": "L0222",
+      "gis_id": "tang-fang-107",
+      "gis_name": "興藝坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    },
+    {
+      "henanzhi_no": 120,
+      "henanzhi_name": "通遠坊",
+      "line_id": "L0223",
+      "gis_id": "tang-fang-108",
+      "gis_name": "通遠坊",
+      "status": "対応",
+      "confidence": "高",
+      "note": "唐レイヤー108条目と一致（表記正規化後）。"
+    }
+  ],
+  "facility_matches": [
+    {
+      "henanzhi_name": "洛陽宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1484"
+      ],
+      "item_ids": [
+        "H08-0001"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "應天門",
+      "category": "門",
+      "line_ids": [
+        "L1486"
+      ],
+      "item_ids": [
+        "H08-0002"
+      ],
+      "gis_id": "tang-fac-E0111",
+      "gis_name": "應天門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0111「應天門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "則天門",
+      "category": "門",
+      "line_ids": [
+        "L1487"
+      ],
+      "item_ids": [
+        "H08-0003"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "明德門",
+      "category": "門",
+      "line_ids": [
+        "L1488"
+      ],
+      "item_ids": [
+        "H08-0004"
+      ],
+      "gis_id": "tang-fac-E0112",
+      "gis_name": "明德門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0112「明德門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "宣政門",
+      "category": "門",
+      "line_ids": [
+        "L1489"
+      ],
+      "item_ids": [
+        "H08-0005"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "重光門",
+      "category": "門",
+      "line_ids": [
+        "L1490"
+      ],
+      "item_ids": [
+        "H08-0006"
+      ],
+      "gis_id": "tang-fac-E0210",
+      "gis_name": "重光門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0210「重光門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "小門",
+      "category": "門",
+      "line_ids": [
+        "L1491"
+      ],
+      "item_ids": [
+        "H08-0007"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "大和門",
+      "category": "門",
+      "line_ids": [
+        "L1492"
+      ],
+      "item_ids": [
+        "H08-0008"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "長樂門",
+      "category": "門",
+      "line_ids": [
+        "L1493"
+      ],
+      "item_ids": [
+        "H08-0009"
+      ],
+      "gis_id": "tang-fac-E0113",
+      "gis_name": "長樂門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0113「長樂門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "洛城南門",
+      "category": "門",
+      "line_ids": [
+        "L1495",
+        "L1608"
+      ],
+      "item_ids": [
+        "H08-0010",
+        "H08-0105"
+      ],
+      "gis_id": "tang-fac-E0114",
+      "gis_name": "雒城南門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0114「雒城南門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "嘉豫門",
+      "category": "門",
+      "line_ids": [
+        "L1499",
+        "L1727"
+      ],
+      "item_ids": [
+        "H08-0011",
+        "H08-0185"
+      ],
+      "gis_id": "tang-fac-E0118",
+      "gis_name": "嘉豫門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0118「嘉豫門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "寶城門",
+      "category": "門",
+      "line_ids": [
+        "L1500",
+        "L1657"
+      ],
+      "item_ids": [
+        "H08-0012",
+        "H08-0155"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "洛城西門",
+      "category": "門",
+      "line_ids": [
+        "L1501",
+        "L1605"
+      ],
+      "item_ids": [
+        "H08-0013",
+        "H08-0102"
+      ],
+      "gis_id": "tang-fac-E0119",
+      "gis_name": "雒城西門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0119「雒城西門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "安寧門",
+      "category": "門",
+      "line_ids": [
+        "L1502"
+      ],
+      "item_ids": [
+        "H08-0014"
+      ],
+      "gis_id": "tang-fac-E0122",
+      "gis_name": "安寧門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0122「安寧門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "玄武門",
+      "category": "門",
+      "line_ids": [
+        "L1502",
+        "L1643"
+      ],
+      "item_ids": [
+        "H08-0015",
+        "H08-0145"
+      ],
+      "gis_id": "tang-fac-E0121",
+      "gis_name": "玄武門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0121「玄武門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "圓璧南門",
+      "category": "門",
+      "line_ids": [
+        "L1505"
+      ],
+      "item_ids": [
+        "H08-0016"
+      ],
+      "gis_id": "tang-fac-E0127",
+      "gis_name": "圓璧南門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0127「圓璧南門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "曜儀門",
+      "category": "門",
+      "line_ids": [
+        "L1506"
+      ],
+      "item_ids": [
+        "H08-0017"
+      ],
+      "gis_id": "tang-fac-E0124",
+      "gis_name": "曜儀東門",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.857,
+      "note": "既存施設 tang-fac-E0124「曜儀東門」（status=配置, kind=門）と推定同定（要確認）。類似度=0.857。 要確認。"
+    },
+    {
+      "henanzhi_name": "曜儀東門",
+      "category": "門",
+      "line_ids": [
+        "L1507"
+      ],
+      "item_ids": [
+        "H08-0018"
+      ],
+      "gis_id": "tang-fac-E0124",
+      "gis_name": "曜儀東門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0124「曜儀東門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "曜儀西門",
+      "category": "門",
+      "line_ids": [
+        "L1507"
+      ],
+      "item_ids": [
+        "H08-0019"
+      ],
+      "gis_id": "tang-fac-E0125",
+      "gis_name": "曜儀西門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0125「曜儀西門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "圓璧門",
+      "category": "門",
+      "line_ids": [
+        "L1510"
+      ],
+      "item_ids": [
+        "H08-0020"
+      ],
+      "gis_id": "tang-fac-E0127",
+      "gis_name": "圓璧南門",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.857,
+      "note": "既存施設 tang-fac-E0127「圓璧南門」（status=配置, kind=門）と推定同定（要確認）。類似度=0.857。 要確認。"
+    },
+    {
+      "henanzhi_name": "龍光門",
+      "category": "門",
+      "line_ids": [
+        "L1510"
+      ],
+      "item_ids": [
+        "H08-0021"
+      ],
+      "gis_id": "tang-fac-E0128",
+      "gis_name": "龍光門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0128「龍光門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "乾元門",
+      "category": "門",
+      "line_ids": [
+        "L1512"
+      ],
+      "item_ids": [
+        "H08-0022"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "永泰門",
+      "category": "門",
+      "line_ids": [
+        "L1513"
+      ],
+      "item_ids": [
+        "H08-0023"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "千秋門",
+      "category": "門",
+      "line_ids": [
+        "L1514"
+      ],
+      "item_ids": [
+        "H08-0024"
+      ],
+      "gis_id": "tang-fac-E0135",
+      "gis_name": "千秋門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0135「千秋門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "萬春門",
+      "category": "門",
+      "line_ids": [
+        "L1514"
+      ],
+      "item_ids": [
+        "H08-0025"
+      ],
+      "gis_id": "tang-fac-E0134",
+      "gis_name": "萬春門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0134「萬春門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "日華門",
+      "category": "門",
+      "line_ids": [
+        "L1515"
+      ],
+      "item_ids": [
+        "H08-0026"
+      ],
+      "gis_id": "tang-fac-E0132",
+      "gis_name": "日華門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0132「日華門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "東、西橫門",
+      "category": "門",
+      "line_ids": [
+        "L1515"
+      ],
+      "item_ids": [
+        "H08-0027"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "會昌門",
+      "category": "門",
+      "line_ids": [
+        "L1517"
+      ],
+      "item_ids": [
+        "H08-0028"
+      ],
+      "gis_id": "tang-fac-E0153",
+      "gis_name": "會昌門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0153「會昌門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "章善門",
+      "category": "門",
+      "line_ids": [
+        "L1519"
+      ],
+      "item_ids": [
+        "H08-0029"
+      ],
+      "gis_id": "tang-fac-E0154",
+      "gis_name": "章善門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0154「章善門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "門下省",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1519"
+      ],
+      "item_ids": [
+        "H08-0030"
+      ],
+      "gis_id": "tang-fac-E0155",
+      "gis_name": "門下省",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0155「門下省」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "廣運門",
+      "category": "門",
+      "line_ids": [
+        "L1520"
+      ],
+      "item_ids": [
+        "H08-0031"
+      ],
+      "gis_id": "tang-fac-E0169",
+      "gis_name": "廣運門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0169「廣運門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "明福門",
+      "category": "門",
+      "line_ids": [
+        "L1522"
+      ],
+      "item_ids": [
+        "H08-0032"
+      ],
+      "gis_id": "tang-fac-E0170",
+      "gis_name": "明福門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0170「明福門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "中書省",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1523"
+      ],
+      "item_ids": [
+        "H08-0033"
+      ],
+      "gis_id": "tang-fac-E0171",
+      "gis_name": "中書省",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0171「中書省」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "光範門",
+      "category": "門",
+      "line_ids": [
+        "L1523"
+      ],
+      "item_ids": [
+        "H08-0034"
+      ],
+      "gis_id": "tang-fac-E0141",
+      "gis_name": "光範門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0141「光範門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "含元殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1525",
+        "L1526"
+      ],
+      "item_ids": [
+        "H08-0035",
+        "H08-0038"
+      ],
+      "gis_id": "tang-fac-E0130",
+      "gis_name": "含元殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0130「含元殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "乾元殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1526"
+      ],
+      "item_ids": [
+        "H08-0036"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "佛光寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1526"
+      ],
+      "item_ids": [
+        "H08-0037"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "新殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1526"
+      ],
+      "item_ids": [
+        "H08-0039"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "明堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1526"
+      ],
+      "item_ids": [
+        "H08-0040"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "乘明門",
+      "category": "門",
+      "line_ids": [
+        "L1527"
+      ],
+      "item_ids": [
+        "H08-0041"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "宣政殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1528"
+      ],
+      "item_ids": [
+        "H08-0042"
+      ],
+      "gis_id": "tang-fac-E0140",
+      "gis_name": "宣政殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0140「宣政殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "武成門",
+      "category": "門",
+      "line_ids": [
+        "L1529"
+      ],
+      "item_ids": [
+        "H08-0043"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "貞觀殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1530"
+      ],
+      "item_ids": [
+        "H08-0044"
+      ],
+      "gis_id": "tang-fac-E0136",
+      "gis_name": "貞觀殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0136「貞觀殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "徽猷殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1532"
+      ],
+      "item_ids": [
+        "H08-0045"
+      ],
+      "gis_id": "tang-fac-E0137",
+      "gis_name": "徽猷殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0137「徽猷殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "石池",
+      "category": "池園",
+      "line_ids": [
+        "L1533"
+      ],
+      "item_ids": [
+        "H08-0046"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "文思殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1534"
+      ],
+      "item_ids": [
+        "H08-0047"
+      ],
+      "gis_id": "tang-fac-E0157",
+      "gis_name": "文思殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0157「文思殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "莊敬殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1536"
+      ],
+      "item_ids": [
+        "H08-0048"
+      ],
+      "gis_id": "tang-fac-E0158",
+      "gis_name": "莊敬殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0158「莊敬殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "鹿宮院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1537"
+      ],
+      "item_ids": [
+        "H08-0049"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "飛香院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1538"
+      ],
+      "item_ids": [
+        "H08-0050"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "襲芳院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1540"
+      ],
+      "item_ids": [
+        "H08-0051"
+      ],
+      "gis_id": "tang-fac-E0161",
+      "gis_name": "襲芳院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0161「襲芳院」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "大儀殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1542"
+      ],
+      "item_ids": [
+        "H08-0052"
+      ],
+      "gis_id": "tang-fac-E0164",
+      "gis_name": "大儀殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0164「大儀殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "麗春臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1544"
+      ],
+      "item_ids": [
+        "H08-0053"
+      ],
+      "gis_id": "tang-fac-E0165",
+      "gis_name": "麗春臺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0165「麗春臺」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "流杯殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1546"
+      ],
+      "item_ids": [
+        "H08-0054"
+      ],
+      "gis_id": "tang-fac-E0166",
+      "gis_name": "流杯殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0166「流杯殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "宏徽殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1548"
+      ],
+      "item_ids": [
+        "H08-0055"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "陶光園",
+      "category": "池園",
+      "line_ids": [
+        "L1550"
+      ],
+      "item_ids": [
+        "H08-0056"
+      ],
+      "gis_id": "tang-fac-E0138",
+      "gis_name": "陶光園",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0138「陶光園」（status=配置, kind=池園）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "東西渠",
+      "category": "橋渠",
+      "line_ids": [
+        "L1551"
+      ],
+      "item_ids": [
+        "H08-0057"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "觀文殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1552"
+      ],
+      "item_ids": [
+        "H08-0058"
+      ],
+      "gis_id": "tang-fac-E0143",
+      "gis_name": "觀文殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0143「觀文殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "同心閣",
+      "category": "宮殿",
+      "line_ids": [
+        "L1554"
+      ],
+      "item_ids": [
+        "H08-0059"
+      ],
+      "gis_id": "tang-fac-E0144",
+      "gis_name": "同心閣",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0144「同心閣」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "麗日臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1556"
+      ],
+      "item_ids": [
+        "H08-0060"
+      ],
+      "gis_id": "tang-fac-E0145",
+      "gis_name": "麗日臺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0145「麗日臺」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "集仙殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1558"
+      ],
+      "item_ids": [
+        "H08-0061"
+      ],
+      "gis_id": "tang-fac-E0178",
+      "gis_name": "集仙殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0178「集仙殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "迎仙門",
+      "category": "門",
+      "line_ids": [
+        "L1559"
+      ],
+      "item_ids": [
+        "H08-0062"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "波閣",
+      "category": "宮殿",
+      "line_ids": [
+        "L1560"
+      ],
+      "item_ids": [
+        "H08-0063"
+      ],
+      "gis_id": "tang-fac-E0146",
+      "gis_name": "臨波閣",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.8,
+      "note": "既存施設 tang-fac-E0146「臨波閣」（status=配置, kind=宮殿）と推定同定（要確認）。類似度=0.8。 要確認。"
+    },
+    {
+      "henanzhi_name": "登春閣",
+      "category": "宮殿",
+      "line_ids": [
+        "L1561"
+      ],
+      "item_ids": [
+        "H08-0064"
+      ],
+      "gis_id": "tang-fac-E0148",
+      "gis_name": "登春閣",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0148「登春閣」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "飛騎閣",
+      "category": "宮殿",
+      "line_ids": [
+        "L1561"
+      ],
+      "item_ids": [
+        "H08-0065"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "澄華殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1562"
+      ],
+      "item_ids": [
+        "H08-0066"
+      ],
+      "gis_id": "tang-fac-E0149",
+      "gis_name": "澄華殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0149「澄華殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "凝華殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1564"
+      ],
+      "item_ids": [
+        "H08-0067"
+      ],
+      "gis_id": "tang-fac-E0151",
+      "gis_name": "凝華殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0151「凝華殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "安福殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1566"
+      ],
+      "item_ids": [
+        "H08-0068"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "仙居院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1568"
+      ],
+      "item_ids": [
+        "H08-0069"
+      ],
+      "gis_id": "tang-fac-E0184",
+      "gis_name": "仙居院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0184「仙居院」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "出齋院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1570"
+      ],
+      "item_ids": [
+        "H08-0070"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "花光院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1571"
+      ],
+      "item_ids": [
+        "H08-0071"
+      ],
+      "gis_id": "tang-fac-E0180",
+      "gis_name": "花光院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0180「花光院」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "翔龍院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1573"
+      ],
+      "item_ids": [
+        "H08-0072"
+      ],
+      "gis_id": "tang-fac-E0182",
+      "gis_name": "翔龍院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0182「翔龍院」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "神居院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1575"
+      ],
+      "item_ids": [
+        "H08-0073"
+      ],
+      "gis_id": "tang-fac-E0183",
+      "gis_name": "神居院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0183「神居院」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "仁智院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1577"
+      ],
+      "item_ids": [
+        "H08-0074"
+      ],
+      "gis_id": "tang-fac-E0185",
+      "gis_name": "仁智院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0185「仁智院」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "千步閣",
+      "category": "宮殿",
+      "line_ids": [
+        "L1578"
+      ],
+      "item_ids": [
+        "H08-0075"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "歸義門",
+      "category": "門",
+      "line_ids": [
+        "L1578"
+      ],
+      "item_ids": [
+        "H08-0076"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "九淵池",
+      "category": "池園",
+      "line_ids": [
+        "L1579"
+      ],
+      "item_ids": [
+        "H08-0077"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "瑤光殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1581"
+      ],
+      "item_ids": [
+        "H08-0078"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "琉璃亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1583"
+      ],
+      "item_ids": [
+        "H08-0079"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "望景臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1585"
+      ],
+      "item_ids": [
+        "H08-0080"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "一柱觀",
+      "category": "寺観",
+      "line_ids": [
+        "L1587"
+      ],
+      "item_ids": [
+        "H08-0081"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "映日臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1589"
+      ],
+      "item_ids": [
+        "H08-0082"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "三堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1590"
+      ],
+      "item_ids": [
+        "H08-0083"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "閭闔門",
+      "category": "門",
+      "line_ids": [
+        "L1591"
+      ],
+      "item_ids": [
+        "H08-0084"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "蔭殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1592"
+      ],
+      "item_ids": [
+        "H08-0085"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "觀象臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1592"
+      ],
+      "item_ids": [
+        "H08-0086"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "五殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1593",
+        "L1594"
+      ],
+      "item_ids": [
+        "H08-0087",
+        "H08-0088"
+      ],
+      "gis_id": "tang-fac-E0189",
+      "gis_name": "五殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0189「五殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "教埸內庫",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1594"
+      ],
+      "item_ids": [
+        "H08-0089"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "儀鸞殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1595"
+      ],
+      "item_ids": [
+        "H08-0090"
+      ],
+      "gis_id": "tang-fac-E0188",
+      "gis_name": "儀鸞殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0188「儀鸞殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "百戲堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1597"
+      ],
+      "item_ids": [
+        "H08-0091"
+      ],
+      "gis_id": "tang-fac-E0187",
+      "gis_name": "百戲堂",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0187「百戲堂」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "五明殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1599"
+      ],
+      "item_ids": [
+        "H08-0092"
+      ],
+      "gis_id": "tang-fac-E0189",
+      "gis_name": "五殿",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.8,
+      "note": "既存施設 tang-fac-E0189「五殿」（status=配置, kind=宮殿）と推定同定（要確認）。類似度=0.8。 要確認。"
+    },
+    {
+      "henanzhi_name": "春暉門",
+      "category": "門",
+      "line_ids": [
+        "L1601"
+      ],
+      "item_ids": [
+        "H08-0093"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "燭龍門",
+      "category": "門",
+      "line_ids": [
+        "L1601"
+      ],
+      "item_ids": [
+        "H08-0094"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "秋景門",
+      "category": "門",
+      "line_ids": [
+        "L1601"
+      ],
+      "item_ids": [
+        "H08-0095"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "崇賢門",
+      "category": "門",
+      "line_ids": [
+        "L1602"
+      ],
+      "item_ids": [
+        "H08-0096"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "集賢殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1602"
+      ],
+      "item_ids": [
+        "H08-0097"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "仙居殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1603"
+      ],
+      "item_ids": [
+        "H08-0098"
+      ],
+      "gis_id": "tang-fac-E0176",
+      "gis_name": "仙居殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0176「仙居殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "億歲殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1603"
+      ],
+      "item_ids": [
+        "H08-0099"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "同明殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1603"
+      ],
+      "item_ids": [
+        "H08-0100"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "長壽殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1603"
+      ],
+      "item_ids": [
+        "H08-0101"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "德昌殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1606"
+      ],
+      "item_ids": [
+        "H08-0103"
+      ],
+      "gis_id": "tang-fac-E0190",
+      "gis_name": "德昌殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0190「德昌殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "延慶門",
+      "category": "門",
+      "line_ids": [
+        "L1607"
+      ],
+      "item_ids": [
+        "H08-0104"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "洛城殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1608"
+      ],
+      "item_ids": [
+        "H08-0106"
+      ],
+      "gis_id": "tang-fac-E0192",
+      "gis_name": "雒城殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0192「雒城殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "韶暉門",
+      "category": "門",
+      "line_ids": [
+        "L1608"
+      ],
+      "item_ids": [
+        "H08-0107"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "□□□□殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1609"
+      ],
+      "item_ids": [
+        "H08-0108"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "崇福殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1612"
+      ],
+      "item_ids": [
+        "H08-0109"
+      ],
+      "gis_id": "tang-fac-E0197",
+      "gis_name": "崇福殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0197「崇福殿」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "左右銀臺門",
+      "category": "門",
+      "line_ids": [
+        "L1612"
+      ],
+      "item_ids": [
+        "H08-0110"
+      ],
+      "gis_id": "tang-fac-E0206",
+      "gis_name": "左右銀臺門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0206「左右銀臺門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "上陽宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1613"
+      ],
+      "item_ids": [
+        "H08-0111"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "提象門",
+      "category": "門",
+      "line_ids": [
+        "L1617"
+      ],
+      "item_ids": [
+        "H08-0112"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "東西二門",
+      "category": "門",
+      "line_ids": [
+        "L1617"
+      ],
+      "item_ids": [
+        "H08-0113"
+      ],
+      "gis_id": "tang-fac-E0117",
+      "gis_name": "西面二門",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.75,
+      "note": "既存施設 tang-fac-E0117「西面二門」（status=未配置, kind=門）と推定同定（要確認）。類似度=0.75。 要確認。"
+    },
+    {
+      "henanzhi_name": "星躔門",
+      "category": "門",
+      "line_ids": [
+        "L1618"
+      ],
+      "item_ids": [
+        "H08-0114"
+      ],
+      "gis_id": "tang-fac-E0263",
+      "gis_name": "星躔門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0263「星躔門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "政事院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1619"
+      ],
+      "item_ids": [
+        "H08-0115"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "浴日樓",
+      "category": "宮殿",
+      "line_ids": [
+        "L1620"
+      ],
+      "item_ids": [
+        "H08-0116"
+      ],
+      "gis_id": "tang-fac-E0269",
+      "gis_name": "浴日樓",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0269「浴日樓」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "觀風門",
+      "category": "門",
+      "line_ids": [
+        "L1620"
+      ],
+      "item_ids": [
+        "H08-0117"
+      ],
+      "gis_id": "tang-fac-E0268",
+      "gis_name": "觀風門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0268「觀風門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "七寶閣",
+      "category": "宮殿",
+      "line_ids": [
+        "L1622"
+      ],
+      "item_ids": [
+        "H08-0118"
+      ],
+      "gis_id": "tang-fac-E0270",
+      "gis_name": "七寶閣",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0270「七寶閣」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "觀風殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1622"
+      ],
+      "item_ids": [
+        "H08-0119"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "曜掌亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1623"
+      ],
+      "item_ids": [
+        "H08-0120"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "化城院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1624"
+      ],
+      "item_ids": [
+        "H08-0121"
+      ],
+      "gis_id": "tang-fac-E0271",
+      "gis_name": "化城院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0271「化城院」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "甘露殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1626"
+      ],
+      "item_ids": [
+        "H08-0122"
+      ],
+      "gis_id": "tang-fac-E0273",
+      "gis_name": "甘露殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0273「甘露殿」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "洞元堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1627"
+      ],
+      "item_ids": [
+        "H08-0123"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "神和亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1627"
+      ],
+      "item_ids": [
+        "H08-0124"
+      ],
+      "gis_id": "tang-fac-E0276",
+      "gis_name": "神和亭",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0276「神和亭」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "麟趾殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1627"
+      ],
+      "item_ids": [
+        "H08-0125"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "本枝院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1628"
+      ],
+      "item_ids": [
+        "H08-0126"
+      ],
+      "gis_id": "tang-fac-E0278",
+      "gis_name": "本枝院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0278「本枝院」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "麗春殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1628"
+      ],
+      "item_ids": [
+        "H08-0127"
+      ],
+      "gis_id": "tang-fac-E0279",
+      "gis_name": "麗春殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0279「麗春殿」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "含蓮亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1630"
+      ],
+      "item_ids": [
+        "H08-0128"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "宜男亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1630"
+      ],
+      "item_ids": [
+        "H08-0129"
+      ],
+      "gis_id": "tang-fac-E0281",
+      "gis_name": "宜男亭",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0281「宜男亭」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "芙蓉亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1630"
+      ],
+      "item_ids": [
+        "H08-0130"
+      ],
+      "gis_id": "tang-fac-E0280",
+      "gis_name": "西芙蓉亭",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.857,
+      "note": "既存施設 tang-fac-E0280「西芙蓉亭」（status=未配置, kind=宮殿）と推定同定（要確認）。類似度=0.857。 要確認。"
+    },
+    {
+      "henanzhi_name": "芬芳門",
+      "category": "門",
+      "line_ids": [
+        "L1630"
+      ],
+      "item_ids": [
+        "H08-0131"
+      ],
+      "gis_id": "tang-fac-E0267",
+      "gis_name": "芬芳門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0267「芬芳門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "芬芳殿",
+      "category": "宮殿",
+      "line_ids": [
+        "L1631"
+      ],
+      "item_ids": [
+        "H08-0132"
+      ],
+      "gis_id": "tang-fac-E0283",
+      "gis_name": "芬芳殿",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0283「芬芳殿」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "露菊亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1632"
+      ],
+      "item_ids": [
+        "H08-0133"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "九淵亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1633"
+      ],
+      "item_ids": [
+        "H08-0134"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "仙雒門",
+      "category": "門",
+      "line_ids": [
+        "L1635"
+      ],
+      "item_ids": [
+        "H08-0135"
+      ],
+      "gis_id": "tang-fac-E0265",
+      "gis_name": "仙雒門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0265「仙雒門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "通仙門",
+      "category": "門",
+      "line_ids": [
+        "L1636"
+      ],
+      "item_ids": [
+        "H08-0136"
+      ],
+      "gis_id": "tang-fac-E0266",
+      "gis_name": "通仙門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0266「通仙門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "玉京門",
+      "category": "門",
+      "line_ids": [
+        "L1638"
+      ],
+      "item_ids": [
+        "H08-0137"
+      ],
+      "gis_id": "tang-fac-E0285",
+      "gis_name": "玉京門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0285「玉京門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "甘湯院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1638"
+      ],
+      "item_ids": [
+        "H08-0138"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "泰初門",
+      "category": "門",
+      "line_ids": [
+        "L1639"
+      ],
+      "item_ids": [
+        "H08-0139"
+      ],
+      "gis_id": "tang-fac-E0287",
+      "gis_name": "泰初門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0287「泰初門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "客省院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1640"
+      ],
+      "item_ids": [
+        "H08-0140"
+      ],
+      "gis_id": "tang-fac-E0292",
+      "gis_name": "客省院",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0292「客省院」（status=未配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "西上陽宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1641"
+      ],
+      "item_ids": [
+        "H08-0141"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "仙桃門",
+      "category": "門",
+      "line_ids": [
+        "L1643"
+      ],
+      "item_ids": [
+        "H08-0142"
+      ],
+      "gis_id": "tang-fac-E0289",
+      "gis_name": "仙桃門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0289「仙桃門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "含露門",
+      "category": "門",
+      "line_ids": [
+        "L1643"
+      ],
+      "item_ids": [
+        "H08-0143"
+      ],
+      "gis_id": "tang-fac-E0288",
+      "gis_name": "含露門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0288「含露門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "壽昌門",
+      "category": "門",
+      "line_ids": [
+        "L1643"
+      ],
+      "item_ids": [
+        "H08-0144"
+      ],
+      "gis_id": "tang-fac-E0290",
+      "gis_name": "壽昌門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0290「壽昌門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "金華門",
+      "category": "門",
+      "line_ids": [
+        "L1646"
+      ],
+      "item_ids": [
+        "H08-0146"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "端門",
+      "category": "門",
+      "line_ids": [
+        "L1651"
+      ],
+      "item_ids": [
+        "H08-0147"
+      ],
+      "gis_id": "tang-fac-E0213",
+      "gis_name": "端門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0213「端門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "右掖門",
+      "category": "門",
+      "line_ids": [
+        "L1652"
+      ],
+      "item_ids": [
+        "H08-0148"
+      ],
+      "gis_id": "tang-fac-E0215",
+      "gis_name": "右掖門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0215「右掖門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "左掖門",
+      "category": "門",
+      "line_ids": [
+        "L1652"
+      ],
+      "item_ids": [
+        "H08-0149"
+      ],
+      "gis_id": "tang-fac-E0214",
+      "gis_name": "左掖門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0214「左掖門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "賓耀門",
+      "category": "門",
+      "line_ids": [
+        "L1653"
+      ],
+      "item_ids": [
+        "H08-0150"
+      ],
+      "gis_id": "tang-fac-E0216",
+      "gis_name": "賓耀門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0216「賓耀門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "東太陽門",
+      "category": "門",
+      "line_ids": [
+        "L1654"
+      ],
+      "item_ids": [
+        "H08-0151"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "麗景門",
+      "category": "門",
+      "line_ids": [
+        "L1655"
+      ],
+      "item_ids": [
+        "H08-0152"
+      ],
+      "gis_id": "tang-fac-E0217",
+      "gis_name": "麗景門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0217「麗景門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "宣耀門",
+      "category": "門",
+      "line_ids": [
+        "L1656"
+      ],
+      "item_ids": [
+        "H08-0153"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "咸安門",
+      "category": "門",
+      "line_ids": [
+        "L1657"
+      ],
+      "item_ids": [
+        "H08-0154"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "由儀門",
+      "category": "門",
+      "line_ids": [
+        "L1657"
+      ],
+      "item_ids": [
+        "H08-0156"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "西太陽門",
+      "category": "門",
+      "line_ids": [
+        "L1657"
+      ],
+      "item_ids": [
+        "H08-0157"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "左監門衛",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1662"
+      ],
+      "item_ids": [
+        "H08-0158"
+      ],
+      "gis_id": "tang-fac-E0222",
+      "gis_name": "左監門衛",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0222「左監門衛」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "左翊衛",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1664"
+      ],
+      "item_ids": [
+        "H08-0159"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "尚輦局",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1666"
+      ],
+      "item_ids": [
+        "H08-0160"
+      ],
+      "gis_id": "tang-fac-E0224",
+      "gis_name": "尚輦局",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0224「尚輦局」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "左備身府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1669"
+      ],
+      "item_ids": [
+        "H08-0161"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "左領左右府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1669"
+      ],
+      "item_ids": [
+        "H08-0162"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "領軍衛",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1674"
+      ],
+      "item_ids": [
+        "H08-0163"
+      ],
+      "gis_id": "tang-fac-E0231",
+      "gis_name": "左領軍衛",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.857,
+      "note": "既存施設 tang-fac-E0231「左領軍衛」（status=配置, kind=官署）と推定同定（要確認）。類似度=0.857。 要確認。"
+    },
+    {
+      "henanzhi_name": "左御衛府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1675"
+      ],
+      "item_ids": [
+        "H08-0164"
+      ],
+      "gis_id": "tang-fac-E0223",
+      "gis_name": "左衛率府",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.75,
+      "note": "既存施設 tang-fac-E0223「左衛率府」（status=配置, kind=官署）と推定同定（要確認）。類似度=0.75。 要確認。"
+    },
+    {
+      "henanzhi_name": "鴻臚寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1676"
+      ],
+      "item_ids": [
+        "H08-0165"
+      ],
+      "gis_id": "tang-fac-E0232",
+      "gis_name": "鴻臚寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0232「鴻臚寺」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "中宗廟",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1680"
+      ],
+      "item_ids": [
+        "H08-0166"
+      ],
+      "gis_id": "tang-fac-E0235",
+      "gis_name": "中宗布廟",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.857,
+      "note": "既存施設 tang-fac-E0235「中宗布廟」（status=配置, kind=礼制）と推定同定（要確認）。類似度=0.857。 要確認。"
+    },
+    {
+      "henanzhi_name": "史省",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1682"
+      ],
+      "item_ids": [
+        "H08-0167"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "西朝堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1682"
+      ],
+      "item_ids": [
+        "H08-0168"
+      ],
+      "gis_id": "tang-fac-E0236",
+      "gis_name": "西朝堂",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0236「西朝堂」（status=配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "倉院",
+      "category": "宮殿",
+      "line_ids": [
+        "L1685"
+      ],
+      "item_ids": [
+        "H08-0169"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "右司御率府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1687"
+      ],
+      "item_ids": [
+        "H08-0170"
+      ],
+      "gis_id": "tang-fac-E0239",
+      "gis_name": "右司禦率府",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0239「右司禦率府」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "司宮臺",
+      "category": "宮殿",
+      "line_ids": [
+        "L1696"
+      ],
+      "item_ids": [
+        "H08-0171"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "良醞署",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1696"
+      ],
+      "item_ids": [
+        "H08-0173"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "詹事府",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1697"
+      ],
+      "item_ids": [
+        "H08-0174"
+      ],
+      "gis_id": "tang-fac-E0251",
+      "gis_name": "詹事府",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0251「詹事府」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "宣仁門",
+      "category": "門",
+      "line_ids": [
+        "L1703"
+      ],
+      "item_ids": [
+        "H08-0175"
+      ],
+      "gis_id": "tang-fac-E0253",
+      "gis_name": "宣仁門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0253「宣仁門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "承福門",
+      "category": "門",
+      "line_ids": [
+        "L1705"
+      ],
+      "item_ids": [
+        "H08-0176"
+      ],
+      "gis_id": "tang-fac-E0252",
+      "gis_name": "承福門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0252「承福門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "含嘉門",
+      "category": "門",
+      "line_ids": [
+        "L1707"
+      ],
+      "item_ids": [
+        "H08-0177"
+      ],
+      "gis_id": "tang-fac-E0254",
+      "gis_name": "含嘉門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0254「含嘉門」（status=配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "德猷門",
+      "category": "門",
+      "line_ids": [
+        "L1708"
+      ],
+      "item_ids": [
+        "H08-0178"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "太常寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1714"
+      ],
+      "item_ids": [
+        "H08-0179"
+      ],
+      "gis_id": "tang-fac-E0257",
+      "gis_name": "太常寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0257「太常寺」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "少府監",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1718"
+      ],
+      "item_ids": [
+        "H08-0180"
+      ],
+      "gis_id": "tang-fac-E0259",
+      "gis_name": "少府監",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0259「少府監」（status=配置, kind=官署）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "東都苑",
+      "category": "池園",
+      "line_ids": [
+        "L1722"
+      ],
+      "item_ids": [
+        "H08-0181"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "上林苑",
+      "category": "池園",
+      "line_ids": [
+        "L1723"
+      ],
+      "item_ids": [
+        "H08-0182"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "會通苑",
+      "category": "池園",
+      "line_ids": [
+        "L1723"
+      ],
+      "item_ids": [
+        "H08-0183"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "神都苑",
+      "category": "池園",
+      "line_ids": [
+        "L1723"
+      ],
+      "item_ids": [
+        "H08-0184"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "翔鳳觀",
+      "category": "寺観",
+      "line_ids": [
+        "L1727"
+      ],
+      "item_ids": [
+        "H08-0186"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "上陽門",
+      "category": "門",
+      "line_ids": [
+        "L1728"
+      ],
+      "item_ids": [
+        "H08-0187"
+      ],
+      "gis_id": "tang-fac-E0296",
+      "gis_name": "上陽門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0296「上陽門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "新開門",
+      "category": "門",
+      "line_ids": [
+        "L1728"
+      ],
+      "item_ids": [
+        "H08-0188"
+      ],
+      "gis_id": "tang-fac-E0297",
+      "gis_name": "新開門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0297「新開門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "望春門",
+      "category": "門",
+      "line_ids": [
+        "L1728"
+      ],
+      "item_ids": [
+        "H08-0189"
+      ],
+      "gis_id": "tang-fac-E0298",
+      "gis_name": "望春門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0298「望春門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "清夏門",
+      "category": "門",
+      "line_ids": [
+        "L1729"
+      ],
+      "item_ids": [
+        "H08-0190"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "興善門",
+      "category": "門",
+      "line_ids": [
+        "L1729"
+      ],
+      "item_ids": [
+        "H08-0191"
+      ],
+      "gis_id": "tang-fac-E0299",
+      "gis_name": "興善門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0299「興善門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "興安門",
+      "category": "門",
+      "line_ids": [
+        "L1730"
+      ],
+      "item_ids": [
+        "H08-0192"
+      ],
+      "gis_id": "tang-fac-E0300",
+      "gis_name": "興安門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0300「興安門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "靈光門",
+      "category": "門",
+      "line_ids": [
+        "L1730"
+      ],
+      "item_ids": [
+        "H08-0193"
+      ],
+      "gis_id": "tang-fac-E0301",
+      "gis_name": "靈光門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0301「靈光門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "昭仁門",
+      "category": "門",
+      "line_ids": [
+        "L1731"
+      ],
+      "item_ids": [
+        "H08-0194"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "籠煙門",
+      "category": "門",
+      "line_ids": [
+        "L1732"
+      ],
+      "item_ids": [
+        "H08-0195"
+      ],
+      "gis_id": "tang-fac-E0305",
+      "gis_name": "籠煙門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0305「籠煙門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "迎秋門",
+      "category": "門",
+      "line_ids": [
+        "L1732"
+      ],
+      "item_ids": [
+        "H08-0196"
+      ],
+      "gis_id": "tang-fac-E0303",
+      "gis_name": "迎秋門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0303「迎秋門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "遊義門",
+      "category": "門",
+      "line_ids": [
+        "L1732"
+      ],
+      "item_ids": [
+        "H08-0197"
+      ],
+      "gis_id": "tang-fac-E0304",
+      "gis_name": "遊義門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0304「遊義門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "靈溪門",
+      "category": "門",
+      "line_ids": [
+        "L1732"
+      ],
+      "item_ids": [
+        "H08-0198"
+      ],
+      "gis_id": "tang-fac-E0306",
+      "gis_name": "靈溪門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0306「靈溪門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "風和門",
+      "category": "門",
+      "line_ids": [
+        "L1732"
+      ],
+      "item_ids": [
+        "H08-0199"
+      ],
+      "gis_id": "tang-fac-E0307",
+      "gis_name": "風和門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0307「風和門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "元圃門",
+      "category": "門",
+      "line_ids": [
+        "L1733"
+      ],
+      "item_ids": [
+        "H08-0200"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "御冬門",
+      "category": "門",
+      "line_ids": [
+        "L1733"
+      ],
+      "item_ids": [
+        "H08-0201"
+      ],
+      "gis_id": "tang-fac-E0312",
+      "gis_name": "禦冬門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0312「禦冬門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "朝陽門",
+      "category": "門",
+      "line_ids": [
+        "L1733"
+      ],
+      "item_ids": [
+        "H08-0202"
+      ],
+      "gis_id": "tang-fac-E0309",
+      "gis_name": "朝陽門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0309「朝陽門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "膺福門",
+      "category": "門",
+      "line_ids": [
+        "L1733"
+      ],
+      "item_ids": [
+        "H08-0203"
+      ],
+      "gis_id": "tang-fac-E0313",
+      "gis_name": "膺福門",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0313「膺福門」（status=未配置, kind=門）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "靈圃門",
+      "category": "門",
+      "line_ids": [
+        "L1733"
+      ],
+      "item_ids": [
+        "H08-0204"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "東都苑北面監",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1734"
+      ],
+      "item_ids": [
+        "H08-0205"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "東都苑南面監",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1734"
+      ],
+      "item_ids": [
+        "H08-0206"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "東都苑東面監",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1734"
+      ],
+      "item_ids": [
+        "H08-0207"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "東都苑西面監",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1734"
+      ],
+      "item_ids": [
+        "H08-0208"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "合璧宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1735"
+      ],
+      "item_ids": [
+        "H08-0209"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "射堂",
+      "category": "宮殿",
+      "line_ids": [
+        "L1741"
+      ],
+      "item_ids": [
+        "H08-0210"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "顯仁宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1741"
+      ],
+      "item_ids": [
+        "H08-0211"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "黃女宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1744"
+      ],
+      "item_ids": [
+        "H08-0212"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "金穀亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1747"
+      ],
+      "item_ids": [
+        "H08-0213"
+      ],
+      "gis_id": "tang-fac-E0316",
+      "gis_name": "金谷亭",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0316「金谷亭」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "淩波宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1749"
+      ],
+      "item_ids": [
+        "H08-0214"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "朝陽宮",
+      "category": "宮殿",
+      "line_ids": [
+        "L1750"
+      ],
+      "item_ids": [
+        "H08-0215"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "迥流亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1750"
+      ],
+      "item_ids": [
+        "H08-0216"
+      ],
+      "gis_id": "tang-fac-E0329",
+      "gis_name": "迥流亭",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0329「迥流亭」（status=未配置, kind=宮殿）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "凝碧亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1751"
+      ],
+      "item_ids": [
+        "H08-0217"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "右東都苑",
+      "category": "池園",
+      "line_ids": [
+        "L1752"
+      ],
+      "item_ids": [
+        "H08-0218"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "士和亭",
+      "category": "宮殿",
+      "line_ids": [
+        "L1753"
+      ],
+      "item_ids": [
+        "H08-0219"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "洛漕諸渠",
+      "category": "橋渠",
+      "line_ids": [
+        "L1754"
+      ],
+      "item_ids": [
+        "H08-0220"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "天津橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1756"
+      ],
+      "item_ids": [
+        "H08-0221"
+      ],
+      "gis_id": "tang-fac-E0373",
+      "gis_name": "天津橋",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0373「天津橋」（status=配置, kind=橋）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "星津橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1756"
+      ],
+      "item_ids": [
+        "H08-0222"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "黃道橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1756"
+      ],
+      "item_ids": [
+        "H08-0223"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "魏王池",
+      "category": "池園",
+      "line_ids": [
+        "L1757",
+        "L1758"
+      ],
+      "item_ids": [
+        "H08-0224",
+        "H08-0225"
+      ],
+      "gis_id": "tang-fac-E0688",
+      "gis_name": "魏王池",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0688「魏王池」（status=未配置, kind=池園）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "漕渠",
+      "category": "橋渠",
+      "line_ids": [
+        "L1759",
+        "L1776"
+      ],
+      "item_ids": [
+        "H08-0226",
+        "H08-0231"
+      ],
+      "gis_id": "tang-fac-E0702",
+      "gis_name": "漕渠橋",
+      "status": "推定同定（要確認）",
+      "confidence": "中",
+      "similarity": 0.8,
+      "note": "既存施設 tang-fac-E0702「漕渠橋」（status=未配置, kind=橋）と推定同定（要確認）。類似度=0.8。 要確認。"
+    },
+    {
+      "henanzhi_name": "浮橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1765"
+      ],
+      "item_ids": [
+        "H08-0227"
+      ],
+      "gis_id": "tang-fac-E0692",
+      "gis_name": "浮橋",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0692「浮橋」（status=未配置, kind=橋）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "新潭",
+      "category": "池園",
+      "line_ids": [
+        "L1772"
+      ],
+      "item_ids": [
+        "H08-0228"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "租場",
+      "category": "邸宅官署",
+      "line_ids": [
+        "L1773"
+      ],
+      "item_ids": [
+        "H08-0229"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "西漕橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1774"
+      ],
+      "item_ids": [
+        "H08-0230"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "通濟橋",
+      "category": "橋渠",
+      "line_ids": [
+        "L1777"
+      ],
+      "item_ids": [
+        "H08-0232"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "分穀渠",
+      "category": "橋渠",
+      "line_ids": [
+        "L1779"
+      ],
+      "item_ids": [
+        "H08-0233"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "南運渠",
+      "category": "橋渠",
+      "line_ids": [
+        "L1781"
+      ],
+      "item_ids": [
+        "H08-0234"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    },
+    {
+      "henanzhi_name": "福先寺",
+      "category": "寺観",
+      "line_ids": [
+        "L1782"
+      ],
+      "item_ids": [
+        "H08-0235"
+      ],
+      "gis_id": "tang-fac-E0546",
+      "gis_name": "福先寺",
+      "status": "対応",
+      "confidence": "高",
+      "similarity": 1.0,
+      "note": "既存施設 tang-fac-E0546「福先寺」（status=配置, kind=寺）と対応。類似度=1.0。"
+    },
+    {
+      "henanzhi_name": "分渠",
+      "category": "橋渠",
+      "line_ids": [
+        "L1783"
+      ],
+      "item_ids": [
+        "H08-0236"
+      ],
+      "gis_id": "",
+      "gis_name": "",
+      "status": "未収録",
+      "confidence": "低",
+      "similarity": null,
+      "note": "既存唐レイヤー541施設に該当なし。追加材料（要確認）。"
+    }
+  ]
+}

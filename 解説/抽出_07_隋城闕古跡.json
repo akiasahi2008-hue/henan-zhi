@@ -1,0 +1,2237 @@
+{
+  "title": "河南志 抽出（隋城闕古跡）",
+  "section": "隋城闕古跡",
+  "count": 130,
+  "by_category": {
+    "門": 54,
+    "寺観": 10,
+    "宮殿": 37,
+    "池園": 10,
+    "橋渠": 10,
+    "邸宅官署": 4,
+    "坊": 1,
+    "人物": 4
+  },
+  "by_era": {
+    "隋": 130
+  },
+  "items": [
+    {
+      "id": "H07-0001",
+      "category": "門",
+      "name": "定鼎門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1241"
+      ],
+      "description": "南面三門：正南曰定鼎門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0002",
+      "category": "門",
+      "name": "長夏門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1243"
+      ],
+      "description": "東曰長夏門，〈在定鼎門東五里。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0003",
+      "category": "門",
+      "name": "厚載門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1244"
+      ],
+      "description": "西曰厚載門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0004",
+      "category": "門",
+      "name": "白虎門",
+      "era": "隋",
+      "era_tags": [
+        "隋",
+        "唐"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 唐初・隋曰",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1245"
+      ],
+      "description": "〈在定鼎門西二里，隋曰白虎門。唐初避廟諱改。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0005",
+      "category": "門",
+      "name": "上東門",
+      "era": "隋",
+      "era_tags": [
+        "隋",
+        "唐"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 唐初・隋曰",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1246"
+      ],
+      "description": "東面三門：北曰上東門，〈西對東城之宣仁門。隋曰上春，唐初改。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0006",
+      "category": "門",
+      "name": "羅門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1247"
+      ],
+      "description": "中曰羅門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0007",
+      "category": "門",
+      "name": "建春門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1249"
+      ],
+      "description": "南曰建春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0008",
+      "category": "門",
+      "name": "接喜門",
+      "era": "隋",
+      "era_tags": [
+        "隋",
+        "唐"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 唐初・隋曰",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1251"
+      ],
+      "description": "北面二門：東曰接喜門，〈隋曰喜寧，唐初改。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0009",
+      "category": "門",
+      "name": "徽安門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1252"
+      ],
+      "description": "西曰徽安門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0010",
+      "category": "門",
+      "name": "則天門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1256"
+      ],
+      "description": "南面四門：正門曰則天門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0011",
+      "category": "寺観",
+      "name": "兩重觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1257"
+      ],
+      "description": "〈門有兩重觀：上曰紫微觀。左右連闕，闕高一百二十尺。南去端門五百步。王世充僭位，改順天門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0012",
+      "category": "寺観",
+      "name": "紫微觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1257"
+      ],
+      "description": "〈門有兩重觀：上曰紫微觀。左右連闕，闕高一百二十尺。南去端門五百步。王世充僭位，改順天門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0013",
+      "category": "門",
+      "name": "興教門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1258"
+      ],
+      "description": "東曰興教門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0014",
+      "category": "門",
+      "name": "永康門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1259"
+      ],
+      "description": "〈去則天門二百步。留守居於門外。東城屈向北，有門東啟，曰永康門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0015",
+      "category": "門",
+      "name": "泰和門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1260"
+      ],
+      "description": "又東曰泰和門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0016",
+      "category": "門",
+      "name": "光政門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1262"
+      ],
+      "description": "西曰光政門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0017",
+      "category": "門",
+      "name": "隆慶門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1263"
+      ],
+      "description": "〈去則天門二百步。門西城屈向北，有門西啟，曰隆慶門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0018",
+      "category": "門",
+      "name": "重光門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1264"
+      ],
+      "description": "東面一門：曰重光門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0019",
+      "category": "門",
+      "name": "寶城門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1266"
+      ],
+      "description": "西面一門：曰寶城門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0020",
+      "category": "寺観",
+      "name": "飛雲觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1267"
+      ],
+      "description": "〈門上曰飛雲觀。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0021",
+      "category": "門",
+      "name": "玄武門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1268"
+      ],
+      "description": "北面一門：曰玄武門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0022",
+      "category": "門",
+      "name": "曜儀門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1270"
+      ],
+      "description": "玄武門北，曰曜儀門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0023",
+      "category": "門",
+      "name": "圓壁門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1272"
+      ],
+      "description": "其北曰圓壁門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0024",
+      "category": "門",
+      "name": "方諸門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1274"
+      ],
+      "description": "門之西曰方諸門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0025",
+      "category": "門",
+      "name": "永泰門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1276"
+      ],
+      "description": "則天門北曰永泰門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0026",
+      "category": "門",
+      "name": "建明門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1277"
+      ],
+      "description": "〈相去四十五步。王世充改曰建明門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0027",
+      "category": "門",
+      "name": "東華門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1278"
+      ],
+      "description": "東西橫門曰東華門，曰西華門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0028",
+      "category": "門",
+      "name": "西華門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1278"
+      ],
+      "description": "東西橫門曰東華門，曰西華門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0029",
+      "category": "門",
+      "name": "乾陽門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1279"
+      ],
+      "description": "永泰門北曰乾陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0030",
+      "category": "宮殿",
+      "name": "乾陽殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1281"
+      ],
+      "description": "正殿曰乾陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0031",
+      "category": "宮殿",
+      "name": "福光殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1282"
+      ],
+      "description": "〈去乾陽門一百二十步。殿三十間，二十九架，闊九丈，從地至鴟尾二百七十尺。有三階軒，其柱大二十四圍。南軒垂以朱絲網絡，王世充改曰福光殿。庭東、西有鍾鼓重樓。漏刻在樓下。左右各有大井，井面闊二十尺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0032",
+      "category": "宮殿",
+      "name": "鍾鼓重樓",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1282"
+      ],
+      "description": "〈去乾陽門一百二十步。殿三十間，二十九架，闊九丈，從地至鴟尾二百七十尺。有三階軒，其柱大二十四圍。南軒垂以朱絲網絡，王世充改曰福光殿。庭東、西有鍾鼓重樓。漏刻在樓下。左右各有大井，井面闊二十尺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0033",
+      "category": "宮殿",
+      "name": "東、西上閣",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1298"
+      ],
+      "description": "東、西上閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0034",
+      "category": "門",
+      "name": "大業門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 大業",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1300"
+      ],
+      "description": "大業門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0035",
+      "category": "宮殿",
+      "name": "大業殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 大業",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1302"
+      ],
+      "description": "門內大業殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0036",
+      "category": "門",
+      "name": "會昌門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1304"
+      ],
+      "description": "興教門北曰會昌門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0037",
+      "category": "門",
+      "name": "重潤門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1309"
+      ],
+      "description": "重潤門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0038",
+      "category": "門",
+      "name": "景運門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1311"
+      ],
+      "description": "光政門北曰景運門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0039",
+      "category": "門",
+      "name": "顯福門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1313"
+      ],
+      "description": "次北曰顯福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0040",
+      "category": "宮殿",
+      "name": "命婦朝堂",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1318"
+      ],
+      "description": "〈有命婦朝堂、慧日、法雲二道場，通真、玉真兩壇。按西馬坊。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0041",
+      "category": "宮殿",
+      "name": "修文殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1320"
+      ],
+      "description": "修文殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0042",
+      "category": "門",
+      "name": "閭闔門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1322"
+      ],
+      "description": "西有閭闔門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0043",
+      "category": "宮殿",
+      "name": "仰觀臺",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1323"
+      ],
+      "description": "〈相去百步。門南，北有仰觀臺，高百步；門西一百三十步，即寶城門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0044",
+      "category": "門",
+      "name": "文成門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1324"
+      ],
+      "description": "出東華門，東有文成門，〈相去四十步。道北。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0045",
+      "category": "宮殿",
+      "name": "文成殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1325"
+      ],
+      "description": "內有文成殿，〈周以軒廊。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0046",
+      "category": "門",
+      "name": "左延福門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1326"
+      ],
+      "description": "左延福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0047",
+      "category": "門",
+      "name": "武安門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1328"
+      ],
+      "description": "出西華門，西有武安門，〈相去三十步。道北。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0048",
+      "category": "宮殿",
+      "name": "武安殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1329"
+      ],
+      "description": "內有武安殿，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0049",
+      "category": "門",
+      "name": "右延福門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1331"
+      ],
+      "description": "右延福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0050",
+      "category": "宮殿",
+      "name": "儀鸞殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1333"
+      ],
+      "description": "寶城門內有儀鸞殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0051",
+      "category": "宮殿",
+      "name": "射堂",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 大業",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1334"
+      ],
+      "description": "〈大業□年，有二鸞鳥降寶城內，因造殿及儀鸞雙表高尺餘。殿南有榲桲林、栗林、蒲桃架四行，長百餘步。架南有射堂，對閭闔門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0052",
+      "category": "宮殿",
+      "name": "觀文殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1335"
+      ],
+      "description": "觀文殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0053",
+      "category": "宮殿",
+      "name": "書堂",
+      "era": "隋",
+      "era_tags": [
+        "隋",
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 宋・晉",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1336"
+      ],
+      "description": "〈殿前兩廂為書堂，各二十間。堂前通為閣道承殿。每一門有十二寶櫥，高廣六尺，皆飾以雜寶。櫥中皆江南晉、宋、齊、梁古書。櫥前後方，五香床裝以金玉，春夏鋪九尺象簟，秋設鳳紋綾花褥，冬則加錦裝須繡氈其間，內南北通為賧霓窗欞。每三間，門一方，戶戶垂錦幢。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0054",
+      "category": "宮殿",
+      "name": "閣道承殿",
+      "era": "隋",
+      "era_tags": [
+        "隋",
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代／明記: 宋・晉",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1336"
+      ],
+      "description": "〈殿前兩廂為書堂，各二十間。堂前通為閣道承殿。每一門有十二寶櫥，高廣六尺，皆飾以雜寶。櫥中皆江南晉、宋、齊、梁古書。櫥前後方，五香床裝以金玉，春夏鋪九尺象簟，秋設鳳紋綾花褥，冬則加錦裝須繡氈其間，內南北通為賧霓窗欞。每三間，門一方，戶戶垂錦幢。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0055",
+      "category": "宮殿",
+      "name": "流杯殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1337"
+      ],
+      "description": "流杯殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0056",
+      "category": "宮殿",
+      "name": "安福殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1339"
+      ],
+      "description": "安福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0057",
+      "category": "門",
+      "name": "千福門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1341"
+      ],
+      "description": "千福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0058",
+      "category": "門",
+      "name": "德陽門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1342"
+      ],
+      "description": "德陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0059",
+      "category": "宮殿",
+      "name": "千步閣",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1343"
+      ],
+      "description": "千步閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0060",
+      "category": "池園",
+      "name": "九洲池",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1344"
+      ],
+      "description": "九洲池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0061",
+      "category": "宮殿",
+      "name": "瑤光殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1345"
+      ],
+      "description": "〈其地屈曲，象東海之九洲。居地十頃，水深丈餘，中有瑤光殿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0062",
+      "category": "宮殿",
+      "name": "琉璃亭",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1346"
+      ],
+      "description": "琉璃亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0063",
+      "category": "寺観",
+      "name": "一柱觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1348"
+      ],
+      "description": "一柱觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0064",
+      "category": "宮殿",
+      "name": "迎風亭",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1352"
+      ],
+      "description": "〈又有迎風亭、回廊亭、珠露齋、流風齋、回雪齋、月輪亭、瓊林觀、朝日樓、明月樓。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0065",
+      "category": "門",
+      "name": "闕門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1353"
+      ],
+      "description": "隋皇城，在府治城西二里，尚有闕門舊基。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0066",
+      "category": "宮殿",
+      "name": "太微殿",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1355"
+      ],
+      "description": "皇城曰太微殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0067",
+      "category": "門",
+      "name": "端門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1357"
+      ],
+      "description": "南面三門：正南曰端門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0068",
+      "category": "寺観",
+      "name": "太微觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1358"
+      ],
+      "description": "〈北當則天門，南當建國門。門上重樓，曰太微觀。門外有黃道渠，渠闊二十步，有黃道橋。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0069",
+      "category": "橋渠",
+      "name": "黃道橋",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1358"
+      ],
+      "description": "〈北當則天門，南當建國門。門上重樓，曰太微觀。門外有黃道渠，渠闊二十步，有黃道橋。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0070",
+      "category": "橋渠",
+      "name": "黃道渠",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1358"
+      ],
+      "description": "〈北當則天門，南當建國門。門上重樓，曰太微觀。門外有黃道渠，渠闊二十步，有黃道橋。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0071",
+      "category": "邸宅官署",
+      "name": "侯衛府",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1359"
+      ],
+      "description": "東曰左掖門，〈去端門一里。門上曰崇安觀。門南道左有侯衛府。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0072",
+      "category": "寺観",
+      "name": "崇安觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1359"
+      ],
+      "description": "東曰左掖門，〈去端門一里。門上曰崇安觀。門南道左有侯衛府。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0073",
+      "category": "門",
+      "name": "左掖門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1359"
+      ],
+      "description": "東曰左掖門，〈去端門一里。門上曰崇安觀。門南道左有侯衛府。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0074",
+      "category": "門",
+      "name": "右掖門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1360"
+      ],
+      "description": "西曰右掖門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0075",
+      "category": "邸宅官署",
+      "name": "右侯衛府",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1361"
+      ],
+      "description": "〈去端門一里，門上曰宣平觀。門南過黃道橋南道西，有右侯衛府。渠西南有石瀉口，東西長三百步，闊五十餘尺，深八尺，用大鐵為細腰，玄鉤牽之。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0076",
+      "category": "寺観",
+      "name": "宣平觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1361"
+      ],
+      "description": "〈去端門一里，門上曰宣平觀。門南過黃道橋南道西，有右侯衛府。渠西南有石瀉口，東西長三百步，闊五十餘尺，深八尺，用大鐵為細腰，玄鉤牽之。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0077",
+      "category": "門",
+      "name": "東太陽門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1362"
+      ],
+      "description": "東面一門：曰東太陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0078",
+      "category": "門",
+      "name": "麗景門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1364"
+      ],
+      "description": "西面二門：南曰麗景門，〈西入苑。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0079",
+      "category": "門",
+      "name": "西太陽門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1365"
+      ],
+      "description": "北曰西太陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0080",
+      "category": "宮殿",
+      "name": "東朝堂",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1367"
+      ],
+      "description": "□□當則天門外第一街之南，第二橫街之北，東面曰東朝堂，次東門下省，次東殿內省，次東左翊衛府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0081",
+      "category": "坊",
+      "name": "甲弩坊",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1372"
+      ],
+      "description": "〈又有甲弩坊。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0082",
+      "category": "寺観",
+      "name": "太府寺",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1373"
+      ],
+      "description": "次東太府寺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0083",
+      "category": "宮殿",
+      "name": "西朝堂",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1375"
+      ],
+      "description": "則天門外第一街之南，第二橫街之北，西面曰西朝堂，次西內史",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0084",
+      "category": "邸宅官署",
+      "name": "譽輦庫",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1377"
+      ],
+      "description": "〈次西右掖門街。街西有譽輦庫，次西西馬坊。丙抵城。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0085",
+      "category": "邸宅官署",
+      "name": "子羅倉",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1379"
+      ],
+      "description": "〈次西右掖門街。街西有子羅倉、鹽倉。西抵城。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0086",
+      "category": "門",
+      "name": "宣仁門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1392"
+      ],
+      "description": "東面一門，曰宣仁門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0087",
+      "category": "門",
+      "name": "承福門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1394"
+      ],
+      "description": "南面一門，曰承福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0088",
+      "category": "橋渠",
+      "name": "翊津橋",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1395"
+      ],
+      "description": "〈在左掖門東二里。南臨洛水，有翊津橋，通翻經道場。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0089",
+      "category": "門",
+      "name": "含嘉門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1396"
+      ],
+      "description": "北面一門，曰含嘉門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0090",
+      "category": "門",
+      "name": "德猷門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1398"
+      ],
+      "description": "其北曰德猷門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0091",
+      "category": "池園",
+      "name": "上林苑",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1409"
+      ],
+      "description": "上林苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0092",
+      "category": "池園",
+      "name": "會通苑",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1410"
+      ],
+      "description": "〈初曰會通苑。又改上林而曰西苑。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0093",
+      "category": "池園",
+      "name": "西苑",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1410"
+      ],
+      "description": "〈初曰會通苑。又改上林而曰西苑。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0094",
+      "category": "門",
+      "name": "嘉豫門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1412"
+      ],
+      "description": "東曰嘉豫門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0095",
+      "category": "寺観",
+      "name": "翔鳳觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1413"
+      ],
+      "description": "〈上有翔鳳觀。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0096",
+      "category": "門",
+      "name": "望春門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1414"
+      ],
+      "description": "望春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0097",
+      "category": "門",
+      "name": "清夏門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1415"
+      ],
+      "description": "南面曰清夏門，興安門，昭仁門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0098",
+      "category": "門",
+      "name": "迎秋門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1416"
+      ],
+      "description": "西面曰迎秋門，遊義門，籠煙門，靈溪門，風和門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0099",
+      "category": "門",
+      "name": "朝陽門",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1417"
+      ],
+      "description": "北面曰朝陽門，靈圃門，御冬門，膺福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0100",
+      "category": "宮殿",
+      "name": "設十六院",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1418"
+      ],
+      "description": "苑內設十六院：延光院，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0101",
+      "category": "宮殿",
+      "name": "白福院",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1432"
+      ],
+      "description": "白福院。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0102",
+      "category": "橋渠",
+      "name": "浮橋",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1444"
+      ],
+      "description": "〈水深數丈，中有方丈、蓬萊、瀛洲諸山，相去各三百步。山高水出百餘尺。上有通真觀、集靈臺、總仙宮，分在諸山。別有浮橋，水殿百餘，泛濫往來。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0103",
+      "category": "寺観",
+      "name": "通真觀",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1444"
+      ],
+      "description": "〈水深數丈，中有方丈、蓬萊、瀛洲諸山，相去各三百步。山高水出百餘尺。上有通真觀、集靈臺、總仙宮，分在諸山。別有浮橋，水殿百餘，泛濫往來。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0104",
+      "category": "橋渠",
+      "name": "龍鱗渠",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1445"
+      ],
+      "description": "龍鱗渠。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0105",
+      "category": "池園",
+      "name": "曲水池",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1447"
+      ],
+      "description": "曲水池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0106",
+      "category": "池園",
+      "name": "曲池",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1448"
+      ],
+      "description": "〈在海東。中有曲池、水殿。上巳日禊除之所。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0107",
+      "category": "宮殿",
+      "name": "冷泉宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1449"
+      ],
+      "description": "冷泉宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0108",
+      "category": "宮殿",
+      "name": "積翠宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1451"
+      ],
+      "description": "積翠宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0109",
+      "category": "池園",
+      "name": "山池",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1452"
+      ],
+      "description": "〈有山池森翠，苑中之勝所。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0110",
+      "category": "宮殿",
+      "name": "顯仁宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1453"
+      ],
+      "description": "顯仁宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0111",
+      "category": "宮殿",
+      "name": "青城宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1455"
+      ],
+      "description": "青城宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0112",
+      "category": "宮殿",
+      "name": "淩波宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1457"
+      ],
+      "description": "淩波宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0113",
+      "category": "宮殿",
+      "name": "阜澗宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1459"
+      ],
+      "description": "阜澗宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0114",
+      "category": "宮殿",
+      "name": "翠微亭",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1460"
+      ],
+      "description": "〈別名甘泉宮。遷都未成，命內史舍人封德彝於此營造。用十餘里，宮北通西苑，其內多山阜，有閬風亭、麗日亭、棲霞觀、行雨臺、清暑殿。南有通仙飛橋、百尺澗、青蓮峰。峰上有翠微亭，後王世充建為甘州。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0115",
+      "category": "橋渠",
+      "name": "通仙飛橋",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1460"
+      ],
+      "description": "〈別名甘泉宮。遷都未成，命內史舍人封德彝於此營造。用十餘里，宮北通西苑，其內多山阜，有閬風亭、麗日亭、棲霞觀、行雨臺、清暑殿。南有通仙飛橋、百尺澗、青蓮峰。峰上有翠微亭，後王世充建為甘州。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0116",
+      "category": "宮殿",
+      "name": "閬風亭",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1460"
+      ],
+      "description": "〈別名甘泉宮。遷都未成，命內史舍人封德彝於此營造。用十餘里，宮北通西苑，其內多山阜，有閬風亭、麗日亭、棲霞觀、行雨臺、清暑殿。南有通仙飛橋、百尺澗、青蓮峰。峰上有翠微亭，後王世充建為甘州。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0117",
+      "category": "宮殿",
+      "name": "朝陽宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1461"
+      ],
+      "description": "又有朝陽宮，棲雲宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0118",
+      "category": "池園",
+      "name": "右西苑",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1463"
+      ],
+      "description": "右西苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0119",
+      "category": "宮殿",
+      "name": "亭子宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1464"
+      ],
+      "description": "亭子宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0120",
+      "category": "池園",
+      "name": "華林園",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1465"
+      ],
+      "description": "〈在上春門東十二里。南臨漕渠，東臨積潤池。池東二十里有華林園、備有池、榭。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0121",
+      "category": "宮殿",
+      "name": "龍川宮",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1466"
+      ],
+      "description": "龍川宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0122",
+      "category": "池園",
+      "name": "平洛園",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1467"
+      ],
+      "description": "平洛園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0123",
+      "category": "橋渠",
+      "name": "甘泉渠",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1469"
+      ],
+      "description": "甘泉渠。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0124",
+      "category": "橋渠",
+      "name": "通仙橋",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1470"
+      ],
+      "description": "〈自建國門南二里，疏洛入伊。渠上有通仙橋五道，時人亦謂之「五橋」。其渠又過長夏門外。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0125",
+      "category": "橋渠",
+      "name": "漕渠",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1471"
+      ],
+      "description": "漕渠。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H07-0126",
+      "category": "橋渠",
+      "name": "永濟渠",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1473"
+      ],
+      "description": "永濟渠。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "HP-0229",
+      "category": "人物",
+      "name": "隋王",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1383"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈隋王宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0230",
+      "category": "人物",
+      "name": "燕王倓",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1384"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 第二院，〈燕王倓宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0231",
+      "category": "人物",
+      "name": "陳王",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1386"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈陳王宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0232",
+      "category": "人物",
+      "name": "代王侑",
+      "era": "隋",
+      "era_tags": [
+        "隋"
+      ],
+      "era_basis": "部「隋城闕古跡」の主時代",
+      "section": "隋城闕古跡",
+      "line_ids": [
+        "L1388"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈代王侑宅。皆軒廊，坐宿衛。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    }
+  ]
+}

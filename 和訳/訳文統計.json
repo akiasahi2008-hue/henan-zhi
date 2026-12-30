@@ -1,0 +1,140 @@
+{
+  "total_lines": 2003,
+  "translated_lines": 2003,
+  "missing_lines": 0,
+  "original_chars": 46681,
+  "translation_chars": 66733,
+  "sections": [
+    {
+      "section": "京城門坊街隅古跡",
+      "first_line_id": "L0001",
+      "last_line_id": "L0226",
+      "lines": 226,
+      "translated_lines": 226,
+      "missing_lines": 0,
+      "original_chars": 13145,
+      "translation_chars": 19177,
+      "lines_with_note": 164,
+      "note_markers": 164,
+      "complete": true
+    },
+    {
+      "section": "周城古跡",
+      "first_line_id": "L0227",
+      "last_line_id": "L0303",
+      "lines": 77,
+      "translated_lines": 77,
+      "missing_lines": 0,
+      "original_chars": 1771,
+      "translation_chars": 2857,
+      "lines_with_note": 9,
+      "note_markers": 9,
+      "complete": true
+    },
+    {
+      "section": "後漢城闕古跡",
+      "first_line_id": "L0304",
+      "last_line_id": "L0630",
+      "lines": 327,
+      "translated_lines": 327,
+      "missing_lines": 0,
+      "original_chars": 5631,
+      "translation_chars": 8015,
+      "lines_with_note": 117,
+      "note_markers": 118,
+      "complete": true
+    },
+    {
+      "section": "魏城闕古跡",
+      "first_line_id": "L0631",
+      "last_line_id": "L0730",
+      "lines": 100,
+      "translated_lines": 100,
+      "missing_lines": 0,
+      "original_chars": 2129,
+      "translation_chars": 3248,
+      "lines_with_note": 45,
+      "note_markers": 45,
+      "complete": true
+    },
+    {
+      "section": "晉城闕古跡",
+      "first_line_id": "L0731",
+      "last_line_id": "L0990",
+      "lines": 260,
+      "translated_lines": 260,
+      "missing_lines": 0,
+      "original_chars": 3689,
+      "translation_chars": 4919,
+      "lines_with_note": 75,
+      "note_markers": 75,
+      "complete": true
+    },
+    {
+      "section": "後魏城闕古跡",
+      "first_line_id": "L0991",
+      "last_line_id": "L1228",
+      "lines": 238,
+      "translated_lines": 238,
+      "missing_lines": 0,
+      "original_chars": 5336,
+      "translation_chars": 7762,
+      "lines_with_note": 102,
+      "note_markers": 102,
+      "complete": true
+    },
+    {
+      "section": "隋城闕古跡",
+      "first_line_id": "L1229",
+      "last_line_id": "L1477",
+      "lines": 249,
+      "translated_lines": 249,
+      "missing_lines": 0,
+      "original_chars": 4195,
+      "translation_chars": 5701,
+      "lines_with_note": 115,
+      "note_markers": 115,
+      "complete": true
+    },
+    {
+      "section": "唐城闕古跡",
+      "first_line_id": "L1478",
+      "last_line_id": "L1794",
+      "lines": 317,
+      "translated_lines": 317,
+      "missing_lines": 0,
+      "original_chars": 6876,
+      "translation_chars": 9560,
+      "lines_with_note": 154,
+      "note_markers": 155,
+      "complete": true
+    },
+    {
+      "section": "宋城闕古跡",
+      "first_line_id": "L1795",
+      "last_line_id": "L2003",
+      "lines": 209,
+      "translated_lines": 209,
+      "missing_lines": 0,
+      "original_chars": 3909,
+      "translation_chars": 5494,
+      "lines_with_note": 84,
+      "note_markers": 84,
+      "complete": true
+    }
+  ],
+  "lacuna_check": {
+    "box_chars_source": 24,
+    "box_chars_translation": 24,
+    "kou_chars_source": 186,
+    "kou_chars_translation": 186,
+    "note_markers_source": 867,
+    "note_markers_translation": 867
+  },
+  "policy": {
+    "translation": "独自翻訳（現代日本語）。既訳は参照・転載していない。",
+    "notes": "原文の割り注 〈…〉 は訳文でも 〈…〉 で保持。訳者補足は （訳補：…）、校注は 原文/校注.json に分離。",
+    "lacuna": "欠字 □・口 は訳文でもそのまま保持し、補読しない。",
+    "basis": "暫定底本: Wikisource 河南志 revid 2631972（底本未確定）。標準校訂本: 高敏点校『河南志』中華書局1994。"
+  }
+}

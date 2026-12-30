@@ -1,0 +1,975 @@
+{
+  "title": "河南志 抽出（魏城闕古跡）",
+  "section": "魏城闕古跡",
+  "count": 56,
+  "by_category": {
+    "宮殿": 29,
+    "門": 5,
+    "寺観": 6,
+    "邸宅官署": 5,
+    "池園": 8,
+    "坊": 1,
+    "橋渠": 1,
+    "人物": 1
+  },
+  "by_era": {
+    "魏": 56
+  },
+  "items": [
+    {
+      "id": "H04-0001",
+      "category": "宮殿",
+      "name": "三層樓",
+      "era": "魏",
+      "era_tags": [
+        "魏",
+        "漢"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代／明記: 漢",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0633"
+      ],
+      "description": "〈皆循漢名。明帝造三層樓於夏門，去地十丈。故陸機《與弟書》云：大夏門有三層樓，高百尺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0002",
+      "category": "門",
+      "name": "司馬門",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0636"
+      ],
+      "description": "司馬門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0003",
+      "category": "門",
+      "name": "閭闔門",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0637"
+      ],
+      "description": "〈明帝景初二年，鑄銅人二，號翁仲，列坐於門外。《水經注》曰：王有五門：皋、庫、雉、應、路門也。明帝改雉門為閭闔門。又曰：明帝始築闕，崩，壓殺數百人。遂不復築，故無闕門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0004",
+      "category": "門",
+      "name": "承明門",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0638"
+      ],
+      "description": "承明門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0005",
+      "category": "門",
+      "name": "雲龍門",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0640"
+      ],
+      "description": "雲龍門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0006",
+      "category": "門",
+      "name": "肅城門",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0642"
+      ],
+      "description": "肅城門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0007",
+      "category": "宮殿",
+      "name": "太極殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0644"
+      ],
+      "description": "太極殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0008",
+      "category": "宮殿",
+      "name": "九龍殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0646"
+      ],
+      "description": "九龍殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0009",
+      "category": "宮殿",
+      "name": "建始殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0648"
+      ],
+      "description": "建始殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0010",
+      "category": "宮殿",
+      "name": "昭陽殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0650"
+      ],
+      "description": "昭陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0011",
+      "category": "宮殿",
+      "name": "嘉福殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0654"
+      ],
+      "description": "嘉福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0012",
+      "category": "宮殿",
+      "name": "崇華殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0656"
+      ],
+      "description": "崇華殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0013",
+      "category": "宮殿",
+      "name": "仁壽殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0658"
+      ],
+      "description": "仁壽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0014",
+      "category": "宮殿",
+      "name": "文昌殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0660"
+      ],
+      "description": "文昌殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0015",
+      "category": "宮殿",
+      "name": "含章殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0662"
+      ],
+      "description": "含章殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0016",
+      "category": "宮殿",
+      "name": "徽音殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0664"
+      ],
+      "description": "徽音殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0017",
+      "category": "宮殿",
+      "name": "雲氣殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0666"
+      ],
+      "description": "雲氣殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0018",
+      "category": "宮殿",
+      "name": "雲氣殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0667"
+      ],
+      "description": "〈楊龍驤《洛陽記》曰：顯陽殿之北，有雲氣殿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0019",
+      "category": "宮殿",
+      "name": "芙蓉殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0668"
+      ],
+      "description": "芙蓉殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0020",
+      "category": "宮殿",
+      "name": "九華殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0669"
+      ],
+      "description": "九華殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0021",
+      "category": "宮殿",
+      "name": "承光殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0670"
+      ],
+      "description": "承光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0022",
+      "category": "宮殿",
+      "name": "乾元殿",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0672"
+      ],
+      "description": "乾元殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0023",
+      "category": "寺観",
+      "name": "總章觀",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0677"
+      ],
+      "description": "總章觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0024",
+      "category": "寺観",
+      "name": "聽訟觀",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0679"
+      ],
+      "description": "聽訟觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0025",
+      "category": "寺観",
+      "name": "聽訟觀",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0680"
+      ],
+      "description": "〈明帝太和元年，改平望觀為聽訟觀。其西北即華林園。隸簿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0026",
+      "category": "寺観",
+      "name": "浚霄觀",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0681"
+      ],
+      "description": "浚霄觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0027",
+      "category": "寺観",
+      "name": "崇文觀",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0683"
+      ],
+      "description": "崇文觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0028",
+      "category": "寺観",
+      "name": "宣武觀",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0685"
+      ],
+      "description": "宣武觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0029",
+      "category": "邸宅官署",
+      "name": "玄武館",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0687"
+      ],
+      "description": "玄武館。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0030",
+      "category": "宮殿",
+      "name": "東堂",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0688"
+      ],
+      "description": "東堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0031",
+      "category": "宮殿",
+      "name": "西堂",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0689"
+      ],
+      "description": "西堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0032",
+      "category": "宮殿",
+      "name": "翦吳堂",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0691"
+      ],
+      "description": "翦吳堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0033",
+      "category": "宮殿",
+      "name": "陵雲臺",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0693"
+      ],
+      "description": "陵雲臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0034",
+      "category": "宮殿",
+      "name": "永始臺",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0695"
+      ],
+      "description": "永始臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0035",
+      "category": "宮殿",
+      "name": "三層樓",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0697"
+      ],
+      "description": "三層樓。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0036",
+      "category": "宮殿",
+      "name": "三層樓",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0698"
+      ],
+      "description": "〈《魏略》曰：武帝立北宮，明帝造三層樓，高十丈。陸機《與弟書》曰：大廈門，魏明帝造。有三層樓，高百尺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0037",
+      "category": "宮殿",
+      "name": "百尺樓",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0699"
+      ],
+      "description": "百尺樓。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0038",
+      "category": "宮殿",
+      "name": "百尺樓",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0700"
+      ],
+      "description": "〈《洛陽記》曰：洛陽城內西北隅，有百尺樓，文帝造。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0039",
+      "category": "池園",
+      "name": "華林園",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0705"
+      ],
+      "description": "華林園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0040",
+      "category": "宮殿",
+      "name": "文帝茅茨堂",
+      "era": "魏",
+      "era_tags": [
+        "魏",
+        "漢"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代／明記: 漢",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0706"
+      ],
+      "description": "〈即漢芳林園。文帝黃初五年，穿天淵池。六年，又於池中築九華臺。明帝取白石英及五色文石於太行、穀城之山，起景陽山於園中。帝躬自握土，以率群臣。景陽山北結方湖。湖中起御坐石。前建蓬萊山。景陽山東有九江，中作員壇三破之，俠水得相通。故曰濯龍、芳林，九穀八溪。避齊王名改華林。有疏圃、南闌…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0041",
+      "category": "池園",
+      "name": "桐園",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0707"
+      ],
+      "description": "桐園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0042",
+      "category": "池園",
+      "name": "靈芝池",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0708"
+      ],
+      "description": "靈芝池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0043",
+      "category": "池園",
+      "name": "幽泉池",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0710"
+      ],
+      "description": "幽泉池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0044",
+      "category": "池園",
+      "name": "陰流池",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0711"
+      ],
+      "description": "陰流池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0045",
+      "category": "池園",
+      "name": "嗚鶴池",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0712"
+      ],
+      "description": "嗚鶴池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0046",
+      "category": "池園",
+      "name": "流杯池",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0713"
+      ],
+      "description": "流杯池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0047",
+      "category": "宮殿",
+      "name": "皇女臺",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0714"
+      ],
+      "description": "〈郭緣生《述征記》曰：廣陽門北明帝流杯池，猶有處所。池西平原懿公主第。有皇女臺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0048",
+      "category": "邸宅官署",
+      "name": "處所",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0714"
+      ],
+      "description": "〈郭緣生《述征記》曰：廣陽門北明帝流杯池，猶有處所。池西平原懿公主第。有皇女臺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0049",
+      "category": "池園",
+      "name": "蒙氾池",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0715"
+      ],
+      "description": "蒙氾池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0050",
+      "category": "邸宅官署",
+      "name": "太學",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0719"
+      ],
+      "description": "太學。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0051",
+      "category": "邸宅官署",
+      "name": "渭陽館",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0721"
+      ],
+      "description": "渭陽館。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0052",
+      "category": "邸宅官署",
+      "name": "外祖母甄氏築館",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0722"
+      ],
+      "description": "〈明帝為外祖母甄氏築館。侍中繆襲曰：此館之興，情鍾舅氏，宜以渭陽為名。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0053",
+      "category": "坊",
+      "name": "渭陽里",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0723"
+      ],
+      "description": "渭陽里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0054",
+      "category": "橋渠",
+      "name": "西橋",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0725"
+      ],
+      "description": "西橋。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H04-0055",
+      "category": "宮殿",
+      "name": "十里一亭",
+      "era": "魏",
+      "era_tags": [
+        "魏"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0727"
+      ],
+      "description": "十里一亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "HP-0187",
+      "category": "人物",
+      "name": "茅茨",
+      "era": "魏",
+      "era_tags": [
+        "魏",
+        "漢"
+      ],
+      "era_basis": "部「魏城闕古跡」の主時代／明記: 漢",
+      "section": "魏城闕古跡",
+      "line_ids": [
+        "L0706"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈即漢芳林園。文帝黃初五年，穿天淵池。六年，又於池中築九華臺。明帝取白石英及五色文石於太行、穀城之山，起景陽山於園中。帝躬自握土，以率群臣。景陽山北結方湖。湖中起御坐石。前建蓬萊山。景陽山東有九江，中",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    }
+  ]
+}

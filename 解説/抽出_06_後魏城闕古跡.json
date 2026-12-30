@@ -1,0 +1,3000 @@
+{
+  "title": "河南志 抽出（後魏城闕古跡）",
+  "section": "後魏城闕古跡",
+  "count": 170,
+  "by_category": {
+    "門": 20,
+    "寺観": 8,
+    "宮殿": 25,
+    "池園": 5,
+    "邸宅官署": 38,
+    "坊": 32,
+    "橋渠": 6,
+    "人物": 34,
+    "用語": 2
+  },
+  "by_era": {
+    "北魏": 168,
+    "宋": 2
+  },
+  "items": [
+    {
+      "id": "H06-0001",
+      "category": "門",
+      "name": "開陽門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0994"
+      ],
+      "description": "南有四門：東曰開陽門，次西平昌門，次西宣陽門，次西津陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0002",
+      "category": "門",
+      "name": "清陽門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0995"
+      ],
+      "description": "東有三門：南曰清陽門，〈晉之清明門。孝文改。亦曰稅門，又曰芒門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0003",
+      "category": "門",
+      "name": "稅門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0995"
+      ],
+      "description": "東有三門：南曰清陽門，〈晉之清明門。孝文改。亦曰稅門，又曰芒門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0004",
+      "category": "門",
+      "name": "芒門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0995"
+      ],
+      "description": "東有三門：南曰清陽門，〈晉之清明門。孝文改。亦曰稅門，又曰芒門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0005",
+      "category": "門",
+      "name": "建春門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0996"
+      ],
+      "description": "中曰東陽門，北曰建春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0006",
+      "category": "門",
+      "name": "東陽門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0996"
+      ],
+      "description": "中曰東陽門，北曰建春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0007",
+      "category": "門",
+      "name": "西明門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0997"
+      ],
+      "description": "西有四門：南曰西明門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0008",
+      "category": "門",
+      "name": "承明門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1002"
+      ],
+      "description": "次北承明門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0009",
+      "category": "寺観",
+      "name": "王南寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1003"
+      ],
+      "description": "〈遷京之始，宮闕未就，孝文帝徙金墉城。城西有王南寺，數臨幸焉，因開此門，當金墉城前東西大道，而未有名，時人謂之新門。群臣常逆帝於新門，帝謂御史中尉李彪曰：曹植《詩》云：謁帝承明廬。此門當以承明為稱。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0010",
+      "category": "門",
+      "name": "廣莫門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1004"
+      ],
+      "description": "北有二門：東曰廣莫門，〈自廣莫至大夏，宮觀相連。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0011",
+      "category": "門",
+      "name": "大夏門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1005"
+      ],
+      "description": "西有大夏門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0012",
+      "category": "門",
+      "name": "大司馬門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1011"
+      ],
+      "description": "大司馬門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0013",
+      "category": "門",
+      "name": "端門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1012"
+      ],
+      "description": "端門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0014",
+      "category": "門",
+      "name": "止車門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1013"
+      ],
+      "description": "止車門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0015",
+      "category": "門",
+      "name": "朱華門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1014"
+      ],
+      "description": "朱華門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0016",
+      "category": "門",
+      "name": "乾明門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1015"
+      ],
+      "description": "乾明門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0017",
+      "category": "門",
+      "name": "雲龍門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1016"
+      ],
+      "description": "雲龍門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0018",
+      "category": "門",
+      "name": "神虎門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1018"
+      ],
+      "description": "神虎門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0019",
+      "category": "門",
+      "name": "千秋門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1020"
+      ],
+      "description": "千秋門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0020",
+      "category": "門",
+      "name": "東掖門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1022"
+      ],
+      "description": "東掖門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0021",
+      "category": "門",
+      "name": "西掖門",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1023"
+      ],
+      "description": "西掖門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0022",
+      "category": "宮殿",
+      "name": "太極殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1024"
+      ],
+      "description": "太極殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0023",
+      "category": "宮殿",
+      "name": "式乾殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1026"
+      ],
+      "description": "式乾殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0024",
+      "category": "宮殿",
+      "name": "徽音殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1027"
+      ],
+      "description": "徽音殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0025",
+      "category": "宮殿",
+      "name": "顯陽殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1028"
+      ],
+      "description": "顯陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0026",
+      "category": "宮殿",
+      "name": "宣光殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1030"
+      ],
+      "description": "宣光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0027",
+      "category": "宮殿",
+      "name": "明光殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1032"
+      ],
+      "description": "明光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0028",
+      "category": "宮殿",
+      "name": "理訴殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1034"
+      ],
+      "description": "理訴殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0029",
+      "category": "宮殿",
+      "name": "清暑殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1036"
+      ],
+      "description": "清暑殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0030",
+      "category": "宮殿",
+      "name": "觀德殿",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1037"
+      ],
+      "description": "觀德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0031",
+      "category": "宮殿",
+      "name": "光極堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1039"
+      ],
+      "description": "光極堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0032",
+      "category": "宮殿",
+      "name": "宣極堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1040"
+      ],
+      "description": "宣極堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0033",
+      "category": "宮殿",
+      "name": "清徽堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1041"
+      ],
+      "description": "清徽堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0034",
+      "category": "宮殿",
+      "name": "西柏堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1042"
+      ],
+      "description": "西柏堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0035",
+      "category": "宮殿",
+      "name": "凝閑堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1043"
+      ],
+      "description": "凝閑堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0036",
+      "category": "宮殿",
+      "name": "茅茨堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1045"
+      ],
+      "description": "茅茨堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0037",
+      "category": "宮殿",
+      "name": "東堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1047"
+      ],
+      "description": "東堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0038",
+      "category": "宮殿",
+      "name": "含溫堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1048"
+      ],
+      "description": "含溫堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0039",
+      "category": "寺観",
+      "name": "聽訟觀",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1049"
+      ],
+      "description": "聽訟觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0040",
+      "category": "池園",
+      "name": "流化池",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1051"
+      ],
+      "description": "流化池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0041",
+      "category": "池園",
+      "name": "洗煩池",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1053"
+      ],
+      "description": "洗煩池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0042",
+      "category": "邸宅官署",
+      "name": "太尉府",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1056"
+      ],
+      "description": "太尉府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0043",
+      "category": "宮殿",
+      "name": "御史臺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1060"
+      ],
+      "description": "御史臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0044",
+      "category": "邸宅官署",
+      "name": "左衛府",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1062"
+      ],
+      "description": "左衛府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0045",
+      "category": "邸宅官署",
+      "name": "司徒府",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1064"
+      ],
+      "description": "司徒府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0046",
+      "category": "邸宅官署",
+      "name": "大將軍高肇宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1066"
+      ],
+      "description": "大將軍高肇宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0047",
+      "category": "邸宅官署",
+      "name": "國子學",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1068"
+      ],
+      "description": "國子學。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0048",
+      "category": "寺観",
+      "name": "宗正寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1070"
+      ],
+      "description": "宗正寺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0049",
+      "category": "邸宅官署",
+      "name": "太廟",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1072"
+      ],
+      "description": "太廟。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0050",
+      "category": "邸宅官署",
+      "name": "護軍府",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1074"
+      ],
+      "description": "護軍府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0051",
+      "category": "坊",
+      "name": "衣冠里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1076"
+      ],
+      "description": "衣冠里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0052",
+      "category": "邸宅官署",
+      "name": "右衛府",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1078"
+      ],
+      "description": "右衛府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0053",
+      "category": "寺観",
+      "name": "太府寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1080"
+      ],
+      "description": "太府寺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0054",
+      "category": "坊",
+      "name": "淩陰里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1088"
+      ],
+      "description": "淩陰里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0055",
+      "category": "邸宅官署",
+      "name": "尚書省",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1090"
+      ],
+      "description": "尚書省。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0056",
+      "category": "坊",
+      "name": "延年里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1091"
+      ],
+      "description": "延年里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0057",
+      "category": "池園",
+      "name": "蒙氾池",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1092"
+      ],
+      "description": "〈在西陽門內御道北。即晉時金市。北有蒙氾池，夏則有水，冬則竭。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0058",
+      "category": "邸宅官署",
+      "name": "司空劉騰宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1093"
+      ],
+      "description": "司空劉騰宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0059",
+      "category": "寺観",
+      "name": "太僕寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1094"
+      ],
+      "description": "太僕寺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0060",
+      "category": "邸宅官署",
+      "name": "乘黃署",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1096"
+      ],
+      "description": "乘黃署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0061",
+      "category": "邸宅官署",
+      "name": "武庫署",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1098"
+      ],
+      "description": "武庫署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0062",
+      "category": "坊",
+      "name": "永康里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1100"
+      ],
+      "description": "永康里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0063",
+      "category": "邸宅官署",
+      "name": "領軍將軍元乂宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1102"
+      ],
+      "description": "領軍將軍元乂宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0064",
+      "category": "坊",
+      "name": "義井里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1104"
+      ],
+      "description": "義井里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0065",
+      "category": "邸宅官署",
+      "name": "司空府",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1106"
+      ],
+      "description": "司空府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0066",
+      "category": "邸宅官署",
+      "name": "太倉署",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1108"
+      ],
+      "description": "太倉署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0067",
+      "category": "邸宅官署",
+      "name": "導官署",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1110"
+      ],
+      "description": "導官署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0068",
+      "category": "坊",
+      "name": "冶粟里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1112"
+      ],
+      "description": "冶粟里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0069",
+      "category": "坊",
+      "name": "宜壽里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1114"
+      ],
+      "description": "宜壽里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0070",
+      "category": "邸宅官署",
+      "name": "中書侍即王翊宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1116"
+      ],
+      "description": "中書侍即王翊宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0071",
+      "category": "邸宅官署",
+      "name": "中書監苟勖宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1117"
+      ],
+      "description": "〈晉有中書監苟勖宅。又有侍中石崇宅，宅有園池。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0072",
+      "category": "邸宅官署",
+      "name": "侍中石崇宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1117"
+      ],
+      "description": "〈晉有中書監苟勖宅。又有侍中石崇宅，宅有園池。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0073",
+      "category": "池園",
+      "name": "園池",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1117"
+      ],
+      "description": "〈晉有中書監苟勖宅。又有侍中石崇宅，宅有園池。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0074",
+      "category": "坊",
+      "name": "永和里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1118"
+      ],
+      "description": "永和里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0075",
+      "category": "坊",
+      "name": "貴里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1121"
+      ],
+      "description": "〈皆朱門華屋，當時名為貴里。乃漢董卓宅地。里南北皆有池，卓之所造。魏時猶有水，冬夏不竭。掘地者輒得金寶。邢鸞家常掘得丹砂及錢數十萬，《銘》曰：董太師之物。後夢卓索之，鸞不與，經年鸞卒。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0076",
+      "category": "寺観",
+      "name": "司農寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1124"
+      ],
+      "description": "司農寺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0077",
+      "category": "坊",
+      "name": "步廣里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1128"
+      ],
+      "description": "步廣里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0078",
+      "category": "坊",
+      "name": "永安里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1133"
+      ],
+      "description": "永安里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0079",
+      "category": "邸宅官署",
+      "name": "齊王蕭寶寅宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1135"
+      ],
+      "description": "齊王蕭寶寅宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0080",
+      "category": "坊",
+      "name": "利民里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1137"
+      ],
+      "description": "宣陽門外一里，御道東曰利民里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0081",
+      "category": "宮殿",
+      "name": "靈臺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1138"
+      ],
+      "description": "〈里內有靈臺舊基，漢光武建者。東有辟雍，魏武建者。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0082",
+      "category": "宮殿",
+      "name": "明堂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1139"
+      ],
+      "description": "明堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0083",
+      "category": "坊",
+      "name": "勸學里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1141"
+      ],
+      "description": "開陽門外三里，御道東曰勸學里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0084",
+      "category": "邸宅官署",
+      "name": "太學",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1142"
+      ],
+      "description": "有太學。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0085",
+      "category": "邸宅官署",
+      "name": "勸學里太學",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1143"
+      ],
+      "description": "〈里內有漢太學。學堂前石經，《春秋》，《尚書》二十五碑，表裹刻之，存十八碑。復有四十八碑，隸書《周易》、《尚書》、《公羊》、《禮記》四部。又《讚學碑》一、魏文《典論》碑六。至太和十七年，猶有四碑。孝文題為勸學里太學。宣武時方成，至東魏孝靜帝武定四年，遷石經於鄴。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0086",
+      "category": "邸宅官署",
+      "name": "漢太學",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1143"
+      ],
+      "description": "〈里內有漢太學。學堂前石經，《春秋》，《尚書》二十五碑，表裹刻之，存十八碑。復有四十八碑，隸書《周易》、《尚書》、《公羊》、《禮記》四部。又《讚學碑》一、魏文《典論》碑六。至太和十七年，猶有四碑。孝文題為勸學里太學。宣武時方成，至東魏孝靜帝武定四年，遷石經於鄴。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0087",
+      "category": "坊",
+      "name": "廷賢里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1144"
+      ],
+      "description": "廷賢里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0088",
+      "category": "邸宅官署",
+      "name": "尚書令王肅宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1145"
+      ],
+      "description": "〈在勸學里東。有尚書令王肅宅。肅為南齊祕書丞，奔魏。時孝文新營洛邑，凡所造製，肅博識舊事，大有裨益。孝文重之，因名其里曰延賢。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0089",
+      "category": "邸宅官署",
+      "name": "四夷館",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1149"
+      ],
+      "description": "伊洛之間，夾御道東，有四夷館：〈一曰金陵，二曰燕然。三曰扶桑，四曰崦嵫。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0090",
+      "category": "坊",
+      "name": "四夷里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1150"
+      ],
+      "description": "西有四夷里：〈一曰歸正，二曰歸德。三曰慕化，四曰慕義。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0091",
+      "category": "坊",
+      "name": "築宅歸正里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1152"
+      ],
+      "description": "〈吳人投魏者，處金陵館。三年以後，賜宅歸正里。宣武景明初，齊建安王蕭寶寅奔魏，封會稽公，築宅歸正里。後晉爵齊王，尚南陽長公主。寶寅恥與夷人同列，令公主啟帝，求人城，乃賜宅永安里。又張景仁者，與寶寅同至，拜羽林監，亦賜宅此里，民間號吳人坊。里近伊、洛二水，三十餘家，自立巷市。所賣多…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0092",
+      "category": "坊",
+      "name": "宅北中甘里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1164"
+      ],
+      "description": "宅北中甘里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0093",
+      "category": "邸宅官署",
+      "name": "租場",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1166"
+      ],
+      "description": "建春門外有租場。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0094",
+      "category": "邸宅官署",
+      "name": "租場",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1167"
+      ],
+      "description": "〈即舊常滿倉。孝文令為租場，聚蓄貢賦。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0095",
+      "category": "坊",
+      "name": "建陽里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1170"
+      ],
+      "description": "御道北曰建陽里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0096",
+      "category": "宮殿",
+      "name": "二層樓",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1171"
+      ],
+      "description": "〈里內有土臺，高三丈，上作二精舍，中朝時旗亭也。上有二層樓，懸鼓擊之以罷市。有鍾一，撞之聞五十里。胡太后徙置宮內。其地即白社，董威輦居處。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0097",
+      "category": "宮殿",
+      "name": "土臺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1171"
+      ],
+      "description": "〈里內有土臺，高三丈，上作二精舍，中朝時旗亭也。上有二層樓，懸鼓擊之以罷市。有鍾一，撞之聞五十里。胡太后徙置宮內。其地即白社，董威輦居處。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0098",
+      "category": "坊",
+      "name": "綏民里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1174"
+      ],
+      "description": "橋北大道東，曰綏民里，有洛陽縣廨。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0099",
+      "category": "橋渠",
+      "name": "七里橋",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1176"
+      ],
+      "description": "里東曰崇義里，東有七里橋。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0100",
+      "category": "坊",
+      "name": "崇義里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1176"
+      ],
+      "description": "里東曰崇義里，東有七里橋。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0101",
+      "category": "坊",
+      "name": "東安里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1180"
+      ],
+      "description": "東陽門外一里，御道北曰東安里，內有駙馬都尉司馬悅、濟州刺史刁宣、幽州刺史李直奴、豫州刺史公孫讓四宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0102",
+      "category": "坊",
+      "name": "暉文里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1181"
+      ],
+      "description": "門外二里，御道北曰暉文里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0103",
+      "category": "邸宅官署",
+      "name": "太保崔光宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1183"
+      ],
+      "description": "里內有太保崔光宅，太傅李廷實宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0104",
+      "category": "邸宅官署",
+      "name": "吳主孫浩宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1184"
+      ],
+      "description": "〈即蜀主劉禪宅。延實，莊帝之舅。其宅東有吳主孫浩宅。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0105",
+      "category": "邸宅官署",
+      "name": "冀州刺史李韶宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1185"
+      ],
+      "description": "又有冀州刺史李韶宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0106",
+      "category": "邸宅官署",
+      "name": "秘書監鄭道昭宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1187"
+      ],
+      "description": "秘書監鄭道昭宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0107",
+      "category": "坊",
+      "name": "敬義里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1188"
+      ],
+      "description": "御道南曰敬義里，有典虞曹。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0108",
+      "category": "坊",
+      "name": "昭德里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1189"
+      ],
+      "description": "里南曰昭德里，有尚書僕射遊肇、御史中尉李彪、七兵尚書崔休、幽州刺史常景、司農張倫五宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0109",
+      "category": "邸宅官署",
+      "name": "太廟",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1191"
+      ],
+      "description": "清陽門外有太廟。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0110",
+      "category": "坊",
+      "name": "孝敬里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1192"
+      ],
+      "description": "門外二里，御道北曰孝敬里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0111",
+      "category": "坊",
+      "name": "孝義里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1193"
+      ],
+      "description": "門外三里御道南曰景寧里，御道北曰孝義里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0112",
+      "category": "坊",
+      "name": "景寧里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1193"
+      ],
+      "description": "門外三里御道南曰景寧里，御道北曰孝義里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0113",
+      "category": "邸宅官署",
+      "name": "車騎將軍張景仁宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1197"
+      ],
+      "description": "北有車騎將軍張景仁宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0114",
+      "category": "坊",
+      "name": "照義里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1199"
+      ],
+      "description": "又有照義里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0115",
+      "category": "邸宅官署",
+      "name": "儒林館",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1203"
+      ],
+      "description": "〈懌，宣武之弟，被遺詔輔孝明。時帝始六歲，胡太后臨朝，事皆諮之。熙平、神龜間，勢傾人主，第宅腧於高陽。西北有高樓，俯臨朝市。樓下有儒林館、延賓堂，形制如清暑殿。園中有土山、釣池。懌愛賓客，府僚臣佐，皆一時俊選。正光初、元乂、劉騰害懌，太后復政，為懌追福，以宅建衝覺寺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0116",
+      "category": "宮殿",
+      "name": "高樓",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1203"
+      ],
+      "description": "〈懌，宣武之弟，被遺詔輔孝明。時帝始六歲，胡太后臨朝，事皆諮之。熙平、神龜間，勢傾人主，第宅腧於高陽。西北有高樓，俯臨朝市。樓下有儒林館、延賓堂，形制如清暑殿。園中有土山、釣池。懌愛賓客，府僚臣佐，皆一時俊選。正光初、元乂、劉騰害懌，太后復政，為懌追福，以宅建衝覺寺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0117",
+      "category": "寺観",
+      "name": "宣忠寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1205"
+      ],
+      "description": "〈永安中，北海王入洛，徽獨從莊帝至長子城。徽願入洛陽舍宅為寺。及北海敗，遂建為宣忠寺。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0118",
+      "category": "池園",
+      "name": "園池",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1207"
+      ],
+      "description": "〈宅有園池、林木，或引賓客賦詩，荊州人張斐《詩》曰：異林花共色，別樹鳥同聲。或以蛟龍錦賜之。次有得緋納紫綾者。河東裴子明，詩不工，罰酒一石。子明飲八斗而醉眠。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0119",
+      "category": "宮殿",
+      "name": "河陽縣臺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1209"
+      ],
+      "description": "〈周八里。市東南有皇女臺，或云：漢時，皇殤女，埋於臺側，故以名。又有漢梁冀宅。西有河陽縣臺。市西北有土山、魚池，亦冀所造。《漢書》所謂采土築山，十里九阪，以象二崤者。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0120",
+      "category": "邸宅官署",
+      "name": "漢梁冀宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1209"
+      ],
+      "description": "〈周八里。市東南有皇女臺，或云：漢時，皇殤女，埋於臺側，故以名。又有漢梁冀宅。西有河陽縣臺。市西北有土山、魚池，亦冀所造。《漢書》所謂采土築山，十里九阪，以象二崤者。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0121",
+      "category": "宮殿",
+      "name": "皇女臺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1209"
+      ],
+      "description": "〈周八里。市東南有皇女臺，或云：漢時，皇殤女，埋於臺側，故以名。又有漢梁冀宅。西有河陽縣臺。市西北有土山、魚池，亦冀所造。《漢書》所謂采土築山，十里九阪，以象二崤者。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0122",
+      "category": "邸宅官署",
+      "name": "侍中侯剛宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1210"
+      ],
+      "description": "侍中侯剛宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0123",
+      "category": "坊",
+      "name": "準財、金肆二里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1220"
+      ],
+      "description": "又有準財、金肆二里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0124",
+      "category": "坊",
+      "name": "齊諧里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1221"
+      ],
+      "description": "〈富商貨殖之民處之。尚書左僕射元順，聞準財里內頻有怪異，遂改為齊諧里。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0125",
+      "category": "坊",
+      "name": "壽邱里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1222"
+      ],
+      "description": "自延酤以西，張方溝以東，南臨洛水，北逢芒山，其間東西二里，南北十五里，並名為壽邱里，皆宗室所居。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0126",
+      "category": "邸宅官署",
+      "name": "河間王琛宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1223"
+      ],
+      "description": "〈民間號王子坊。皆崇門豐室，洞戶連房。有河間王琛宅，最為豪首。妓女三百人，有婢朝雲善吹篪，能為《團扇歌隴上聲》。琛為秦州刺史，諸羌外叛，屢討之不降。琛令朝雲假為貧嫗，吹篪而乞丐，諸羌聞之，悉皆流涕，迭相謂曰：「何為棄墳井，在山谷為寇也！」即相率歸降。秦民語曰：「快馬健，不如老嫗吹…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0127",
+      "category": "寺観",
+      "name": "追先寺",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1223"
+      ],
+      "description": "〈民間號王子坊。皆崇門豐室，洞戶連房。有河間王琛宅，最為豪首。妓女三百人，有婢朝雲善吹篪，能為《團扇歌隴上聲》。琛為秦州刺史，諸羌外叛，屢討之不降。琛令朝雲假為貧嫗，吹篪而乞丐，諸羌聞之，悉皆流涕，迭相謂曰：「何為棄墳井，在山谷為寇也！」即相率歸降。秦民語曰：「快馬健，不如老嫗吹…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0128",
+      "category": "坊",
+      "name": "宜年里",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1224"
+      ],
+      "description": "里西曰宜年里，有陳留王景皓宅，侍中安定公胡元吉宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0129",
+      "category": "邸宅官署",
+      "name": "陳留王景皓宅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1224"
+      ],
+      "description": "里西曰宜年里，有陳留王景皓宅，侍中安定公胡元吉宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0130",
+      "category": "橋渠",
+      "name": "長分橋",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1225"
+      ],
+      "description": "出閭闔門外七里，有長分橋。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0131",
+      "category": "橋渠",
+      "name": "張夫人橋",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1226"
+      ],
+      "description": "〈晉時，以穀水浚急，注於城下，多壞民舍，立石橋以限之，長則分流入洛，故名曰長分橋。或云：晉河間王在長安，遣張方征長沙王，營軍於此，因名為張方橋，後民間語訛，號為張夫人橋。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0132",
+      "category": "橋渠",
+      "name": "張方橋",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1226"
+      ],
+      "description": "〈晉時，以穀水浚急，注於城下，多壞民舍，立石橋以限之，長則分流入洛，故名曰長分橋。或云：晉河間王在長安，遣張方征長沙王，營軍於此，因名為張方橋，後民間語訛，號為張夫人橋。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0133",
+      "category": "橋渠",
+      "name": "長分橋",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1226"
+      ],
+      "description": "〈晉時，以穀水浚急，注於城下，多壞民舍，立石橋以限之，長則分流入洛，故名曰長分橋。或云：晉河間王在長安，遣張方征長沙王，營軍於此，因名為張方橋，後民間語訛，號為張夫人橋。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H06-0134",
+      "category": "橋渠",
+      "name": "千金堰",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1227"
+      ],
+      "description": "橋西有千金堰。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "HP-0195",
+      "category": "人物",
+      "name": "將軍高肇",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1066"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 大將軍高肇宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0196",
+      "category": "人物",
+      "name": "司空劉騰",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1093"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 司空劉騰宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0197",
+      "category": "人物",
+      "name": "劉騰",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1095"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈劉騰宅東。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0198",
+      "category": "人物",
+      "name": "將軍元乂",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1102"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 領軍將軍元乂宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0199",
+      "category": "人物",
+      "name": "太尉荀彧",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1103"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈穿故井得石銘，是漢太尉荀彧宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0200",
+      "category": "人物",
+      "name": "侍即王翊",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1116"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 中書侍即王翊宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0201",
+      "category": "人物",
+      "name": "書監苟勖",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1117"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈晉有中書監苟勖宅。又有侍中石崇宅，宅有園池。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0202",
+      "category": "人物",
+      "name": "侍中石崇",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1117"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈晉有中書監苟勖宅。又有侍中石崇宅，宅有園池。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0203",
+      "category": "人物",
+      "name": "史尉成興",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1120"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 里內有太傅錄尚書長孫稚、右僕射郭祚、吏部尚書邢鸞、廷尉卿元洪超、衛尉卿許伯桃、涼州刺史尉成興宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0204",
+      "category": "人物",
+      "name": "乃漢董卓",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1121"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈皆朱門華屋，當時名為貴里。乃漢董卓宅地。里南北皆有池，卓之所造。魏時猶有水，冬夏不竭。掘地者輒得金寶。邢鸞家常掘得丹砂及錢數十萬，《銘》曰：董太師之物。後夢卓索之，鸞不與，經年鸞卒。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0205",
+      "category": "人物",
+      "name": "王蕭寶寅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1135"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 齊王蕭寶寅宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0206",
+      "category": "人物",
+      "name": "二十五",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1143"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈里內有漢太學。學堂前石經，《春秋》，《尚書》二十五碑，表裹刻之，存十八碑。復有四十八碑，隸書《周易》、《尚書》、《公羊》、《禮記》四部。又《讚學碑》一、魏文《典論》碑六。至太和十七年，猶有四碑。孝文",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0207",
+      "category": "人物",
+      "name": "存十八",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "漢"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 漢",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1143"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈里內有漢太學。學堂前石經，《春秋》，《尚書》二十五碑，表裹刻之，存十八碑。復有四十八碑，隸書《周易》、《尚書》、《公羊》、《禮記》四部。又《讚學碑》一、魏文《典論》碑六。至太和十七年，猶有四碑。孝文",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0208",
+      "category": "人物",
+      "name": "書令王肅",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1145"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈在勸學里東。有尚書令王肅宅。肅為南齊祕書丞，奔魏。時孝文新營洛邑，凡所造製，肅博識舊事，大有裨益。孝文重之，因名其里曰延賢。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0209",
+      "category": "人物",
+      "name": "高陽王雍",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1163"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 津陽門外御道西，高陽王雍宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0210",
+      "category": "人物",
+      "name": "楊機清德",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1175"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈臨渠水。縣門外有《洛陽令楊機清德碑》。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0211",
+      "category": "人物",
+      "name": "公孫讓四",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1180"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 東陽門外一里，御道北曰東安里，內有駙馬都尉司馬悅、濟州刺史刁宣、幽州刺史李直奴、豫州刺史公孫讓四宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0212",
+      "category": "人物",
+      "name": "太保崔光",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1183"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 里內有太保崔光宅，太傅李廷實宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0213",
+      "category": "人物",
+      "name": "傅李廷實",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1183"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 里內有太保崔光宅，太傅李廷實宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0214",
+      "category": "人物",
+      "name": "蜀主劉禪",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1184"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈即蜀主劉禪宅。延實，莊帝之舅。其宅東有吳主孫浩宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0215",
+      "category": "人物",
+      "name": "吳主孫浩",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1184"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈即蜀主劉禪宅。延實，莊帝之舅。其宅東有吳主孫浩宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0216",
+      "category": "人物",
+      "name": "刺史李韶",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1185"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 又有冀州刺史李韶宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0217",
+      "category": "人物",
+      "name": "司空張華",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1186"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈即晉司空張華宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0218",
+      "category": "人物",
+      "name": "監鄭道昭",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1187"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 秘書監鄭道昭宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0219",
+      "category": "人物",
+      "name": "農張倫五",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1189"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 里南曰昭德里，有尚書僕射遊肇、御史中尉李彪、七兵尚書崔休、幽州刺史常景、司農張倫五宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0220",
+      "category": "人物",
+      "name": "軍張景仁",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1197"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 北有車騎將軍張景仁宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0221",
+      "category": "人物",
+      "name": "清河王懌",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1202"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 御道北，太尉清河王懌宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0222",
+      "category": "人物",
+      "name": "城陽王徽",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1204"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 西陽門外一里，御道南，司州牧城陽王徽宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0223",
+      "category": "人物",
+      "name": "入洛陽舍",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1205"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈永安中，北海王入洛，徽獨從莊帝至長子城。徽願入洛陽舍宅為寺。及北海敗，遂建為宣忠寺。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0224",
+      "category": "人物",
+      "name": "臨淮王或",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1206"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 御道北，侍中尚書令臨淮王或宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0225",
+      "category": "人物",
+      "name": "侍中侯剛",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1210"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 侍中侯剛宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0226",
+      "category": "人物",
+      "name": "河間王琛",
+      "era": "北魏",
+      "era_tags": [
+        "北魏",
+        "晉"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代／明記: 晉",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1223"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈民間號王子坊。皆崇門豐室，洞戶連房。有河間王琛宅，最為豪首。妓女三百人，有婢朝雲善吹篪，能為《團扇歌隴上聲》。琛為秦州刺史，諸羌外叛，屢討之不降。琛令朝雲假為貧嫗，吹篪而乞丐，諸羌聞之，悉皆流涕，迭",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0227",
+      "category": "人物",
+      "name": "留王景皓",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1224"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 里西曰宜年里，有陳留王景皓宅，侍中安定公胡元吉宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0228",
+      "category": "人物",
+      "name": "公胡元吉",
+      "era": "北魏",
+      "era_tags": [
+        "北魏"
+      ],
+      "era_basis": "部「後魏城闕古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L1224"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 里西曰宜年里，有陳留王景皓宅，侍中安定公胡元吉宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HT-0009",
+      "category": "用語",
+      "name": "里",
+      "era": "宋",
+      "era_tags": [
+        "周",
+        "漢",
+        "魏",
+        "晉",
+        "北魏",
+        "隋",
+        "唐",
+        "宋"
+      ],
+      "era_basis": "主な出現部「後魏城闕古跡」／部「京城門坊街隅古跡」の主時代",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0005",
+        "L0014",
+        "L0016",
+        "L0021",
+        "L0028",
+        "L0033",
+        "L0040",
+        "L0069",
+        "L0074",
+        "L0130",
+        "L0137",
+        "L0142",
+        "L0164",
+        "L0174",
+        "L0175",
+        "L0180",
+        "L0205",
+        "L0213",
+        "L0226",
+        "L0232",
+        "L0236",
+        "L0244",
+        "L0260",
+        "L0274",
+        "L0285",
+        "L0286",
+        "L0287",
+        "L0289",
+        "L0293",
+        "L0297"
+      ],
+      "description": "用語「里」の出現（全171行、代表行IDを列挙）。",
+      "confidence": "中",
+      "note": "要確認: 用語の抽出は代表例のみ。全出現は行対応表で確認。"
+    },
+    {
+      "id": "HT-0012",
+      "category": "用語",
+      "name": "御道",
+      "era": "宋",
+      "era_tags": [
+        "晉",
+        "北魏",
+        "宋"
+      ],
+      "era_basis": "主な出現部「後魏城闕古跡」／部「京城門坊街隅古跡」の主時代／明記: 今",
+      "section": "後魏城闕古跡",
+      "line_ids": [
+        "L0040",
+        "L0733",
+        "L1063",
+        "L1079",
+        "L1092",
+        "L1101",
+        "L1119",
+        "L1123",
+        "L1126",
+        "L1137",
+        "L1141",
+        "L1149",
+        "L1163",
+        "L1170",
+        "L1180",
+        "L1181",
+        "L1188",
+        "L1192",
+        "L1193",
+        "L1202",
+        "L1204",
+        "L1206",
+        "L1208"
+      ],
+      "description": "用語「御道」の出現（全23行、代表行IDを列挙）。",
+      "confidence": "中",
+      "note": "要確認: 用語の抽出は代表例のみ。全出現は行対応表で確認。"
+    }
+  ]
+}

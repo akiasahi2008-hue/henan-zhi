@@ -1,0 +1,3704 @@
+{
+  "title": "河南志 抽出（後漢城闕古跡）",
+  "section": "後漢城闕古跡",
+  "count": 214,
+  "by_category": {
+    "宮殿": 98,
+    "門": 60,
+    "邸宅官署": 21,
+    "寺観": 9,
+    "池園": 18,
+    "坊": 5,
+    "人物": 1,
+    "用語": 2
+  },
+  "by_era": {
+    "漢": 213,
+    "宋": 1
+  },
+  "items": [
+    {
+      "id": "H03-0001",
+      "category": "宮殿",
+      "name": "南北宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0306"
+      ],
+      "description": "有南北宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0002",
+      "category": "門",
+      "name": "平門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0312"
+      ],
+      "description": "南面四門：正南曰平門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0003",
+      "category": "門",
+      "name": "宮門",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0313"
+      ],
+      "description": "〈一作平城門。《古今注》曰：建武十三年開。蔡邕曰：平城門，正陽之門也。與宮連，郊祀法駕所從出，門之最尊者。《漢官秩》曰：平城門為宮門，不置候。按，《靈帝紀》曰：南宮平城門當是宮在門之內，所以連言也。李尤銘曰：平門督司，午位處中。外臨僚侍，內逢帝宮。正陽南面，炎暑赫融。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0004",
+      "category": "門",
+      "name": "開陽門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0314"
+      ],
+      "description": "東曰開陽門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0005",
+      "category": "門",
+      "name": "宣陽門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0316"
+      ],
+      "description": "西曰宣陽門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0006",
+      "category": "門",
+      "name": "小苑門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0317"
+      ],
+      "description": "〈按，《漢志》十二門名有小苑門，而獨無《銘》，莫知其方所。而《十道志》列在平城之西。《董卓傳》：孫堅軍大穀，進宣陽城門。注曰：《洛陽記》：南面有四門，從東第三門也。是則小苑，亦名宣陽。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0007",
+      "category": "門",
+      "name": "津門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0318"
+      ],
+      "description": "次西曰津門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0008",
+      "category": "門",
+      "name": "耗門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0320"
+      ],
+      "description": "東面三門：南曰耗門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0009",
+      "category": "門",
+      "name": "望門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0321"
+      ],
+      "description": "〈一作宣平門，又曰望門。李尤《銘》曰：耗門值季，月位在辰。順陽布惠，貧乏是振。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0010",
+      "category": "門",
+      "name": "中東門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0322"
+      ],
+      "description": "中曰中東門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0011",
+      "category": "門",
+      "name": "上東門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0324"
+      ],
+      "description": "北曰上東門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0012",
+      "category": "門",
+      "name": "上東門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0325"
+      ],
+      "description": "〈按，賈誼《疏》曰：擇良日，立諸子雒陽上東門之外。是則西漢時已有上東門矣。《漢舊儀》曰：冊皇太子、諸侯王皆於上東門。李尤《銘》曰：上東少陽，厥位在寅。條風動物，月正孟春。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0013",
+      "category": "門",
+      "name": "廣陽門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0326"
+      ],
+      "description": "西面三門：南曰廣陽門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0014",
+      "category": "門",
+      "name": "雍門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0328"
+      ],
+      "description": "中曰雍門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0015",
+      "category": "門",
+      "name": "上西門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0330"
+      ],
+      "description": "北曰上西門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0016",
+      "category": "門",
+      "name": "穀門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0332"
+      ],
+      "description": "北面二門：東曰穀門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0017",
+      "category": "門",
+      "name": "夏門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0334"
+      ],
+      "description": "西曰夏門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0018",
+      "category": "門",
+      "name": "司馬門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0340"
+      ],
+      "description": "司馬門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0019",
+      "category": "門",
+      "name": "司馬門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0341"
+      ],
+      "description": "〈《史記注》曰：凡言司馬門者，宮垣之內，兵衛所在，四面皆有。司馬主武事。總言之，外門為司馬門也。賈誼《書》曰：天子宮門曰司馬門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0020",
+      "category": "門",
+      "name": "掖門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0342"
+      ],
+      "description": "掖門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0021",
+      "category": "門",
+      "name": "掖門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0343"
+      ],
+      "description": "〈漢制：內至禁者為殿門，外出大道為掖門。應劭曰：掖者言在司馬門之旁掖也。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0022",
+      "category": "門",
+      "name": "殿門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0343"
+      ],
+      "description": "〈漢制：內至禁者為殿門，外出大道為掖門。應劭曰：掖者言在司馬門之旁掖也。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0023",
+      "category": "門",
+      "name": "南端門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0344"
+      ],
+      "description": "南端門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0024",
+      "category": "門",
+      "name": "卻非門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0346"
+      ],
+      "description": "卻非門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0025",
+      "category": "門",
+      "name": "九龍門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0347"
+      ],
+      "description": "九龍門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0026",
+      "category": "門",
+      "name": "章臺門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0349"
+      ],
+      "description": "章臺門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0027",
+      "category": "門",
+      "name": "樂成門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0351"
+      ],
+      "description": "樂成門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0028",
+      "category": "門",
+      "name": "敬法門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0353"
+      ],
+      "description": "敬法門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0029",
+      "category": "門",
+      "name": "含章門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0354"
+      ],
+      "description": "含章門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0030",
+      "category": "門",
+      "name": "嘉德門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0355"
+      ],
+      "description": "嘉德門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0031",
+      "category": "門",
+      "name": "盛德門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0356"
+      ],
+      "description": "盛德門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0032",
+      "category": "門",
+      "name": "會福門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0357"
+      ],
+      "description": "會福門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0033",
+      "category": "門",
+      "name": "威興門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0358"
+      ],
+      "description": "威興門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0034",
+      "category": "門",
+      "name": "宜秋門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0359"
+      ],
+      "description": "宜秋門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0035",
+      "category": "門",
+      "name": "鴻都門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0362"
+      ],
+      "description": "鴻都門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0036",
+      "category": "門",
+      "name": "登賢門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0364"
+      ],
+      "description": "登賢門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0037",
+      "category": "門",
+      "name": "青瑣門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0365"
+      ],
+      "description": "青瑣門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0038",
+      "category": "門",
+      "name": "春興門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0367"
+      ],
+      "description": "春興門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0039",
+      "category": "宮殿",
+      "name": "崇德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0368"
+      ],
+      "description": "崇德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0040",
+      "category": "宮殿",
+      "name": "卻非殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0370"
+      ],
+      "description": "卻非殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0041",
+      "category": "宮殿",
+      "name": "章德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0372"
+      ],
+      "description": "章德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0042",
+      "category": "宮殿",
+      "name": "玉堂殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0374"
+      ],
+      "description": "玉堂殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0043",
+      "category": "宮殿",
+      "name": "後殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0375"
+      ],
+      "description": "〈前有後殿。中平三年，復修玉堂殿。鑄銅人四，黃鍾四及天祿蝦蟆。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0044",
+      "category": "宮殿",
+      "name": "嘉德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0376"
+      ],
+      "description": "嘉德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0045",
+      "category": "宮殿",
+      "name": "宣德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0378"
+      ],
+      "description": "宣德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0046",
+      "category": "宮殿",
+      "name": "樂成殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0380"
+      ],
+      "description": "樂成殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0047",
+      "category": "宮殿",
+      "name": "承福殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0381"
+      ],
+      "description": "承福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0048",
+      "category": "宮殿",
+      "name": "宣室殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0382"
+      ],
+      "description": "宣室殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0049",
+      "category": "宮殿",
+      "name": "明光殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0383"
+      ],
+      "description": "明光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0050",
+      "category": "宮殿",
+      "name": "顯親殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0385"
+      ],
+      "description": "顯親殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0051",
+      "category": "宮殿",
+      "name": "建始殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0386"
+      ],
+      "description": "建始殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0052",
+      "category": "邸宅官署",
+      "name": "太倉",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0387"
+      ],
+      "description": "〈東有太倉、武庫。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0053",
+      "category": "宮殿",
+      "name": "含章殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0388"
+      ],
+      "description": "含章殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0054",
+      "category": "宮殿",
+      "name": "敬法殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0390"
+      ],
+      "description": "敬法殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0055",
+      "category": "宮殿",
+      "name": "銅馬殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0392"
+      ],
+      "description": "銅馬殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0056",
+      "category": "宮殿",
+      "name": "清涼殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0393"
+      ],
+      "description": "清涼殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0057",
+      "category": "宮殿",
+      "name": "鳳凰殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0394"
+      ],
+      "description": "鳳凰殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0058",
+      "category": "宮殿",
+      "name": "黃龍殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0395"
+      ],
+      "description": "黃龍殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0059",
+      "category": "宮殿",
+      "name": "壽安殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0396"
+      ],
+      "description": "壽安殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0060",
+      "category": "宮殿",
+      "name": "竹殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0397"
+      ],
+      "description": "竹殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0061",
+      "category": "宮殿",
+      "name": "中德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0399"
+      ],
+      "description": "中德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0062",
+      "category": "宮殿",
+      "name": "千秋萬歲殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0402"
+      ],
+      "description": "千秋萬歲殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0063",
+      "category": "宮殿",
+      "name": "溫德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0403"
+      ],
+      "description": "溫德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0064",
+      "category": "宮殿",
+      "name": "靈臺殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0404"
+      ],
+      "description": "靈臺殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0065",
+      "category": "宮殿",
+      "name": "楊安殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0406"
+      ],
+      "description": "楊安殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0066",
+      "category": "宮殿",
+      "name": "雲臺",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0408"
+      ],
+      "description": "雲臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0067",
+      "category": "宮殿",
+      "name": "廣室殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0409"
+      ],
+      "description": "〈內有廣室殿。《洛陽地記》曰：雲臺，高閣四間。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0068",
+      "category": "宮殿",
+      "name": "蘭臺",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0410"
+      ],
+      "description": "蘭臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0069",
+      "category": "宮殿",
+      "name": "阿閣",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0412"
+      ],
+      "description": "阿閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0070",
+      "category": "宮殿",
+      "name": "長秋宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0414"
+      ],
+      "description": "長秋宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0071",
+      "category": "宮殿",
+      "name": "和歡殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0415"
+      ],
+      "description": "〈內有和歡殿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0072",
+      "category": "宮殿",
+      "name": "東、西宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0416"
+      ],
+      "description": "東、西宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0073",
+      "category": "寺観",
+      "name": "東觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0418"
+      ],
+      "description": "東觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0074",
+      "category": "寺観",
+      "name": "承風觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0419"
+      ],
+      "description": "承風觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0075",
+      "category": "宮殿",
+      "name": "承明堂",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0424"
+      ],
+      "description": "承明堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0076",
+      "category": "宮殿",
+      "name": "萬金堂",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0425"
+      ],
+      "description": "萬金堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0077",
+      "category": "邸宅官署",
+      "name": "嘉德署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0426"
+      ],
+      "description": "嘉德署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0078",
+      "category": "邸宅官署",
+      "name": "南署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0427"
+      ],
+      "description": "南署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0079",
+      "category": "邸宅官署",
+      "name": "武庫",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0428"
+      ],
+      "description": "武庫。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0080",
+      "category": "池園",
+      "name": "太倉、西園",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0431"
+      ],
+      "description": "太倉、西園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0081",
+      "category": "門",
+      "name": "止車門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0435"
+      ],
+      "description": "止車門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0082",
+      "category": "門",
+      "name": "南門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0436"
+      ],
+      "description": "〈有南門、東西門。《漢官典職》曰：朱雀門在止車門內。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0083",
+      "category": "門",
+      "name": "司馬門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0439"
+      ],
+      "description": "司馬門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0084",
+      "category": "門",
+      "name": "掖門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0440"
+      ],
+      "description": "掖門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0085",
+      "category": "門",
+      "name": "端門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0442"
+      ],
+      "description": "端門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0086",
+      "category": "門",
+      "name": "廣義門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0444"
+      ],
+      "description": "廣義門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0087",
+      "category": "門",
+      "name": "雲龍門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0445"
+      ],
+      "description": "雲龍門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0088",
+      "category": "門",
+      "name": "神虎門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0447"
+      ],
+      "description": "神虎門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0089",
+      "category": "門",
+      "name": "朔平門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0449"
+      ],
+      "description": "朔平門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0090",
+      "category": "門",
+      "name": "東明門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0450"
+      ],
+      "description": "東明門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0091",
+      "category": "門",
+      "name": "德陽門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0451"
+      ],
+      "description": "德陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0092",
+      "category": "門",
+      "name": "崇賢門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0452"
+      ],
+      "description": "崇賢門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0093",
+      "category": "門",
+      "name": "金商門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0454"
+      ],
+      "description": "金商門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0094",
+      "category": "門",
+      "name": "鐵柱門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0456"
+      ],
+      "description": "鐵柱門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0095",
+      "category": "門",
+      "name": "盛饌門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0458"
+      ],
+      "description": "盛饌門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0096",
+      "category": "門",
+      "name": "建禮門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0459"
+      ],
+      "description": "建禮門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0097",
+      "category": "門",
+      "name": "含德門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0461"
+      ],
+      "description": "含德門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0098",
+      "category": "門",
+      "name": "章臺門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0462"
+      ],
+      "description": "章臺門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0099",
+      "category": "宮殿",
+      "name": "德陽殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0463"
+      ],
+      "description": "德陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0100",
+      "category": "宮殿",
+      "name": "東閣",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0464"
+      ],
+      "description": "〈《東觀漢記》曰：明帝欲起北宮，尚書仆便射鍾離意上書諫，出為魯相。後起德陽殿。殿成，百官大會，上謂公卿曰：鍾離尚書若在，不得成此殿。殿前有東閣。《漢官典職》曰：德陽殿，畫屋朱梁，柱皆金鏤。一柱三帶，韜以赤緹。周旋容萬人。激洛水於殿下。《洛陽宮殿簿》曰：殿南北行七丈，東西行三十七丈…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0101",
+      "category": "宮殿",
+      "name": "崇德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0465"
+      ],
+      "description": "崇德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0102",
+      "category": "宮殿",
+      "name": "和歡殿、安福殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0467"
+      ],
+      "description": "和歡殿、安福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0103",
+      "category": "宮殿",
+      "name": "宣明殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0469"
+      ],
+      "description": "宣明殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0104",
+      "category": "宮殿",
+      "name": "溫明殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0471"
+      ],
+      "description": "溫明殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0105",
+      "category": "宮殿",
+      "name": "章德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0472"
+      ],
+      "description": "章德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0106",
+      "category": "宮殿",
+      "name": "壽安殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0473"
+      ],
+      "description": "壽安殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0107",
+      "category": "宮殿",
+      "name": "含德殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0475"
+      ],
+      "description": "含德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0108",
+      "category": "宮殿",
+      "name": "章臺殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0476"
+      ],
+      "description": "章臺殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0109",
+      "category": "宮殿",
+      "name": "天祿殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0477"
+      ],
+      "description": "天祿殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0110",
+      "category": "宮殿",
+      "name": "溫飾殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0478"
+      ],
+      "description": "溫飾殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0111",
+      "category": "宮殿",
+      "name": "迎春殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0479"
+      ],
+      "description": "迎春殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0112",
+      "category": "宮殿",
+      "name": "永寧殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0480"
+      ],
+      "description": "永寧殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0113",
+      "category": "宮殿",
+      "name": "崇政殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0481"
+      ],
+      "description": "崇政殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0114",
+      "category": "宮殿",
+      "name": "永東宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0483"
+      ],
+      "description": "永東宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0115",
+      "category": "寺観",
+      "name": "增喜觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0485"
+      ],
+      "description": "增喜觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0116",
+      "category": "寺観",
+      "name": "白虎觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0487"
+      ],
+      "description": "白虎觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0117",
+      "category": "坊",
+      "name": "九子坊",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0489"
+      ],
+      "description": "九子坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0118",
+      "category": "宮殿",
+      "name": "明義殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0490"
+      ],
+      "description": "明義殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0119",
+      "category": "門",
+      "name": "光臨門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0491"
+      ],
+      "description": "光臨門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0120",
+      "category": "宮殿",
+      "name": "太極殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0492"
+      ],
+      "description": "太極殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0121",
+      "category": "邸宅官署",
+      "name": "左藏庫",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0493"
+      ],
+      "description": "左藏庫。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0122",
+      "category": "坊",
+      "name": "九子坊",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0494"
+      ],
+      "description": "〈承歐殿。禎德殿。右銀臺門。九仙門。翰林院。鬥雞樓。走馬樓。《漢宮閣名》曰：洛陽故北宮有九子坊。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0123",
+      "category": "邸宅官署",
+      "name": "崇德署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0496"
+      ],
+      "description": "崇德署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0124",
+      "category": "邸宅官署",
+      "name": "鉤楯署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0498"
+      ],
+      "description": "鉤楯署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0125",
+      "category": "邸宅官署",
+      "name": "掖庭署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0499"
+      ],
+      "description": "掖庭署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0126",
+      "category": "邸宅官署",
+      "name": "朔平署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0500"
+      ],
+      "description": "朔平署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0127",
+      "category": "宮殿",
+      "name": "右北宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0501"
+      ],
+      "description": "右北宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0128",
+      "category": "宮殿",
+      "name": "芳林亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0516"
+      ],
+      "description": "芳林亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0129",
+      "category": "宮殿",
+      "name": "奉常亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0517"
+      ],
+      "description": "奉常亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0130",
+      "category": "宮殿",
+      "name": "廣世亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0518"
+      ],
+      "description": "廣世亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0131",
+      "category": "宮殿",
+      "name": "昌益亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0519"
+      ],
+      "description": "昌益亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0132",
+      "category": "宮殿",
+      "name": "廣莫亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0520"
+      ],
+      "description": "廣莫亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0133",
+      "category": "宮殿",
+      "name": "定陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0521"
+      ],
+      "description": "定陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0134",
+      "category": "宮殿",
+      "name": "遮要亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0522"
+      ],
+      "description": "遮要亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0135",
+      "category": "宮殿",
+      "name": "暴室亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0523"
+      ],
+      "description": "暴室亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0136",
+      "category": "宮殿",
+      "name": "廣陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0524"
+      ],
+      "description": "廣陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0137",
+      "category": "宮殿",
+      "name": "西明亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0525"
+      ],
+      "description": "西明亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0138",
+      "category": "宮殿",
+      "name": "萬歲亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0526"
+      ],
+      "description": "萬歲亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0139",
+      "category": "宮殿",
+      "name": "文陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0528"
+      ],
+      "description": "文陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0140",
+      "category": "宮殿",
+      "name": "東明亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0529"
+      ],
+      "description": "東明亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0141",
+      "category": "宮殿",
+      "name": "視中亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0530"
+      ],
+      "description": "視中亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0142",
+      "category": "宮殿",
+      "name": "東因亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0531"
+      ],
+      "description": "東因亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0143",
+      "category": "宮殿",
+      "name": "建春亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0532"
+      ],
+      "description": "建春亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0144",
+      "category": "宮殿",
+      "name": "止奸亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0533"
+      ],
+      "description": "止奸亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0145",
+      "category": "宮殿",
+      "name": "德宮亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0534"
+      ],
+      "description": "德宮亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0146",
+      "category": "宮殿",
+      "name": "東陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0535"
+      ],
+      "description": "東陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0147",
+      "category": "宮殿",
+      "name": "千秋亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0536"
+      ],
+      "description": "千秋亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0148",
+      "category": "宮殿",
+      "name": "安眾亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0537"
+      ],
+      "description": "安眾亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0149",
+      "category": "宮殿",
+      "name": "孝敬亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0538"
+      ],
+      "description": "孝敬亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0150",
+      "category": "宮殿",
+      "name": "清明亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0539"
+      ],
+      "description": "清明亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0151",
+      "category": "坊",
+      "name": "步廣里",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0543"
+      ],
+      "description": "步廣里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0152",
+      "category": "坊",
+      "name": "永和里",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0545"
+      ],
+      "description": "永和里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0153",
+      "category": "邸宅官署",
+      "name": "董卓宅",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0546"
+      ],
+      "description": "〈有董卓宅。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0154",
+      "category": "宮殿",
+      "name": "永安宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0547"
+      ],
+      "description": "永安宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0155",
+      "category": "宮殿",
+      "name": "候臺",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0548"
+      ],
+      "description": "〈《洛陽宮殿名》曰：周回六百九十八丈。《洛陽宮殿簿》曰：宮內有景福殿、安昌殿、廷休殿。有園。《東京賦》曰：永安離宮，修竹冬青。又永安有候臺。李尤《銘》曰：合歡黃堂，中和是遵。舊廬懷本，新果暢春。候臺集道，俾司星辰。豐業廣德，以協天人。萬福來即，嘉娛永欣。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0156",
+      "category": "宮殿",
+      "name": "景福殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0548"
+      ],
+      "description": "〈《洛陽宮殿名》曰：周回六百九十八丈。《洛陽宮殿簿》曰：宮內有景福殿、安昌殿、廷休殿。有園。《東京賦》曰：永安離宮，修竹冬青。又永安有候臺。李尤《銘》曰：合歡黃堂，中和是遵。舊廬懷本，新果暢春。候臺集道，俾司星辰。豐業廣德，以協天人。萬福來即，嘉娛永欣。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0157",
+      "category": "邸宅官署",
+      "name": "高安館",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0549"
+      ],
+      "description": "高安館。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0158",
+      "category": "邸宅官署",
+      "name": "太尉府",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0551"
+      ],
+      "description": "太尉府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0159",
+      "category": "宮殿",
+      "name": "朝廷新造北宮",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0552"
+      ],
+      "description": "〈建武二十七年，改大司馬為太尉。蔡質《漢官典職》曰：府開闕，王莽初起大司馬，後盜神器，遂貶去其闕。《漢官儀》曰：張衡說：明帝以為司徒、司空府已榮，欲更治太尉府。府公趙憙也。西曹椽安眾鄭均，素好名節，以為朝廷新造北宮，整飭官寺，早魃為虐，民不堪命。曾無殷湯六事，周宣雲漢之辭。今府本…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0160",
+      "category": "邸宅官署",
+      "name": "司徒府",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0553"
+      ],
+      "description": "司徒府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0161",
+      "category": "門",
+      "name": "四出門",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・晉・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0554"
+      ],
+      "description": "〈《漢官典職》曰：府與蒼龍闕對，厭於尊者，不敢號府。應劭曰：此不然。丞相舊位在長安時，府有四出門，隨時聽書。明帝本欲依之，迫於太尉、司空，但為東、西門耳。國每有大議，天子車駕親幸共殿。殿西王侯以下更衣並存。《周禮》有外朝，干寶注曰：《禮》，司徒府中有百官朝會殿，天子與丞相決大事，…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0162",
+      "category": "宮殿",
+      "name": "百官朝會殿",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・晉・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0554"
+      ],
+      "description": "〈《漢官典職》曰：府與蒼龍闕對，厭於尊者，不敢號府。應劭曰：此不然。丞相舊位在長安時，府有四出門，隨時聽書。明帝本欲依之，迫於太尉、司空，但為東、西門耳。國每有大議，天子車駕親幸共殿。殿西王侯以下更衣並存。《周禮》有外朝，干寶注曰：《禮》，司徒府中有百官朝會殿，天子與丞相決大事，…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0163",
+      "category": "邸宅官署",
+      "name": "司空府",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0555"
+      ],
+      "description": "司空府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0164",
+      "category": "邸宅官署",
+      "name": "中藏府",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0561"
+      ],
+      "description": "中藏府。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0165",
+      "category": "邸宅官署",
+      "name": "承祿署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0562"
+      ],
+      "description": "承祿署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0166",
+      "category": "邸宅官署",
+      "name": "圃囿署",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0563"
+      ],
+      "description": "圃囿署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0167",
+      "category": "門",
+      "name": "謬門",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0564"
+      ],
+      "description": "謬門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0168",
+      "category": "邸宅官署",
+      "name": "諸侯所",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0565"
+      ],
+      "description": "〈在小苑門內，冰室門也。《東京賦》曰：謬門曲榭。薛綜曰：冰室門及榭，皆屈曲邪行，依城池為道。《水經注》曰：謬門即宣陽門也。門內有宣陽冰室。《漢書》曰：幽平之後，分為二周，有逃責之臺。服虔曰：周赧王負責，無以歸之，迫主責急，乃逃於此臺。後人因以名之。劉德曰：洛陽南宮，謬臺是也。謬，…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0169",
+      "category": "宮殿",
+      "name": "逃債臺",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0565"
+      ],
+      "description": "〈在小苑門內，冰室門也。《東京賦》曰：謬門曲榭。薛綜曰：冰室門及榭，皆屈曲邪行，依城池為道。《水經注》曰：謬門即宣陽門也。門內有宣陽冰室。《漢書》曰：幽平之後，分為二周，有逃責之臺。服虔曰：周赧王負責，無以歸之，迫主責急，乃逃於此臺。後人因以名之。劉德曰：洛陽南宮，謬臺是也。謬，…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0170",
+      "category": "池園",
+      "name": "濯龍園",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0566"
+      ],
+      "description": "濯龍園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0171",
+      "category": "池園",
+      "name": "濯龍池",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0567"
+      ],
+      "description": "〈司馬彪《續漢書》曰：在洛陽西北角。《續漢志》曰：近北宮，明德馬后置織室於園中。又按，桓帝祠黃老於濯龍宮。薛綜注《東京賦》引《洛陽圖經》曰：濯龍，池名。故歌曰：濯澀龍望如海，河橋渡似雷。疑皆在園中，因以名。又有濯龍池。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0172",
+      "category": "池園",
+      "name": "芳林園",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0568"
+      ],
+      "description": "芳林園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0173",
+      "category": "池園",
+      "name": "修明苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0570"
+      ],
+      "description": "修明苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0174",
+      "category": "宮殿",
+      "name": "華陽殿",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0571"
+      ],
+      "description": "〈內有華陽殿、興嘉殿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0175",
+      "category": "池園",
+      "name": "九龍池",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0572"
+      ],
+      "description": "九龍池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0176",
+      "category": "池園",
+      "name": "御龍池",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0573"
+      ],
+      "description": "御龍池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0177",
+      "category": "池園",
+      "name": "白石池",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0574"
+      ],
+      "description": "白石池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0178",
+      "category": "池園",
+      "name": "天泉池",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0575"
+      ],
+      "description": "天泉池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0179",
+      "category": "邸宅官署",
+      "name": "梁冀宅",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0576"
+      ],
+      "description": "梁冀宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0180",
+      "category": "宮殿",
+      "name": "津門亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0580"
+      ],
+      "description": "津門亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0181",
+      "category": "宮殿",
+      "name": "皋門亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0582"
+      ],
+      "description": "皋門亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0182",
+      "category": "宮殿",
+      "name": "宣德亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0583"
+      ],
+      "description": "宣德亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0183",
+      "category": "宮殿",
+      "name": "長壽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0584"
+      ],
+      "description": "長壽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0184",
+      "category": "宮殿",
+      "name": "宣陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0585"
+      ],
+      "description": "宣陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0185",
+      "category": "宮殿",
+      "name": "陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0587"
+      ],
+      "description": "凡陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0186",
+      "category": "宮殿",
+      "name": "夕陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0589"
+      ],
+      "description": "夕陽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0187",
+      "category": "宮殿",
+      "name": "夕陽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "晉"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 晉",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0590"
+      ],
+      "description": "〈城西。又按，晉賈充出鎮長安，百寮餞送於此，自旦及暮，故曰夕陽亭。疑因其舊名。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0188",
+      "category": "宮殿",
+      "name": "萬壽亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0591"
+      ],
+      "description": "萬壽亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0189",
+      "category": "宮殿",
+      "name": "平亭",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0593"
+      ],
+      "description": "臨平亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0190",
+      "category": "坊",
+      "name": "上商里",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0595"
+      ],
+      "description": "上商里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0191",
+      "category": "邸宅官署",
+      "name": "太學",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0599"
+      ],
+      "description": "太學。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0192",
+      "category": "邸宅官署",
+      "name": "雩場",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0601"
+      ],
+      "description": "雩場。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0193",
+      "category": "宮殿",
+      "name": "承光宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0603"
+      ],
+      "description": "承光宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0194",
+      "category": "宮殿",
+      "name": "胡桃宮",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0604"
+      ],
+      "description": "胡桃宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0195",
+      "category": "寺観",
+      "name": "平樂觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0606"
+      ],
+      "description": "平樂觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0196",
+      "category": "寺観",
+      "name": "長樂觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0608"
+      ],
+      "description": "長樂觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0197",
+      "category": "寺観",
+      "name": "宣陽觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0610"
+      ],
+      "description": "宣陽觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0198",
+      "category": "寺観",
+      "name": "四百尺觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0611"
+      ],
+      "description": "四百尺觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0199",
+      "category": "寺観",
+      "name": "鼎中觀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0615"
+      ],
+      "description": "鼎中觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0200",
+      "category": "池園",
+      "name": "西苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0617"
+      ],
+      "description": "西苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0201",
+      "category": "池園",
+      "name": "西園",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0618"
+      ],
+      "description": "〈順帝陽嘉元年起。又有西園。《續漢書》曰：中平二年，造萬金堂於西園。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0202",
+      "category": "池園",
+      "name": "鴻德苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0619"
+      ],
+      "description": "鴻德苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0203",
+      "category": "池園",
+      "name": "顯陽苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0621"
+      ],
+      "description": "顯陽苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0204",
+      "category": "池園",
+      "name": "罼畦苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0623"
+      ],
+      "description": "罼畦苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0205",
+      "category": "宮殿",
+      "name": "漁梁臺",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0624"
+      ],
+      "description": "〈靈帝光和三年，作二苑：東苑，周一千五步，中有漁梁臺。西苑，周三千三百步。並在宣平門外。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0206",
+      "category": "池園",
+      "name": "靈琨苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0625"
+      ],
+      "description": "靈琨苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0207",
+      "category": "池園",
+      "name": "平樂苑、上林苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0627"
+      ],
+      "description": "平樂苑、上林苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0208",
+      "category": "池園",
+      "name": "平樂苑",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0628"
+      ],
+      "description": "〈《洛陽宮殿名》有平樂苑，上林苑。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0209",
+      "category": "門",
+      "name": "泰夏門",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0630"
+      ],
+      "description": "〈按《漢宮殿名》曰：洛陽有泰夏門，閭闔門，西華門，萬春門，長秋門，景福門，永巷門，丙舍門，鴻都門，金牙門，不老門，定鼎門。又《洛陽故宮名》曰：有飛兔門，廣懷門，明禮門，千秋門，金門，笙鏞門，神仙門。又有照園，九穀他，八溪池。皆莫知所在。今附見之。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0210",
+      "category": "池園",
+      "name": "照園",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0630"
+      ],
+      "description": "〈按《漢宮殿名》曰：洛陽有泰夏門，閭闔門，西華門，萬春門，長秋門，景福門，永巷門，丙舍門，鴻都門，金牙門，不老門，定鼎門。又《洛陽故宮名》曰：有飛兔門，廣懷門，明禮門，千秋門，金門，笙鏞門，神仙門。又有照園，九穀他，八溪池。皆莫知所在。今附見之。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H03-0211",
+      "category": "門",
+      "name": "飛兔門",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "宋"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代／明記: 今・漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0630"
+      ],
+      "description": "〈按《漢宮殿名》曰：洛陽有泰夏門，閭闔門，西華門，萬春門，長秋門，景福門，永巷門，丙舍門，鴻都門，金牙門，不老門，定鼎門。又《洛陽故宮名》曰：有飛兔門，廣懷門，明禮門，千秋門，金門，笙鏞門，神仙門。又有照園，九穀他，八溪池。皆莫知所在。今附見之。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "HP-0186",
+      "category": "人物",
+      "name": "梁冀",
+      "era": "漢",
+      "era_tags": [
+        "漢"
+      ],
+      "era_basis": "部「後漢城闕古跡」の主時代",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0576"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 梁冀宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HT-0014",
+      "category": "用語",
+      "name": "復道",
+      "era": "漢",
+      "era_tags": [
+        "漢",
+        "魏"
+      ],
+      "era_basis": "主な出現部「後漢城闕古跡」／部「後漢城闕古跡」の主時代／明記: 漢",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0337",
+        "L0434",
+        "L0730"
+      ],
+      "description": "用語「復道」の出現（全3行、代表行IDを列挙）。",
+      "confidence": "中",
+      "note": "要確認: 用語の抽出は代表例のみ。全出現は行対応表で確認。"
+    },
+    {
+      "id": "HT-0015",
+      "category": "用語",
+      "name": "闕",
+      "era": "宋",
+      "era_tags": [
+        "周",
+        "漢",
+        "魏",
+        "晉",
+        "北魏",
+        "隋",
+        "唐",
+        "宋"
+      ],
+      "era_basis": "主な出現部「後漢城闕古跡」／部「京城門坊街隅古跡」の主時代／明記: 武德・隋曰",
+      "section": "後漢城闕古跡",
+      "line_ids": [
+        "L0013",
+        "L0043",
+        "L0228",
+        "L0236",
+        "L0255",
+        "L0338",
+        "L0339",
+        "L0434",
+        "L0437",
+        "L0438",
+        "L0552",
+        "L0554",
+        "L0637",
+        "L0682",
+        "L0733",
+        "L0883",
+        "L1003",
+        "L1009",
+        "L1242",
+        "L1257",
+        "L1286",
+        "L1353",
+        "L1431",
+        "L1639",
+        "L1735",
+        "L2003"
+      ],
+      "description": "用語「闕」の出現（全26行、代表行IDを列挙）。",
+      "confidence": "中",
+      "note": "要確認: 用語の抽出は代表例のみ。全出現は行対応表で確認。"
+    }
+  ]
+}

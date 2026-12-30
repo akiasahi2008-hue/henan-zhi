@@ -1,0 +1,3241 @@
+{
+  "title": "河南志 抽出（晉城闕古跡）",
+  "section": "晉城闕古跡",
+  "count": 189,
+  "by_category": {
+    "橋渠": 4,
+    "門": 23,
+    "宮殿": 92,
+    "坊": 20,
+    "寺観": 19,
+    "池園": 17,
+    "邸宅官署": 7,
+    "人物": 7
+  },
+  "by_era": {
+    "晉": 189
+  },
+  "items": [
+    {
+      "id": "H05-0001",
+      "category": "橋渠",
+      "name": "陽渠",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "周"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 周公・晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0733"
+      ],
+      "description": "〈陸機《洛陽記》曰：洛陽十二門，門有閣。閉中，開左右出入。城內大道三：中央御道，兩邊築土牆，高四尺；公卿尚書章服從中道；凡人行左、右道。左人右出，不得相逢。夾道種槐、柳樹。《晉書》曰：洛陽御道，築牆高丈餘，百郡邸舍，皆在城內。又曰：洛陽十二門，皆有雙闕。有橋，橋跨陽渠水。按《輿地…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0002",
+      "category": "門",
+      "name": "平昌門",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "漢"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 漢",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0734"
+      ],
+      "description": "南面四門：曰平昌門，〈漢之平門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0003",
+      "category": "門",
+      "name": "津陽門",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "漢"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 漢",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0736"
+      ],
+      "description": "〈漢之津門。按，永嘉二年，王彌至洛陽，屯於津陽門。彌兵敗，燒建春門而東。疑此用漢名為津陽門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0004",
+      "category": "門",
+      "name": "清明門",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "漢"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 漢",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0737"
+      ],
+      "description": "東面三門：曰清明門，〈漢之宣平門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0005",
+      "category": "門",
+      "name": "建春門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0739"
+      ],
+      "description": "建春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0006",
+      "category": "門",
+      "name": "上升門",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "漢"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 漢",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0740"
+      ],
+      "description": "〈漢之上東門。一曰上升門。按，永嘉二年，王彌燒建春門，已見上。三年，劉曜以兵屯於上東門。而一門二名，未詳。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0007",
+      "category": "門",
+      "name": "廣陽門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0741"
+      ],
+      "description": "西面三門：曰廣陽門，西明門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0008",
+      "category": "門",
+      "name": "閭闔門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0743"
+      ],
+      "description": "閭闔門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0009",
+      "category": "門",
+      "name": "廣莫門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0745"
+      ],
+      "description": "北面二門：曰廣莫門，",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0010",
+      "category": "門",
+      "name": "大夏門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0747"
+      ],
+      "description": "大夏門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0011",
+      "category": "門",
+      "name": "長春門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0749"
+      ],
+      "description": "長春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0012",
+      "category": "門",
+      "name": "朱明門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0750"
+      ],
+      "description": "朱明門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0013",
+      "category": "門",
+      "name": "青陽門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0751"
+      ],
+      "description": "青陽門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0014",
+      "category": "門",
+      "name": "承明門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0752"
+      ],
+      "description": "承明門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0015",
+      "category": "門",
+      "name": "崇禮門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0753"
+      ],
+      "description": "崇禮門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0016",
+      "category": "門",
+      "name": "雲龍門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0755"
+      ],
+      "description": "雲龍門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0017",
+      "category": "門",
+      "name": "風虎門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0757"
+      ],
+      "description": "風虎門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0018",
+      "category": "門",
+      "name": "神獸門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0758"
+      ],
+      "description": "神獸門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0019",
+      "category": "門",
+      "name": "萬春門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0760"
+      ],
+      "description": "萬春門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0020",
+      "category": "宮殿",
+      "name": "太極殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0761"
+      ],
+      "description": "太極殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0021",
+      "category": "宮殿",
+      "name": "建始殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0763"
+      ],
+      "description": "建始殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0022",
+      "category": "宮殿",
+      "name": "明陽殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0764"
+      ],
+      "description": "明陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0023",
+      "category": "宮殿",
+      "name": "式乾殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0766"
+      ],
+      "description": "式乾殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0024",
+      "category": "宮殿",
+      "name": "暉章殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0767"
+      ],
+      "description": "暉章殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0025",
+      "category": "宮殿",
+      "name": "顯陽殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0768"
+      ],
+      "description": "顯陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0026",
+      "category": "宮殿",
+      "name": "含章殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0769"
+      ],
+      "description": "含章殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0027",
+      "category": "宮殿",
+      "name": "徽音殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0771"
+      ],
+      "description": "徽音殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0028",
+      "category": "宮殿",
+      "name": "崇賢殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0772"
+      ],
+      "description": "崇賢殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0029",
+      "category": "宮殿",
+      "name": "仁壽殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0773"
+      ],
+      "description": "仁壽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0030",
+      "category": "宮殿",
+      "name": "百福殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0775"
+      ],
+      "description": "百福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0031",
+      "category": "宮殿",
+      "name": "章華殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0776"
+      ],
+      "description": "章華殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0032",
+      "category": "宮殿",
+      "name": "嘉福殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0777"
+      ],
+      "description": "嘉福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0033",
+      "category": "宮殿",
+      "name": "宣光殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0778"
+      ],
+      "description": "宣光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0034",
+      "category": "宮殿",
+      "name": "修明殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0779"
+      ],
+      "description": "修明殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0035",
+      "category": "宮殿",
+      "name": "嘉樂殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0780"
+      ],
+      "description": "嘉樂殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0036",
+      "category": "宮殿",
+      "name": "芙蓉殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0781"
+      ],
+      "description": "芙蓉殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0037",
+      "category": "宮殿",
+      "name": "章陽殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0782"
+      ],
+      "description": "章陽殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0038",
+      "category": "宮殿",
+      "name": "百殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0783"
+      ],
+      "description": "百殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0039",
+      "category": "宮殿",
+      "name": "百子殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0784"
+      ],
+      "description": "〈又有百子殿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0040",
+      "category": "宮殿",
+      "name": "芳德殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0785"
+      ],
+      "description": "芳德殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0041",
+      "category": "宮殿",
+      "name": "清暑殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0786"
+      ],
+      "description": "清暑殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0042",
+      "category": "宮殿",
+      "name": "靈圃殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0787"
+      ],
+      "description": "靈圃殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0043",
+      "category": "宮殿",
+      "name": "承光殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0788"
+      ],
+      "description": "承光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0044",
+      "category": "宮殿",
+      "name": "永寧殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0789"
+      ],
+      "description": "永寧殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0045",
+      "category": "宮殿",
+      "name": "景福殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0790"
+      ],
+      "description": "景福殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0046",
+      "category": "宮殿",
+      "name": "廷休殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0791"
+      ],
+      "description": "廷休殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0047",
+      "category": "宮殿",
+      "name": "洞冥殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0793"
+      ],
+      "description": "洞冥殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0048",
+      "category": "宮殿",
+      "name": "安昌殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0794"
+      ],
+      "description": "安昌殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0049",
+      "category": "宮殿",
+      "name": "明光殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0795"
+      ],
+      "description": "明光殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0050",
+      "category": "宮殿",
+      "name": "萬年殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0796"
+      ],
+      "description": "萬年殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0051",
+      "category": "宮殿",
+      "name": "東堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0798"
+      ],
+      "description": "東堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0052",
+      "category": "宮殿",
+      "name": "西堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0799"
+      ],
+      "description": "西堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0053",
+      "category": "宮殿",
+      "name": "宣猷堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0800"
+      ],
+      "description": "宣猷堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0054",
+      "category": "宮殿",
+      "name": "堯母堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0801"
+      ],
+      "description": "堯母堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0055",
+      "category": "宮殿",
+      "name": "長壽堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0802"
+      ],
+      "description": "長壽堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0056",
+      "category": "宮殿",
+      "name": "則百堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0803"
+      ],
+      "description": "則百堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0057",
+      "category": "宮殿",
+      "name": "螽斯堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0804"
+      ],
+      "description": "螽斯堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0058",
+      "category": "宮殿",
+      "name": "休徽堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0805"
+      ],
+      "description": "休徽堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0059",
+      "category": "宮殿",
+      "name": "延祿堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0806"
+      ],
+      "description": "延祿堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0060",
+      "category": "宮殿",
+      "name": "承慶堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0807"
+      ],
+      "description": "承慶堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0061",
+      "category": "宮殿",
+      "name": "仁壽堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0808"
+      ],
+      "description": "仁壽堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0062",
+      "category": "宮殿",
+      "name": "綏福堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0809"
+      ],
+      "description": "綏福堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0063",
+      "category": "宮殿",
+      "name": "含芳堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0810"
+      ],
+      "description": "含芳堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0064",
+      "category": "宮殿",
+      "name": "樂昌堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0811"
+      ],
+      "description": "樂昌堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0065",
+      "category": "宮殿",
+      "name": "椒華堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0812"
+      ],
+      "description": "椒華堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0066",
+      "category": "宮殿",
+      "name": "芳香堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0813"
+      ],
+      "description": "芳香堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0067",
+      "category": "宮殿",
+      "name": "顯成堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0814"
+      ],
+      "description": "顯成堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0068",
+      "category": "宮殿",
+      "name": "承光堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0815"
+      ],
+      "description": "承光堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0069",
+      "category": "宮殿",
+      "name": "五福堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0816"
+      ],
+      "description": "五福堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0070",
+      "category": "宮殿",
+      "name": "嘉寧堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0817"
+      ],
+      "description": "嘉寧堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0071",
+      "category": "宮殿",
+      "name": "桃間堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0819"
+      ],
+      "description": "〈《洛陽記》曰：洛陽宮有桃間堂皇、杏間堂皇、撩間堂皇、竹間堂皇、李間堂皇、魚梁常皇、體泉堂皇、百戲堂皇、水磑堂皇、擇果堂皇。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0072",
+      "category": "宮殿",
+      "name": "金光閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0820"
+      ],
+      "description": "金光閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0073",
+      "category": "宮殿",
+      "name": "清陽閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0821"
+      ],
+      "description": "清陽閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0074",
+      "category": "宮殿",
+      "name": "朱明閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0822"
+      ],
+      "description": "朱明閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0075",
+      "category": "宮殿",
+      "name": "承休閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0823"
+      ],
+      "description": "承休閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0076",
+      "category": "宮殿",
+      "name": "安樂閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0824"
+      ],
+      "description": "安樂閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0077",
+      "category": "宮殿",
+      "name": "白藏閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0825"
+      ],
+      "description": "白藏閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0078",
+      "category": "宮殿",
+      "name": "顯仁閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0826"
+      ],
+      "description": "顯仁閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0079",
+      "category": "宮殿",
+      "name": "崇明閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0827"
+      ],
+      "description": "崇明閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0080",
+      "category": "宮殿",
+      "name": "章德閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0828"
+      ],
+      "description": "章德閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0081",
+      "category": "宮殿",
+      "name": "飛雲閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0829"
+      ],
+      "description": "飛雲閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0082",
+      "category": "宮殿",
+      "name": "安世閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0830"
+      ],
+      "description": "安世閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0083",
+      "category": "宮殿",
+      "name": "長安閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0831"
+      ],
+      "description": "長安閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0084",
+      "category": "宮殿",
+      "name": "文成閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0832"
+      ],
+      "description": "文成閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0085",
+      "category": "宮殿",
+      "name": "明慶閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0833"
+      ],
+      "description": "明慶閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0086",
+      "category": "宮殿",
+      "name": "徽音閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0839"
+      ],
+      "description": "徽音閣。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0087",
+      "category": "坊",
+      "name": "顯昌坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0846"
+      ],
+      "description": "顯昌坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0088",
+      "category": "坊",
+      "name": "修成坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0847"
+      ],
+      "description": "修成坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0089",
+      "category": "坊",
+      "name": "綏福坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0848"
+      ],
+      "description": "綏福坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0090",
+      "category": "坊",
+      "name": "廷祿坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0849"
+      ],
+      "description": "廷祿坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0091",
+      "category": "坊",
+      "name": "休徵坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0850"
+      ],
+      "description": "休徵坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0092",
+      "category": "坊",
+      "name": "承慶坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0851"
+      ],
+      "description": "承慶坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0093",
+      "category": "坊",
+      "name": "桂芬坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0852"
+      ],
+      "description": "桂芬坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0094",
+      "category": "坊",
+      "name": "椒房坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0853"
+      ],
+      "description": "椒房坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0095",
+      "category": "坊",
+      "name": "舒蘭坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0854"
+      ],
+      "description": "舒蘭坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0096",
+      "category": "坊",
+      "name": "藝文坊",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0855"
+      ],
+      "description": "藝文坊。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0097",
+      "category": "宮殿",
+      "name": "鳳凰樓",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0856"
+      ],
+      "description": "鳳凰樓。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0098",
+      "category": "宮殿",
+      "name": "伺星樓",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0857"
+      ],
+      "description": "伺星樓。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0099",
+      "category": "宮殿",
+      "name": "弘訓宮",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0859"
+      ],
+      "description": "弘訓宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0100",
+      "category": "寺観",
+      "name": "商觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0861"
+      ],
+      "description": "臨商觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0101",
+      "category": "寺観",
+      "name": "陵雲觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0863"
+      ],
+      "description": "陵雲觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0102",
+      "category": "寺観",
+      "name": "宣曲觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0864"
+      ],
+      "description": "宣曲觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0103",
+      "category": "寺観",
+      "name": "廣望觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0865"
+      ],
+      "description": "廣望觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0104",
+      "category": "寺観",
+      "name": "閬風觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0866"
+      ],
+      "description": "閬風觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0105",
+      "category": "寺観",
+      "name": "萬世觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0867"
+      ],
+      "description": "萬世觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0106",
+      "category": "寺観",
+      "name": "修齡觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0868"
+      ],
+      "description": "修齡觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0107",
+      "category": "寺観",
+      "name": "總章觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0869"
+      ],
+      "description": "總章觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0108",
+      "category": "宮殿",
+      "name": "儀鳳樓",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0870"
+      ],
+      "description": "〈觀內有儀鳳樓。觀之南別有翔鳳樓。又有慶雲樓。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0109",
+      "category": "宮殿",
+      "name": "慶雲樓",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0870"
+      ],
+      "description": "〈觀內有儀鳳樓。觀之南別有翔鳳樓。又有慶雲樓。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0110",
+      "category": "宮殿",
+      "name": "翔鳳樓",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0870"
+      ],
+      "description": "〈觀內有儀鳳樓。觀之南別有翔鳳樓。又有慶雲樓。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0111",
+      "category": "寺観",
+      "name": "聽訟觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0871"
+      ],
+      "description": "聽訟觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0112",
+      "category": "寺観",
+      "name": "玄覽觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0873"
+      ],
+      "description": "玄覽觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0113",
+      "category": "寺観",
+      "name": "東氾觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0875"
+      ],
+      "description": "東氾觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0114",
+      "category": "寺観",
+      "name": "清覽觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0876"
+      ],
+      "description": "清覽觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0115",
+      "category": "寺観",
+      "name": "高平觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0877"
+      ],
+      "description": "高平觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0116",
+      "category": "寺観",
+      "name": "見親觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0879"
+      ],
+      "description": "見親觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0117",
+      "category": "寺観",
+      "name": "高樂觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0881"
+      ],
+      "description": "高樂觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0118",
+      "category": "寺観",
+      "name": "萬年觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0882"
+      ],
+      "description": "萬年觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0119",
+      "category": "寺観",
+      "name": "射雉觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0884"
+      ],
+      "description": "射雉觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0120",
+      "category": "宮殿",
+      "name": "鬥雞臺",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0886"
+      ],
+      "description": "鬥雞臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0121",
+      "category": "宮殿",
+      "name": "崇文臺",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0888"
+      ],
+      "description": "崇文臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0122",
+      "category": "宮殿",
+      "name": "陵雲臺",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0889"
+      ],
+      "description": "陵雲臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0123",
+      "category": "宮殿",
+      "name": "明光殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0890"
+      ],
+      "description": "〈《述征記》曰：臺有明光殿西，高八丈，累埤作道，通至臺上。登臺迥眺，究觀洛邑，暨南望少室，亦山嶽之秀極也。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0124",
+      "category": "池園",
+      "name": "春王園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0893"
+      ],
+      "description": "春王園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0125",
+      "category": "池園",
+      "name": "春王園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0894"
+      ],
+      "description": "〈陸士衡《詩》曰：逍遙春王圃。李善曰：《晉宮閣名》：洛陽宮有春王園。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0126",
+      "category": "池園",
+      "name": "瓊圃園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0895"
+      ],
+      "description": "瓊圃園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0127",
+      "category": "池園",
+      "name": "雲芝園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0896"
+      ],
+      "description": "雲芝園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0128",
+      "category": "池園",
+      "name": "石祠園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0897"
+      ],
+      "description": "石祠園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0129",
+      "category": "宮殿",
+      "name": "太子宮",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0900"
+      ],
+      "description": "太子宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0130",
+      "category": "門",
+      "name": "承華門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0901"
+      ],
+      "description": "〈陸機《洛陽記》曰：太子宮在大宮東，簿室門外，中有承華門。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0131",
+      "category": "門",
+      "name": "承華門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0902"
+      ],
+      "description": "承華門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0132",
+      "category": "宮殿",
+      "name": "崇政殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0904"
+      ],
+      "description": "崇政殿。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0133",
+      "category": "宮殿",
+      "name": "崇政殿",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0905"
+      ],
+      "description": "〈晉太子宮有崇政殿。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0134",
+      "category": "宮殿",
+      "name": "右太子宮",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0906"
+      ],
+      "description": "右太子宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0135",
+      "category": "門",
+      "name": "千秋門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0907"
+      ],
+      "description": "千秋門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0136",
+      "category": "門",
+      "name": "平君門",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0909"
+      ],
+      "description": "平君門。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0137",
+      "category": "寺観",
+      "name": "宣武觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0911"
+      ],
+      "description": "宣武觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0138",
+      "category": "寺観",
+      "name": "璽觀",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0913"
+      ],
+      "description": "璽觀。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0139",
+      "category": "宮殿",
+      "name": "鬥雞臺",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0915"
+      ],
+      "description": "鬥雞臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0140",
+      "category": "宮殿",
+      "name": "射雉臺",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0917"
+      ],
+      "description": "射雉臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0141",
+      "category": "宮殿",
+      "name": "永寧宮",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0919"
+      ],
+      "description": "永寧宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0142",
+      "category": "宮殿",
+      "name": "連閣",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0920"
+      ],
+      "description": "〈《洛陽宮殿簿》曰：有連閣二百八十六。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0143",
+      "category": "宮殿",
+      "name": "旋華宮",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0921"
+      ],
+      "description": "旋華宮。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0144",
+      "category": "池園",
+      "name": "華林園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0923"
+      ],
+      "description": "華林園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0145",
+      "category": "宮殿",
+      "name": "一堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0924"
+      ],
+      "description": "〈內有崇光、華光、疏圃、華德、九華五殿：繁昌、建康、頭昌、延祚、壽安、千祿六館。園內更有百果園，果別作一林，林各有一堂，如桃間堂、杏間堂之類。有古玉井，悉以瑉玉為之。園內有方壺、蓬萊山、曲池。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0146",
+      "category": "池園",
+      "name": "百果園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0924"
+      ],
+      "description": "〈內有崇光、華光、疏圃、華德、九華五殿：繁昌、建康、頭昌、延祚、壽安、千祿六館。園內更有百果園，果別作一林，林各有一堂，如桃間堂、杏間堂之類。有古玉井，悉以瑉玉為之。園內有方壺、蓬萊山、曲池。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0147",
+      "category": "池園",
+      "name": "平樂苑",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0925"
+      ],
+      "description": "平樂苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0148",
+      "category": "池園",
+      "name": "鹿子苑",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0926"
+      ],
+      "description": "鹿子苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0149",
+      "category": "池園",
+      "name": "桑梓苑",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0928"
+      ],
+      "description": "桑梓苑。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0150",
+      "category": "池園",
+      "name": "玄圃園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0930"
+      ],
+      "description": "玄圃園。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0151",
+      "category": "宮殿",
+      "name": "宣猷堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0931"
+      ],
+      "description": "〈楊佺期《洛陽記》曰：東宮之北曰玄圃園。內有宣猷堂。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0152",
+      "category": "池園",
+      "name": "玄圃園",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0931"
+      ],
+      "description": "〈楊佺期《洛陽記》曰：東宮之北曰玄圃園。內有宣猷堂。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0153",
+      "category": "池園",
+      "name": "舍利池",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0932"
+      ],
+      "description": "舍利池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0154",
+      "category": "池園",
+      "name": "都亭池",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0933"
+      ],
+      "description": "都亭池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0155",
+      "category": "池園",
+      "name": "靈芝池",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0934"
+      ],
+      "description": "靈芝池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0156",
+      "category": "池園",
+      "name": "潛靈池",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0935"
+      ],
+      "description": "潛靈池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0157",
+      "category": "池園",
+      "name": "綠池",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0936"
+      ],
+      "description": "綠池。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0158",
+      "category": "宮殿",
+      "name": "靈臺",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0937"
+      ],
+      "description": "靈臺。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0159",
+      "category": "宮殿",
+      "name": "明堂",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0938"
+      ],
+      "description": "明堂。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0160",
+      "category": "邸宅官署",
+      "name": "國學",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0940"
+      ],
+      "description": "國學。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0161",
+      "category": "邸宅官署",
+      "name": "太學",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0941"
+      ],
+      "description": "太學。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0162",
+      "category": "橋渠",
+      "name": "石橋",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0946"
+      ],
+      "description": "〈《間居賦》曰：陪京泝伊，面郊後市。陸機《洛陽記》曰：洛陽凡三市：大市名曰金市，在臨商觀之西；馬市在大城之東；洛陽縣市在大城南。然此市，洛陽縣也。一說三市謂平樂市、金市、馬市也。全市在淩雲臺西北，對洛陽壘；馬市在大城東，前有石橋，悉用大石，下員以通水，可過大舫。《洛陽故宮名》曰：…",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0163",
+      "category": "邸宅官署",
+      "name": "太倉",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0951"
+      ],
+      "description": "太倉。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0164",
+      "category": "邸宅官署",
+      "name": "常滿倉",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0953"
+      ],
+      "description": "常滿倉。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0165",
+      "category": "坊",
+      "name": "永安里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0955"
+      ],
+      "description": "永安里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0166",
+      "category": "坊",
+      "name": "汶陽里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0957"
+      ],
+      "description": "汶陽里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0167",
+      "category": "坊",
+      "name": "延嘉里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0959"
+      ],
+      "description": "延嘉里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0168",
+      "category": "坊",
+      "name": "德宮里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0961"
+      ],
+      "description": "德宮里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0169",
+      "category": "坊",
+      "name": "宜春里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0963"
+      ],
+      "description": "宜春里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0170",
+      "category": "坊",
+      "name": "白社里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0965"
+      ],
+      "description": "白社里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0171",
+      "category": "坊",
+      "name": "步廣里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0967"
+      ],
+      "description": "步廣里。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0172",
+      "category": "坊",
+      "name": "履道里",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 今・晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0972"
+      ],
+      "description": "〈《晉宮閣名》曰：洛陽宮有顯昌坊，綏福坊，延祿坊，休徵坊，承慶坊，福昌坊，壽成坊。宣光坊，安樂坊，舍利坊，益壽坊，永壽坊，城祚坊，陽遂坊，桂芬坊，椒房坊，舒蘭坊，藝文坊，恭職坊，繁昌坊，吉陽坊，肅成坊。按，唐坊名通謂之里。如白樂天居履道坊，亦曰履道里。今有坊，又有里，未詳。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0173",
+      "category": "坊",
+      "name": "顯昌坊",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 今・晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0972"
+      ],
+      "description": "〈《晉宮閣名》曰：洛陽宮有顯昌坊，綏福坊，延祿坊，休徵坊，承慶坊，福昌坊，壽成坊。宣光坊，安樂坊，舍利坊，益壽坊，永壽坊，城祚坊，陽遂坊，桂芬坊，椒房坊，舒蘭坊，藝文坊，恭職坊，繁昌坊，吉陽坊，肅成坊。按，唐坊名通謂之里。如白樂天居履道坊，亦曰履道里。今有坊，又有里，未詳。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0174",
+      "category": "宮殿",
+      "name": "都亭",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0973"
+      ],
+      "description": "城內都亭。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0175",
+      "category": "橋渠",
+      "name": "金溝",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0975"
+      ],
+      "description": "金溝。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0176",
+      "category": "邸宅官署",
+      "name": "賈充宅",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0977"
+      ],
+      "description": "賈充宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0177",
+      "category": "邸宅官署",
+      "name": "石崇宅",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0979"
+      ],
+      "description": "石崇宅。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0178",
+      "category": "宮殿",
+      "name": "綠珠樓",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0980"
+      ],
+      "description": "〈在翟泉側，有綠珠樓。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0179",
+      "category": "邸宅官署",
+      "name": "水衡署",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0981"
+      ],
+      "description": "水衡署。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0180",
+      "category": "橋渠",
+      "name": "南浮橋",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0985"
+      ],
+      "description": "南浮橋。",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0181",
+      "category": "坊",
+      "name": "石橋以跨七里",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0988"
+      ],
+      "description": "〈在馬市東，與鹿苑相接。澗有石梁，即旅人橋也。《洛陽記》曰：城東有石橋以跨七里澗。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "H05-0182",
+      "category": "門",
+      "name": "飛兔門",
+      "era": "晉",
+      "era_tags": [
+        "晉",
+        "宋"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代／明記: 今・晉",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0990"
+      ],
+      "description": "〈按，《洛陽宮殿簿》及《古宮名》有飛兔門，廣德門，明理門，望鍾門，神仙門，萬春門；昌福堂，徽音堂，嘉德堂，魚梁堂皇，體泉堂皇，百戲堂皇，九華堂皇，虛德堂，修成堂；望母涼室，清暑涼室，含章鞠室，靈芝鞠室。又戴延之《西征記》有鬱金屋。皆不分魏、晉之間。今附見之。〉",
+      "confidence": "中",
+      "note": ""
+    },
+    {
+      "id": "HP-0188",
+      "category": "人物",
+      "name": "城中潘嶽",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0944"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈陸機《洛陽記》曰：五營校尉，前、後、左、右將軍府，皆在城中潘嶽宅之西。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0189",
+      "category": "人物",
+      "name": "宣帝",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0956"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈宣帝宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0190",
+      "category": "人物",
+      "name": "趙王倫",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0958"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈趙王倫宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0191",
+      "category": "人物",
+      "name": "夏侯湛",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0960"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈夏侯湛宅。嘉，一作喜。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0192",
+      "category": "人物",
+      "name": "潘嶽",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0962"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 〈潘嶽宅。〉",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0193",
+      "category": "人物",
+      "name": "賈充",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0977"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 賈充宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    },
+    {
+      "id": "HP-0194",
+      "category": "人物",
+      "name": "石崇",
+      "era": "晉",
+      "era_tags": [
+        "晉"
+      ],
+      "era_basis": "部「晉城闕古跡」の主時代",
+      "section": "晉城闕古跡",
+      "line_ids": [
+        "L0979"
+      ],
+      "description": "宅・廟・碑等の記載からの推定抽出: 石崇宅。",
+      "confidence": "低",
+      "note": "要確認: 人名の推定抽出（宅主・碑主等）。同一人物の異表記・別人の可能性あり。"
+    }
+  ]
+}

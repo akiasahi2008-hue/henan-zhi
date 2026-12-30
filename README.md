@@ -7,12 +7,13 @@
 - リポジトリ: https://github.com/akiasahi2008-hue/henan-zhi
 - 運用: `AGENTS.md`（役割・絶対ルール）、`DESIGN.md`（設計）、`TASKS.md`（工程）
 
-## 現在の状態（Phase 0）
+## 現在の状態（Phase 0 / Phase 1）
 
-- **Phase 0 実施済み・commit/push 済み**（Issue #2 指示による。ハッシュは Issue #2 コメント参照）。FTPアップロードなし。
+- **Phase 0 実施済み・commit/push 済み**（`cfc35df48aecf666e1042230b4c90a66f9502eb8`）。詳細は `PHASE0_REPORT.md`。
+- **Phase 1（行分割・全訳・抽出・GIS対応表）実施済み・commit/push 済み**（Issue #3 指示による。ハッシュは Issue #3 コメント参照）。詳細は `PHASE1_REPORT.md`。
 - 初回push済み: `589444acfc86891c7d1c9e1b50a05d5f4ae44afb`（`AGENTS.md` / `DESIGN.md` / `TASKS.md` の3ファイルのみ、`main`）。
-- 底本は**未確定**。候補比較と暫定候補（Wikisource）の整形原文・数値根拠を `PHASE0_REPORT.md` にまとめた。詳細は `PHASE0_REPORT.md`、利用条件は `原文/利用条件記録.md`、要確認は `原文/校注_要確認.md`。
-- Phase 1（行分割・全訳・抽出）には進んでいない。
+- 底本は**未確定**。候補比較と暫定候補（Wikisource revid 2631972）の整形原文・数値根拠を `PHASE0_REPORT.md` にまとめた。利用条件は `原文/利用条件記録.md`、要確認は `原文/校注_要確認.md`。
+- Phase 2（和訳・解説ページ実装）の成果物はローカル未commit・未push、FTP dry-runのみ。
 
 ## 重要な注記
 
