@@ -167,8 +167,9 @@ def main():
         return r.returncode, r.stdout.strip(), r.stderr.strip()
     rc, log, _ = git("log", "--reverse", "--format=%H")
     commits = [x for x in log.split("\n") if x]
-    check("git_phase0_commits_2_or_3", len(commits) in (2, 3), commits)
+    check("git_phase0_phase1_history", len(commits) >= 3, commits)
     check("git_phase0_hash", len(commits) >= 2 and commits[1] == "cfc35df48aecf666e1042230b4c90a66f9502eb8", commits[1] if len(commits) > 1 else "")
+    check("git_phase1_hash", len(commits) >= 3 and commits[2] == "b1020d19963e2012384a876d8e01a96cae48ceb4", commits[2] if len(commits) > 2 else "")
     rc, status, _ = git("status", "--porcelain")
     tracked_changed = [l for l in status.split("\n") if l and not l.startswith("??")]
     check("git_tracked_clean", not tracked_changed, tracked_changed[:10])

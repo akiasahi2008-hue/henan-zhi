@@ -153,7 +153,7 @@ def main():
     rc, log, _ = git("log", "--reverse", "--format=%H")
     commits = [x for x in log.split("\n") if x]
     check("git_has_commit", len(commits) >= 1, str(commits))
-    check("git_commits_at_most_3", len(commits) <= 3, f"commits={len(commits)}")
+    check("git_has_phase0_history", len(commits) >= 2, f"commits={len(commits)}")
     if commits:
         rc, files, _ = git("show", "--pretty=", "--name-only", commits[0])
         fset = sorted(x for x in files.split("\n") if x)
