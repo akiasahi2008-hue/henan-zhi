@@ -1,0 +1,30 @@
+{
+  "candidate": "候補C ctext Wiki《河南志》（藕香零拾本）",
+  "resources": [
+    {
+      "res": "310117",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=310117",
+      "urn": "ctp:wb310117",
+      "note": "字符識別・底本画像リンク済みの整理版。目次は序・元河南志卷一〜卷四の5篇。"
+    },
+    {
+      "res": "611867",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=611867",
+      "urn": "ctp:wb611867",
+      "note": "同一底本のOCR自動版（誤字多し）。阮圖訂誤を含む。"
+    }
+  ],
+  "base_edition_displayed": "《藕香零拾》本",
+  "author_displayed": "佚名（元）",
+  "scan_links": [
+    "https://ctext.org/library.pl?if=gb&res=78079",
+    "https://ctext.org/library.pl?if=gb&res=78081"
+  ],
+  "fetched_at_utc": "2026-12-30",
+  "text_characteristics": [
+    "繁体字。4巻構成（序・巻一〜四）。",
+    "310117は底本画像と文字がリンクされ、611867より誤字が少ないとされる。",
+    "ctextは「大量のページの自動ダウンロード」を禁止しているため、Phase 0では案内ページのみ確認し、本文の一括取得は行っていない。"
+  ],
+  "license_note": "底本（藕香零拾本）は公有領域だが、ctextサイトの表示・データにはサイト利用条件（無断の大量自動取得禁止等）がある。参照・対校用の候補として記録し、公開ページでの利用は要確認。"
+}

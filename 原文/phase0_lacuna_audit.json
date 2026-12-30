@@ -1,0 +1,885 @@
+{
+  "source": {
+    "candidate": "候補A Wikisource",
+    "page_url": "https://zh.wikisource.org/wiki/河南志",
+    "revid": 2631972,
+    "rev_timestamp": "2025-12-14T13:11:38Z",
+    "raw_sha256": "a89cbc6762e480b5bd7f934b00576a90b3ded612c137082b915d9541eb71a266"
+  },
+  "rules": {
+    "confirmed_deficit": "□ 全件 + 口 のうち通常語・要確認以外",
+    "ordinary_kou_patterns": [
+      "百餘口",
+      "石瀉口",
+      "洛口",
+      "瀉口磑坊",
+      "缺口(?=口在□)"
+    ],
+    "uncertain_kou_patterns": [
+      "以繢玉石為口",
+      "院口西南開三門",
+      "寫口渠"
+    ]
+  },
+  "summary": {
+    "box_marker_count": 24,
+    "kou_char_count": 186,
+    "deficit_box": 24,
+    "deficit_kou": 178,
+    "deficit_total_confirmed": 202,
+    "ordinary_kou": 5,
+    "uncertain_kou": 3,
+    "spans_total": 71
+  },
+  "spans": [
+    {
+      "index": 22651,
+      "marker": "口",
+      "length": 1,
+      "classification": "要確認",
+      "kinds": [
+        "uncertain"
+      ],
+      "context": "古井，悉瑉玉為之，以繢玉石為口，工作精密，猶不變古，璨焉如"
+    },
+    {
+      "index": 32081,
+      "marker": "口",
+      "length": 1,
+      "classification": "通常語",
+      "kinds": [
+        "ordinary"
+      ],
+      "context": "室，陳諸寶器、金瓶、銀甕百餘口，他物稱是。酒器有水晶缽、馬"
+    },
+    {
+      "index": 34254,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": " 寶城門內有儀鸞殿。 〈大業□年，有二鸞鳥降寶城內，因造殿"
+    },
+    {
+      "index": 34551,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": " 一柱觀。 〈在琉璃亭南。〉□房八院。〈朝采、含香、蘭若、"
+    },
+    {
+      "index": 34824,
+      "marker": "口",
+      "length": 1,
+      "classification": "通常語",
+      "kinds": [
+        "ordinary"
+      ],
+      "context": "西，有右侯衛府。渠西南有石瀉口，東西長三百步，闊五十餘尺，"
+    },
+    {
+      "index": 34925,
+      "marker": "□□",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna",
+        "box_lacuna"
+      ],
+      "context": "則天門橫街，直西七百步。〉 □□當則天門外第一街之南，第二橫"
+    },
+    {
+      "index": 35900,
+      "marker": "口",
+      "length": 1,
+      "classification": "要確認",
+      "kinds": [
+        "uncertain"
+      ],
+      "context": "皇之麗，階庭並植名花奇樹。院口西南開三門，門並臨龍鱗渠。渠"
+    },
+    {
+      "index": 36223,
+      "marker": "口口",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "古穀城也。〉 淩波宮。 〈在口口門西。口口二里。宮內有含景殿"
+    },
+    {
+      "index": 36228,
+      "marker": "口口",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "〉 淩波宮。 〈在口口門西。口口二里。宮內有含景殿及射堂，樓"
+    },
+    {
+      "index": 36655,
+      "marker": "口",
+      "length": 1,
+      "classification": "通常語",
+      "kinds": [
+        "ordinary"
+      ],
+      "context": "處，名千步、陂渚兩磧。東至洛口，通大船入通遠市。〉 永濟渠"
+    },
+    {
+      "index": 36672,
+      "marker": "口口",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "大船入通遠市。〉 永濟渠。〈口口北口口至永濟渠。〉 大通城。"
+    },
+    {
+      "index": 36675,
+      "marker": "口口",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "通遠市。〉 永濟渠。〈口口北口口至永濟渠。〉 大通城。 〈王"
+    },
+    {
+      "index": 38444,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": "在臨波閣北池之北。此院雕飾最□，煬帝寢御焉。〉 仙居院。 "
+    },
+    {
+      "index": 39098,
+      "marker": "□□□□",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna",
+        "box_lacuna",
+        "box_lacuna",
+        "box_lacuna"
+      ],
+      "context": "南曰洛城南門，其內曰洛城殿。□□□□殿。〈洛城南門之西，有麗景門"
+    },
+    {
+      "index": 39501,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "星躔門。〈門外有政事院。宮南口口口內。〉 提象門內曰觀風門，南"
+    },
+    {
+      "index": 39850,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "，又西曰壽昌門，北曰玄武門。口口口東曰飛龍廄、上清觀。〈在宮西"
+    },
+    {
+      "index": 39885,
+      "marker": "口口口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "道士所處。〉 金華門。 〈乾口口口口，口儀於口口口口金華門外仗下"
+    },
+    {
+      "index": 39890,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "〉 金華門。 〈乾口口口口，口儀於口口口口金華門外仗下獲信"
+    },
+    {
+      "index": 39893,
+      "marker": "口口口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "華門。 〈乾口口口口，口儀於口口口口金華門外仗下獲信寶，武后居之"
+    },
+    {
+      "index": 41019,
+      "marker": "口",
+      "length": 1,
+      "classification": "通常語",
+      "kinds": [
+        "ordinary"
+      ],
+      "context": "。門內道西舊有良醞署，後為瀉口磑坊。〉 賓耀門內道北有詹事"
+    },
+    {
+      "index": 42381,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "碧亭。〉 右東都苑。〈按朱梁口口口口口口廢明宗長興口口口口口新園，名"
+    },
+    {
+      "index": 42392,
+      "marker": "口口口口口",
+      "length": 5,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "按朱梁口口口口口口廢明宗長興口口口口口新園，名永芳園，新殿名和慶殿"
+    },
+    {
+      "index": 43649,
+      "marker": "口",
+      "length": 1,
+      "classification": "要確認",
+      "kinds": [
+        "uncertain"
+      ],
+      "context": "南流入漕渠。〉 又坊西街，寫口渠。 〈從宣仁門南，歧分泄城"
+    },
+    {
+      "index": 43713,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": "渠。西有司農官磑。〉 道政坊□千金竭。 〈事具河南縣中。〉"
+    },
+    {
+      "index": 43836,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "按：宋以河南為別都。宮室皆因口口口，或增葺，而非創造。今先序五"
+    },
+    {
+      "index": 44132,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "左、右永泰門。〈隋之東、西華口口口左、右廷福、口口口口〉 殿曰"
+    },
+    {
+      "index": 44141,
+      "marker": "口口口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "之東、西華口口口左、右廷福、口口口口〉 殿曰太極殿。 〈隋之乾陽"
+    },
+    {
+      "index": 44167,
+      "marker": "口口口口口口口",
+      "length": 7,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": " 〈隋之乾陽，唐之乾元。明堂口口口口口口口三年改朔元殿。後唐同光□年，"
+    },
+    {
+      "index": 44185,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": "口口口三年改朔元殿。後唐同光□年，口口口口口口福七年，避高"
+    },
+    {
+      "index": 44188,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "三年改朔元殿。後唐同光□年，口口口口口口福七年，避高祖諱改宣德殿，後"
+    },
+    {
+      "index": 44528,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "〉 次曰垂拱殿， 〈按唐天祐口後口口口口口□傳是此殿。太平"
+    },
+    {
+      "index": 44530,
+      "marker": "口口口口口□",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "box_lacuna"
+      ],
+      "context": "次曰垂拱殿， 〈按唐天祐口後口口口口口□傳是此殿。太平興國口口口口垂"
+    },
+    {
+      "index": 44545,
+      "marker": "口口口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "口口口口□傳是此殿。太平興國口口口口垂拱。〉 殿後通天門。〈後有"
+    },
+    {
+      "index": 44578,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "廊。〉 興教門內曰左安禮門，口口口門。東偏左藏庫。其西北鑾和門"
+    },
+    {
+      "index": 44740,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "東偏斑院。〈在雜納庫北。〉 口偏口坊口光政門內北中書。 〈"
+    },
+    {
+      "index": 44742,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "斑院。〈在雜納庫北。〉 口偏口坊口光政門內北中書。 〈在應"
+    },
+    {
+      "index": 44744,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "。〈在雜納庫北。〉 口偏口坊口光政門內北中書。 〈在應天門"
+    },
+    {
+      "index": 44773,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "東。〉 中書西，右安禮門。〈口庫之景運門。然稍在西，不對光"
+    },
+    {
+      "index": 44820,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "，後唐同光建左、右永福門，在口口口南。疑興善門是。〉 門西北，"
+    },
+    {
+      "index": 44978,
+      "marker": "口口口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "院。蒼龍門之正西，有東隔門。口口口口膺福門。〈唐曰含章門，天祐二"
+    },
+    {
+      "index": 45009,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "二年改。〉 次西接通天門之柱口口口口口口東有西隔門，次東曰千秋門。 "
+    },
+    {
+      "index": 45311,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "崇動殿，後唐同光二年改。中興口口口口口口寢殿並門名。晉天福二年又改今"
+    },
+    {
+      "index": 45333,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "並門名。晉天福二年又改今名。口口口口口口也。即後唐之絳霄殿。太平興國"
+    },
+    {
+      "index": 45529,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "像、經藏、金鑷、道場什器局之口。〉 其次壽昌殿， 〈口殿口"
+    },
+    {
+      "index": 45541,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "局之口。〉 其次壽昌殿， 〈口殿口梁之口口口。太平興國三年"
+    },
+    {
+      "index": 45543,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "口。〉 其次壽昌殿， 〈口殿口梁之口口口。太平興國三年，改"
+    },
+    {
+      "index": 45546,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": " 其次壽昌殿， 〈口殿口梁之口口口。太平興國三年，改金鑾第二殿"
+    },
+    {
+      "index": 45833,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "北對拱宸門。已見上。〉 門南口口口口口口門。門西有隔門。門內面南有講"
+    },
+    {
+      "index": 45860,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "。門內面南有講武殿。 〈與武口殿相對。按，唐天祐中，口文思"
+    },
+    {
+      "index": 45872,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "與武口殿相對。按，唐天祐中，口文思球場。粱開平三年，以行從"
+    },
+    {
+      "index": 46185,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "九曲池。梁太祖沈殺九王之處。口口口口口口傾側，墮於池中，宮女侍官持扶"
+    },
+    {
+      "index": 46208,
+      "marker": "口口口口口口口",
+      "length": 7,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "墮於池中，宮女侍官持扶登岸，口口口口口口口也。〉 其南有內園門。 〈在"
+    },
+    {
+      "index": 46247,
+      "marker": "□□口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna",
+        "box_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "之西。〉 東宮在蒼龍門， 〈□□口口銀□□口門相對後門在東池門之"
+    },
+    {
+      "index": 46252,
+      "marker": "□□口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna",
+        "box_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "東宮在蒼龍門， 〈□□口口銀□□口門相對後門在東池門之內。按，"
+    },
+    {
+      "index": 46403,
+      "marker": "口口",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "。 〈在拱宸殿內。〉 今宮室口口九百九十餘區云。 〈按，唐留"
+    },
+    {
+      "index": 46430,
+      "marker": "口口口口",
+      "length": 4,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "，唐留守府，在大內廣運門內。口口口口殿，天祐三年改延喜門為宣化門"
+    },
+    {
+      "index": 46501,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "殿。天祐中，又有積善宮、安福口。口唐同光二年改應順門為永曜"
+    },
+    {
+      "index": 46503,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "天祐中，又有積善宮、安福口。口唐同光二年改應順門為永曜門，"
+    },
+    {
+      "index": 46546,
+      "marker": "口口",
+      "length": 2,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "門，鳳鳴門為韶和門，萬春門為口口門。莊宗母貞簡曹太后居長壽宮"
+    },
+    {
+      "index": 46746,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "門。〈西對宮城之蒼龍門。〉 口口口口口口金耀門。 〈東對賓耀門，疑即"
+    },
+    {
+      "index": 47072,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "武神祠 〈景德三年知河南府邊口言：宮苑有玄武神，京邑人人崇"
+    },
+    {
+      "index": 47126,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "於彼。從之。〉 右皇城。〈按口口口口口口園口口口口□口四年，朝陵入洛"
+    },
+    {
+      "index": 47133,
+      "marker": "口口口口□口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "box_lacuna",
+        "kou_lacuna"
+      ],
+      "context": " 右皇城。〈按口口口口口口園口口口口□口四年，朝陵入洛，因臨幸，而謁"
+    },
+    {
+      "index": 47470,
+      "marker": "口口口口□□□□□",
+      "length": 9,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "box_lacuna",
+        "box_lacuna",
+        "box_lacuna",
+        "box_lacuna",
+        "box_lacuna"
+      ],
+      "context": "之。〉 東面一門，曰宣仁門。口口口口□□□□□福門。〈今為陽監前門。〉 北"
+    },
+    {
+      "index": 47506,
+      "marker": "口",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna"
+      ],
+      "context": "北面一門，曰含嘉門。〈今不復口門構，但城牆缺口口在□。〉 "
+    },
+    {
+      "index": 47514,
+      "marker": "口口",
+      "length": 2,
+      "classification": "混在（通常語＋欠字）",
+      "kinds": [
+        "ordinary",
+        "kou_lacuna"
+      ],
+      "context": "門。〈今不復口門構，但城牆缺口口在□。〉 城內有洛陽監。 金"
+    },
+    {
+      "index": 47517,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": "今不復口門構，但城牆缺口口在□。〉 城內有洛陽監。 金初仍"
+    },
+    {
+      "index": 47745,
+      "marker": "□",
+      "length": 1,
+      "classification": "欠字",
+      "kinds": [
+        "box_lacuna"
+      ],
+      "context": "如舊制。但故皇城內暨水南，種□民田。城內止十四坊。東城：〈"
+    },
+    {
+      "index": 47784,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "坊、進賢訪。〉 西城： 〈宣口口口口口口通口口口口口口恩政坊、銅駝坊"
+    },
+    {
+      "index": 47791,
+      "marker": "口口口口口口",
+      "length": 6,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": " 西城： 〈宣口口口口口口通口口口口口口恩政坊、銅駝坊、豐樂坊。〉 "
+    },
+    {
+      "index": 47835,
+      "marker": "口口口",
+      "length": 3,
+      "classification": "欠字",
+      "kinds": [
+        "kou_lacuna",
+        "kou_lacuna",
+        "kou_lacuna"
+      ],
+      "context": "坊、津陽坊。〉 然居人稀少，口口口舊。〈下闕。〉"
+    }
+  ]
+}

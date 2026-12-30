@@ -1,0 +1,145 @@
+{
+  "source": {
+    "candidate": "候補A Wikisource",
+    "page_url": "https://zh.wikisource.org/wiki/河南志",
+    "revid": 2631972,
+    "rev_timestamp": "2025-12-14T13:11:38Z",
+    "raw_file": "河南志_rev2631972.wikitext.txt",
+    "raw_sha256": "a89cbc6762e480b5bd7f934b00576a90b3ded612c137082b915d9541eb71a266"
+  },
+  "format_rules": {
+    "heading_level2": "# ",
+    "heading_level3": "## ",
+    "note": "〈…〉 は {{*|…}} 割り注。入れ子の割り注は 〈〈…〉〉 と二重になる。",
+    "cbox": "【…】 は {{CBox|…}} 坊名枠。",
+    "yl": "{{YL|…}} は表示文字のみ（括弧なし）。",
+    "conversion_protection": "-{…}- は内側の文字のみ。",
+    "indented_lines": "wikitext の行頭 ':'（右…の小結）は ':' を除去して段落として保持。",
+    "no_character_replacement": "原文文字の置換・補訂は行わない。"
+  },
+  "counts": {
+    "notes_markers": 899,
+    "notes_nested": 4,
+    "cbox": 121,
+    "yl": 273
+  },
+  "markup_anomalies": [
+    {
+      "line_no": 1873,
+      "kind": "unclosed_note_template",
+      "detail": "{{*| の閉じ }} が行内に無いため、行末で閉じた（文字は保持）。",
+      "source_line": "本名顯福，避中宗名改。內有中書省。省西史館，省北命婦院。院北修書院，本太平公主內宅。史館南內醫局。北尚食廚。東曰光範門。"
+    },
+    {
+      "line_no": 1891,
+      "kind": "stray_closing_braces",
+      "detail": "対応する {{ が無い }} を除去した（文字は保持）。",
+      "source_line": "文思殿。在舊東華門之東北。}}"
+    },
+    {
+      "line_no": 1897,
+      "kind": "stray_closing_braces",
+      "detail": "対応する {{ が無い }} を除去した（文字は保持）。",
+      "source_line": "飛香院。在莊敬殿之北。}}"
+    },
+    {
+      "line_no": 2089,
+      "kind": "stray_closing_braces",
+      "detail": "対応する {{ が無い }} を除去した（文字は保持）。",
+      "source_line": "西朝堂之南，第三橫街之北，後}}"
+    },
+    {
+      "line_no": 2161,
+      "kind": "unclosed_note_template",
+      "detail": "{{*| の閉じ }} が行内に無いため、行末で閉じた（文字は保持）。",
+      "source_line": "{{YL|顯慶五年}}，命田仁汪、徐感造八闕涼宮。冷泉宮，{{*|隋造。有泉極冷，因以為名。}}"
+    }
+  ],
+  "sections_main": [
+    {
+      "title": "京城門坊街隅古跡",
+      "paragraphs": 191,
+      "subheadings": []
+    },
+    {
+      "title": "周城古跡",
+      "paragraphs": 16,
+      "subheadings": []
+    },
+    {
+      "title": "後漢城闕古跡",
+      "paragraphs": 157,
+      "subheadings": []
+    },
+    {
+      "title": "魏城闕古跡",
+      "paragraphs": 86,
+      "subheadings": []
+    },
+    {
+      "title": "晉城闕古跡",
+      "paragraphs": 113,
+      "subheadings": []
+    },
+    {
+      "title": "後魏城闕古跡",
+      "paragraphs": 150,
+      "subheadings": []
+    },
+    {
+      "title": "隋城闕古跡",
+      "paragraphs": 170,
+      "subheadings": []
+    },
+    {
+      "title": "唐城闕古跡",
+      "paragraphs": 225,
+      "subheadings": []
+    },
+    {
+      "title": "宋城闕古跡",
+      "paragraphs": 124,
+      "subheadings": []
+    }
+  ],
+  "excluded_range": {
+    "start_line_raw": 2513,
+    "start_line_raw_second": 2531,
+    "end_line_raw": 2587,
+    "start_char_offset_raw": 55981,
+    "raw_chars_from_start": 8863,
+    "main_end_line_raw": 2512,
+    "main_raw_chars_before_excluded": 55981,
+    "note": "「《永樂大典》卷九五六一引元《河南志》的古代洛陽圖十四幅」以降（作銘＝夏鼐『考古學報』1959年第2期の論文および圖說14篇）は、和訳対象・整形原文本文・時代別レイヤーの一次史料から除外する。参考情報として別ファイルに保存。"
+  },
+  "excluded_reference_a": {
+    "title": "《永樂大典》卷九五六一引元《河南志》的古代洛陽圖十四幅",
+    "paragraphs": 8,
+    "subheadings": []
+  },
+  "excluded_reference_b": {
+    "title": "◎古代洛陽圖十四幅的圖說",
+    "paragraphs": 14,
+    "subheadings": [
+      "圖一、周王城圖",
+      "圖二、後漢京城圖",
+      "圖三、魏都城圖",
+      "圖四、晉都城圖",
+      "圖五、金墉城圖",
+      "圖六、後魏京城圖",
+      "圖七、後魏華林園圖",
+      "圖八、隋都城圖",
+      "圖九、隋上林西苑圖",
+      "圖十、唐東都城圖",
+      "圖十一、唐東都苑圖",
+      "圖十二、唐上陽宮圖",
+      "圖十三、宋西京城圖",
+      "圖十四、唐宋河南府城闕街坊圖"
+    ]
+  },
+  "outputs": {
+    "main": "河南志_本文_整形原文.txt",
+    "excluded_reference_a": "除外_参考_考古學報1959/除外_考古學報1959_圖十四幅記事.txt",
+    "excluded_reference_b": "除外_参考_考古學報1959/除外_考古學報1959_圖說14幅.txt"
+  }
+}

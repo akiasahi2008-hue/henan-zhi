@@ -1,0 +1,373 @@
+{
+  "source": {
+    "candidate": "候補A Wikisource",
+    "page_url": "https://zh.wikisource.org/wiki/河南志",
+    "revid": 2631972,
+    "rev_timestamp": "2025-12-14T13:11:38Z",
+    "raw_sha256": "a89cbc6762e480b5bd7f934b00576a90b3ded612c137082b915d9541eb71a266"
+  },
+  "methodology": {
+    "chars_excl_ws_excl_markers": "空白・改行と、整形時に挿入した 〈〉【】 を除いた文字数（句読点・割り注本文を含む）。",
+    "chars_excl_notes": "上記から割り注（〈…〉内、入れ子含む）の文字を除いた文字数。",
+    "cjk_chars_incl_notes": "CJK統合漢字・拡張A・互換・拡張B以降の漢字文字数（割り注含む）。",
+    "paragraphs": "空行区切りの段落数（見出し行は含まない）。Wikisource生wikitextの非空行に対応。",
+    "notes_markers": "{{*|…}} 割り注の数（入れ子も1件ずつ数える）。整形原文の 〈 の数と一致。",
+    "lacuna": "欠字は □ と 口 の両方で表記される。□ はすべて欠字。口 は文脈判定で通常語・要確認を除外し、残りを欠字とした（内訳は phase0_lacuna_audit.json）。",
+    "editor_notes_編者按": "Wikisource本文・圖說に含まれる「編者按」注記の件数。"
+  },
+  "main": {
+    "note": "元河南志の志文に相当する9部（京城門坊街隅古跡〜宋城闕古跡）。",
+    "totals": {
+      "sections": 9,
+      "paragraphs": 1232,
+      "chars_excl_ws_excl_markers": 44638,
+      "chars_excl_notes": 10999,
+      "cjk_chars_incl_notes": 36519,
+      "notes_markers": 867,
+      "notes_nested": 1,
+      "note_chars": 33639,
+      "cbox_markers": 121,
+      "indented_summary_lines": 22,
+      "editor_notes_編者按": 0,
+      "lacuna": {
+        "box_marker_count": 24,
+        "kou_char_count": 186,
+        "deficit_box": 24,
+        "deficit_kou": 178,
+        "deficit_total_confirmed": 202,
+        "ordinary_kou": 5,
+        "uncertain_kou": 3,
+        "spans_total": 71
+      }
+    },
+    "sections": [
+      {
+        "title": "京城門坊街隅古跡",
+        "paragraphs": 191,
+        "subheadings": [],
+        "indented_summary_lines": 5,
+        "chars_excl_ws_excl_markers": 12565,
+        "chars_excl_notes": 1872,
+        "cjk_chars_incl_notes": 10450,
+        "notes_markers": 164,
+        "notes_nested": 0,
+        "note_chars": 10693,
+        "cbox_markers": 121,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 0,
+          "kou_char_count": 0,
+          "deficit_box": 0,
+          "deficit_kou": 0,
+          "deficit_total_confirmed": 0,
+          "ordinary_kou": 0,
+          "uncertain_kou": 0,
+          "spans_total": 0
+        }
+      },
+      {
+        "title": "周城古跡",
+        "paragraphs": 16,
+        "subheadings": [],
+        "indented_summary_lines": 0,
+        "chars_excl_ws_excl_markers": 1747,
+        "chars_excl_notes": 1122,
+        "cjk_chars_incl_notes": 1413,
+        "notes_markers": 9,
+        "notes_nested": 0,
+        "note_chars": 625,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 0,
+          "kou_char_count": 0,
+          "deficit_box": 0,
+          "deficit_kou": 0,
+          "deficit_total_confirmed": 0,
+          "ordinary_kou": 0,
+          "uncertain_kou": 0,
+          "spans_total": 0
+        }
+      },
+      {
+        "title": "後漢城闕古跡",
+        "paragraphs": 157,
+        "subheadings": [],
+        "indented_summary_lines": 3,
+        "chars_excl_ws_excl_markers": 5387,
+        "chars_excl_notes": 1015,
+        "cjk_chars_incl_notes": 4217,
+        "notes_markers": 118,
+        "notes_nested": 0,
+        "note_chars": 4372,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 0,
+          "kou_char_count": 0,
+          "deficit_box": 0,
+          "deficit_kou": 0,
+          "deficit_total_confirmed": 0,
+          "ordinary_kou": 0,
+          "uncertain_kou": 0,
+          "spans_total": 0
+        }
+      },
+      {
+        "title": "魏城闕古跡",
+        "paragraphs": 86,
+        "subheadings": [],
+        "indented_summary_lines": 1,
+        "chars_excl_ws_excl_markers": 2032,
+        "chars_excl_notes": 222,
+        "cjk_chars_incl_notes": 1615,
+        "notes_markers": 45,
+        "notes_nested": 0,
+        "note_chars": 1810,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 0,
+          "kou_char_count": 1,
+          "deficit_box": 0,
+          "deficit_kou": 0,
+          "deficit_total_confirmed": 0,
+          "ordinary_kou": 0,
+          "uncertain_kou": 1,
+          "spans_total": 1
+        }
+      },
+      {
+        "title": "晉城闕古跡",
+        "paragraphs": 113,
+        "subheadings": [],
+        "indented_summary_lines": 3,
+        "chars_excl_ws_excl_markers": 3532,
+        "chars_excl_notes": 786,
+        "cjk_chars_incl_notes": 2747,
+        "notes_markers": 75,
+        "notes_nested": 0,
+        "note_chars": 2746,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 0,
+          "kou_char_count": 0,
+          "deficit_box": 0,
+          "deficit_kou": 0,
+          "deficit_total_confirmed": 0,
+          "ordinary_kou": 0,
+          "uncertain_kou": 0,
+          "spans_total": 0
+        }
+      },
+      {
+        "title": "後魏城闕古跡",
+        "paragraphs": 150,
+        "subheadings": [],
+        "indented_summary_lines": 3,
+        "chars_excl_ws_excl_markers": 5124,
+        "chars_excl_notes": 1197,
+        "cjk_chars_incl_notes": 4213,
+        "notes_markers": 102,
+        "notes_nested": 0,
+        "note_chars": 3927,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 0,
+          "kou_char_count": 1,
+          "deficit_box": 0,
+          "deficit_kou": 0,
+          "deficit_total_confirmed": 0,
+          "ordinary_kou": 1,
+          "uncertain_kou": 0,
+          "spans_total": 1
+        }
+      },
+      {
+        "title": "隋城闕古跡",
+        "paragraphs": 170,
+        "subheadings": [],
+        "indented_summary_lines": 4,
+        "chars_excl_ws_excl_markers": 3958,
+        "chars_excl_notes": 1404,
+        "cjk_chars_incl_notes": 3251,
+        "notes_markers": 115,
+        "notes_nested": 0,
+        "note_chars": 2554,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 4,
+          "kou_char_count": 11,
+          "deficit_box": 4,
+          "deficit_kou": 8,
+          "deficit_total_confirmed": 12,
+          "ordinary_kou": 2,
+          "uncertain_kou": 1,
+          "spans_total": 10
+        }
+      },
+      {
+        "title": "唐城闕古跡",
+        "paragraphs": 225,
+        "subheadings": [],
+        "indented_summary_lines": 2,
+        "chars_excl_ws_excl_markers": 6559,
+        "chars_excl_notes": 2118,
+        "cjk_chars_incl_notes": 5472,
+        "notes_markers": 155,
+        "notes_nested": 1,
+        "note_chars": 4441,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 6,
+          "kou_char_count": 28,
+          "deficit_box": 6,
+          "deficit_kou": 26,
+          "deficit_total_confirmed": 32,
+          "ordinary_kou": 1,
+          "uncertain_kou": 1,
+          "spans_total": 12
+        }
+      },
+      {
+        "title": "宋城闕古跡",
+        "paragraphs": 124,
+        "subheadings": [],
+        "indented_summary_lines": 1,
+        "chars_excl_ws_excl_markers": 3734,
+        "chars_excl_notes": 1263,
+        "cjk_chars_incl_notes": 3141,
+        "notes_markers": 84,
+        "notes_nested": 0,
+        "note_chars": 2471,
+        "cbox_markers": 0,
+        "editor_notes_編者按": 0,
+        "lacuna": {
+          "box_marker_count": 14,
+          "kou_char_count": 145,
+          "deficit_box": 14,
+          "deficit_kou": 144,
+          "deficit_total_confirmed": 158,
+          "ordinary_kou": 1,
+          "uncertain_kou": 0,
+          "spans_total": 47
+        }
+      }
+    ]
+  },
+  "excluded_range": {
+    "start_line_raw": 2513,
+    "start_line_raw_second": 2531,
+    "end_line_raw": 2587,
+    "start_char_offset_raw": 55981,
+    "raw_chars_from_start": 8863,
+    "main_end_line_raw": 2512,
+    "main_raw_chars_before_excluded": 55981,
+    "note": "「《永樂大典》卷九五六一引元《河南志》的古代洛陽圖十四幅」以降（作銘＝夏鼐『考古學報』1959年第2期の論文および圖說14篇）は、和訳対象・整形原文本文・時代別レイヤーの一次史料から除外する。参考情報として別ファイルに保存。"
+  },
+  "excluded_reference_a": {
+    "note": "除外範囲1: 《永樂大典》卷九五六一引元《河南志》的古代洛陽圖十四幅（作銘（夏鼐）《考古學報》1959年第2期）。現代の記事であり、和訳対象・一次史料から除外。権利留意。",
+    "stats": {
+      "title": "《永樂大典》卷九五六一引元《河南志》的古代洛陽圖十四幅",
+      "paragraphs": 8,
+      "subheadings": [],
+      "indented_summary_lines": 0,
+      "chars_excl_ws_excl_markers": 2464,
+      "chars_excl_notes": 2315,
+      "cjk_chars_incl_notes": 2107,
+      "notes_markers": 13,
+      "notes_nested": 2,
+      "note_chars": 149,
+      "cbox_markers": 0,
+      "editor_notes_編者按": 1,
+      "lacuna": {
+        "box_marker_count": 0,
+        "kou_char_count": 0,
+        "deficit_box": 0,
+        "deficit_kou": 0,
+        "deficit_total_confirmed": 0,
+        "ordinary_kou": 0,
+        "uncertain_kou": 0,
+        "spans_total": 0
+      }
+    }
+  },
+  "excluded_reference_b": {
+    "note": "除外範囲2: ◎古代洛陽圖十四幅的圖說（1959年論文の一部。清人撰の圖說に1959年刊行時の編者按付き）。和訳対象・一次史料から除外。",
+    "stats": {
+      "title": "◎古代洛陽圖十四幅的圖說",
+      "paragraphs": 14,
+      "subheadings": [
+        "圖一、周王城圖",
+        "圖二、後漢京城圖",
+        "圖三、魏都城圖",
+        "圖四、晉都城圖",
+        "圖五、金墉城圖",
+        "圖六、後魏京城圖",
+        "圖七、後魏華林園圖",
+        "圖八、隋都城圖",
+        "圖九、隋上林西苑圖",
+        "圖十、唐東都城圖",
+        "圖十一、唐東都苑圖",
+        "圖十二、唐上陽宮圖",
+        "圖十三、宋西京城圖",
+        "圖十四、唐宋河南府城闕街坊圖"
+      ],
+      "indented_summary_lines": 0,
+      "chars_excl_ws_excl_markers": 5495,
+      "chars_excl_notes": 4899,
+      "cjk_chars_incl_notes": 4600,
+      "notes_markers": 19,
+      "notes_nested": 1,
+      "note_chars": 596,
+      "cbox_markers": 0,
+      "editor_notes_編者按": 18,
+      "lacuna": {
+        "box_marker_count": 0,
+        "kou_char_count": 0,
+        "deficit_box": 0,
+        "deficit_kou": 0,
+        "deficit_total_confirmed": 0,
+        "ordinary_kou": 0,
+        "uncertain_kou": 0,
+        "spans_total": 0
+      }
+    }
+  },
+  "markup_anomalies": [
+    {
+      "line_no": 1873,
+      "kind": "unclosed_note_template",
+      "detail": "{{*| の閉じ }} が行内に無いため、行末で閉じた（文字は保持）。",
+      "source_line": "本名顯福，避中宗名改。內有中書省。省西史館，省北命婦院。院北修書院，本太平公主內宅。史館南內醫局。北尚食廚。東曰光範門。"
+    },
+    {
+      "line_no": 1891,
+      "kind": "stray_closing_braces",
+      "detail": "対応する {{ が無い }} を除去した（文字は保持）。",
+      "source_line": "文思殿。在舊東華門之東北。}}"
+    },
+    {
+      "line_no": 1897,
+      "kind": "stray_closing_braces",
+      "detail": "対応する {{ が無い }} を除去した（文字は保持）。",
+      "source_line": "飛香院。在莊敬殿之北。}}"
+    },
+    {
+      "line_no": 2089,
+      "kind": "stray_closing_braces",
+      "detail": "対応する {{ が無い }} を除去した（文字は保持）。",
+      "source_line": "西朝堂之南，第三橫街之北，後}}"
+    },
+    {
+      "line_no": 2161,
+      "kind": "unclosed_note_template",
+      "detail": "{{*| の閉じ }} が行内に無いため、行末で閉じた（文字は保持）。",
+      "source_line": "{{YL|顯慶五年}}，命田仁汪、徐感造八闕涼宮。冷泉宮，{{*|隋造。有泉極冷，因以為名。}}"
+    }
+  ]
+}
